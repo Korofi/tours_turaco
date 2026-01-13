@@ -1,0 +1,267 @@
+/* SubHeroSlider Advertisement Overlay Styles */
+
+/* Main wrapper positioning */
+.hero3-wrapper {
+    position: relative;
+    margin-top: -100px;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.hero3-wrapper .container {
+    position: relative;
+    z-index: 11;
+}
+
+/* Ensure booking form is visible */
+.hero-booking.style2 {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Slider container styling */
+.hero3Thumbs {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    background: #fff;
+    position: relative;
+    height: 350px !important;
+}
+
+/* Image container */
+.hero3-card {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.hero-inner {
+    height: 100%;
+    width: 100%;
+}
+
+.hero-img {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* Overlay content */
+.hero-content-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    padding: 25px;
+    transform: translateY(100%);
+    transition: transform 0.3s ease-in-out;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.hero3-card:hover .hero-content-overlay {
+    transform: translateY(0);
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero-overlay-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.hero-overlay-desc {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.4;
+}
+
+.th-btn.style4 {
+    background: var(--theme-color, #ff6b35);
+    border: 2px solid var(--theme-color, #ff6b35);
+    color: white;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.th-btn.style4:hover {
+    background: white;
+    color: var(--theme-color, #ff6b35);
+    transform: translateY(-2px);
+}
+
+/* Loading spinner styles */
+.spinner-border {
+    width: 2rem;
+    height: 2rem;
+    border: 0.25em solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: spinner-border 0.75s linear infinite;
+}
+
+@keyframes spinner-border {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.text-primary {
+    color: var(--theme-color, #ff6b35) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-content-overlay {
+        padding: 15px;
+    }
+    
+    .hero-overlay-title {
+        font-size: 1rem;
+    }
+    
+    .hero-overlay-desc {
+        font-size: 0.8rem;
+    }
+    
+    .th-btn.style4 {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+    }
+}
+
+/* Single slide specific styling */
+.hero3Thumbs.swiper-container-single {
+    cursor: default;
+}
+
+.hero3Thumbs.swiper-container-single .swiper-slide {
+    cursor: default;
+}
+
+/* Hide navigation and pagination for single slides */
+.hero3-wrapper[data-slide-count="1"] .swiper-button-next,
+.hero3-wrapper[data-slide-count="1"] .swiper-button-prev,
+.hero3-wrapper[data-slide-count="1"] .slider-pagination {
+    display: none !important;
+}
+
+/* Better image handling */
+.hero-img img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.hero3-card:hover .hero-img img {
+    transform: scale(1.02);
+}
+
+/* Swiper navigation controls */
+.hero3-swiper-custom {
+    position: relative;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.hero3-swiper-custom .swiper-button-next,
+.hero3-swiper-custom .swiper-button-prev {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    margin: 0;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    opacity: 0.9;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+}
+
+.hero3-swiper-custom .swiper-button-next:hover,
+.hero3-swiper-custom .swiper-button-prev:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.hero3-swiper-custom .swiper-button-next img,
+.hero3-swiper-custom .swiper-button-prev img {
+    width: 16px;
+    height: 16px;
+    filter: brightness(0.4);
+}
+
+/* Pagination styling */
+.slider-pagination {
+    font-weight: 600;
+    color: #333;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 6px 12px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    .hero3Thumbs {
+        height: 280px !important;
+    }
+    
+    .hero-img img {
+        height: 280px;
+    }
+    
+    .hero3-swiper-custom {
+        padding: 0 5px;
+        margin-bottom: 10px;
+    }
+    
+    .hero3-swiper-custom .swiper-button-next,
+    .hero3-swiper-custom .swiper-button-prev {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* Alternative: Always visible overlay (uncomment if you want overlay always shown) */
+/*
+.hero-content-overlay {
+    transform: translateY(0);
+    background: rgba(0, 0, 0, 0.5);
+}
+*/

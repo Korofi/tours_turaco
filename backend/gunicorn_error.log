@@ -1,0 +1,558 @@
+[2025-09-09 10:24:08 +0000] [1367073] [INFO] Starting gunicorn 23.0.0
+[2025-09-09 10:24:08 +0000] [1367073] [INFO] Listening at: http://127.0.0.1:8006 (1367073)
+[2025-09-09 10:24:08 +0000] [1367073] [INFO] Using worker: sync
+[2025-09-09 10:24:08 +0000] [1367115] [INFO] Booting worker with pid: 1367115
+[2025-09-09 10:24:08 +0000] [1367116] [INFO] Booting worker with pid: 1367116
+[2025-09-09 10:24:08 +0000] [1367117] [INFO] Booting worker with pid: 1367117
+[2025-09-09 10:33:19 +0000] [1367073] [INFO] Handling signal: term
+[2025-09-09 10:33:19 +0000] [1367116] [INFO] Worker exiting (pid: 1367116)
+[2025-09-09 10:33:19 +0000] [1367115] [INFO] Worker exiting (pid: 1367115)
+[2025-09-09 10:33:19 +0000] [1367117] [INFO] Worker exiting (pid: 1367117)
+[2025-09-09 10:33:19 +0000] [1367073] [INFO] Shutting down: Master
+[2025-10-03 15:13:14 +0000] [1418242] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 15:13:14 +0000] [1418242] [INFO] Listening at: http://0.0.0.0:8001 (1418242)
+[2025-10-03 15:13:14 +0000] [1418242] [INFO] Using worker: sync
+[2025-10-03 15:13:14 +0000] [1418243] [INFO] Booting worker with pid: 1418243
+[2025-10-03 15:13:14 +0000] [1418244] [INFO] Booting worker with pid: 1418244
+[2025-10-03 15:13:14 +0000] [1418245] [INFO] Booting worker with pid: 1418245
+[2025-10-03 15:14:18 +0000] [1418244] [INFO] Worker exiting (pid: 1418244)
+[2025-10-03 15:14:18 +0000] [1418242] [INFO] Handling signal: term
+[2025-10-03 15:14:18 +0000] [1418243] [INFO] Worker exiting (pid: 1418243)
+[2025-10-03 15:14:18 +0000] [1418245] [INFO] Worker exiting (pid: 1418245)
+[2025-10-03 15:14:18 +0000] [1418242] [ERROR] Worker (pid:1418244) was sent SIGTERM!
+[2025-10-03 15:14:18 +0000] [1418242] [INFO] Shutting down: Master
+[2025-10-03 15:14:18 +0000] [1418672] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 15:14:18 +0000] [1418672] [INFO] Listening at: http://0.0.0.0:8001 (1418672)
+[2025-10-03 15:14:18 +0000] [1418672] [INFO] Using worker: sync
+[2025-10-03 15:14:18 +0000] [1418703] [INFO] Booting worker with pid: 1418703
+[2025-10-03 15:14:18 +0000] [1418704] [INFO] Booting worker with pid: 1418704
+[2025-10-03 15:14:18 +0000] [1418705] [INFO] Booting worker with pid: 1418705
+[2025-10-03 16:18:56 +0000] [1418672] [INFO] Handling signal: term
+[2025-10-03 16:18:56 +0000] [1418703] [INFO] Worker exiting (pid: 1418703)
+[2025-10-03 16:18:56 +0000] [1418704] [INFO] Worker exiting (pid: 1418704)
+[2025-10-03 16:18:56 +0000] [1418705] [INFO] Worker exiting (pid: 1418705)
+[2025-10-03 16:18:56 +0000] [1418672] [INFO] Shutting down: Master
+[2025-10-03 16:18:56 +0000] [1428412] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 16:18:56 +0000] [1428412] [INFO] Listening at: http://0.0.0.0:8001 (1428412)
+[2025-10-03 16:18:56 +0000] [1428412] [INFO] Using worker: sync
+[2025-10-03 16:18:57 +0000] [1428448] [INFO] Booting worker with pid: 1428448
+[2025-10-03 16:18:57 +0000] [1428449] [INFO] Booting worker with pid: 1428449
+[2025-10-03 16:18:57 +0000] [1428450] [INFO] Booting worker with pid: 1428450
+[2025-10-03 16:41:08 +0000] [1428412] [INFO] Handling signal: term
+[2025-10-03 16:41:08 +0000] [1428449] [INFO] Worker exiting (pid: 1428449)
+[2025-10-03 16:41:08 +0000] [1428448] [INFO] Worker exiting (pid: 1428448)
+[2025-10-03 16:41:08 +0000] [1428450] [INFO] Worker exiting (pid: 1428450)
+[2025-10-03 16:41:08 +0000] [1428412] [INFO] Shutting down: Master
+[2025-10-03 16:41:08 +0000] [1430193] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 16:41:08 +0000] [1430193] [INFO] Listening at: http://0.0.0.0:8001 (1430193)
+[2025-10-03 16:41:08 +0000] [1430193] [INFO] Using worker: sync
+[2025-10-03 16:41:08 +0000] [1430225] [INFO] Booting worker with pid: 1430225
+[2025-10-03 16:41:08 +0000] [1430226] [INFO] Booting worker with pid: 1430226
+[2025-10-03 16:41:08 +0000] [1430227] [INFO] Booting worker with pid: 1430227
+[2025-10-03 17:10:23 +0000] [1430225] [INFO] Worker exiting (pid: 1430225)
+[2025-10-03 17:10:23 +0000] [1430193] [INFO] Handling signal: term
+[2025-10-03 17:10:23 +0000] [1430227] [INFO] Worker exiting (pid: 1430227)
+[2025-10-03 17:10:23 +0000] [1430226] [INFO] Worker exiting (pid: 1430226)
+[2025-10-03 17:10:24 +0000] [1430193] [INFO] Shutting down: Master
+[2025-10-03 17:10:24 +0000] [1432871] [INFO] Starting gunicorn 23.0.0
+[2025-10-03 17:10:24 +0000] [1432871] [INFO] Listening at: http://0.0.0.0:8001 (1432871)
+[2025-10-03 17:10:24 +0000] [1432871] [INFO] Using worker: sync
+[2025-10-03 17:10:24 +0000] [1432905] [INFO] Booting worker with pid: 1432905
+[2025-10-03 17:10:24 +0000] [1432906] [INFO] Booting worker with pid: 1432906
+[2025-10-03 17:10:24 +0000] [1432907] [INFO] Booting worker with pid: 1432907
+[2025-10-05 22:03:45 +0000] [1432905] [WARNING] Invalid request from ip=167.94.138.35: Invalid HTTP Version: (2, 0)
+[2025-10-05 22:03:56 +0000] [1432905] [WARNING] Invalid request from ip=167.94.138.35: Invalid HTTP Version: (2, 0)
+[2025-10-06 23:10:56 +0000] [1432906] [WARNING] Invalid request from ip=162.142.125.43: Invalid HTTP Version: (2, 0)
+[2025-10-06 23:11:02 +0000] [1432906] [WARNING] Invalid request from ip=162.142.125.43: Invalid HTTP Version: (2, 0)
+[2025-10-08 00:18:08 +0000] [1432907] [WARNING] Invalid request from ip=162.142.125.193: Invalid HTTP Version: (2, 0)
+[2025-10-08 00:18:16 +0000] [1432907] [WARNING] Invalid request from ip=162.142.125.193: Invalid HTTP Version: (2, 0)
+[2025-10-09 01:20:33 +0000] [1432906] [WARNING] Invalid request from ip=66.132.153.131: Invalid HTTP Version: (2, 0)
+[2025-10-09 03:26:31 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1432905)
+[2025-10-09 03:26:31 +0000] [1432905] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-10-09 03:26:31 +0000] [1432905] [INFO] Worker exiting (pid: 1432905)
+[2025-10-09 03:26:32 +0000] [1432871] [ERROR] Worker (pid:1432905) was sent SIGKILL! Perhaps out of memory?
+[2025-10-09 03:26:32 +0000] [1515316] [INFO] Booting worker with pid: 1515316
+[2025-10-09 03:26:39 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1432906)
+[2025-10-09 03:26:39 +0000] [1432906] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-10-09 03:26:39 +0000] [1432906] [INFO] Worker exiting (pid: 1432906)
+[2025-10-09 03:26:40 +0000] [1432871] [ERROR] Worker (pid:1432906) was sent SIGKILL! Perhaps out of memory?
+[2025-10-09 03:26:40 +0000] [1515317] [INFO] Booting worker with pid: 1515317
+[2025-10-10 01:55:29 +0000] [1515317] [WARNING] Invalid request from ip=167.94.138.51: Invalid HTTP Version: (2, 0)
+[2025-10-10 01:58:00 +0000] [1515317] [WARNING] Invalid request from ip=167.94.138.51: Invalid HTTP Version: (2, 0)
+[2025-10-11 02:52:54 +0000] [1515316] [WARNING] Invalid request from ip=66.132.153.130: Invalid HTTP Version: (2, 0)
+[2025-10-11 02:53:12 +0000] [1432907] [WARNING] Invalid request from ip=66.132.153.130: Invalid HTTP Version: (2, 0)
+[2025-10-12 08:14:32 +0000] [1515317] [WARNING] Invalid request from ip=66.132.153.118: Invalid HTTP Version: (2, 0)
+[2025-10-12 08:14:37 +0000] [1515317] [WARNING] Invalid request from ip=66.132.153.118: Invalid HTTP Version: (2, 0)
+[2025-10-13 09:12:47 +0000] [1515317] [WARNING] Invalid request from ip=167.94.138.61: Invalid HTTP Version: (2, 0)
+[2025-10-13 09:12:52 +0000] [1432907] [WARNING] Invalid request from ip=167.94.138.61: Invalid HTTP Version: (2, 0)
+[2025-10-14 14:08:57 +0000] [1432907] [WARNING] Invalid request from ip=167.94.138.119: Invalid HTTP Version: (2, 0)
+[2025-10-14 14:10:18 +0000] [1432907] [WARNING] Invalid request from ip=167.94.138.119: Invalid HTTP Version: (2, 0)
+[2025-10-15 14:58:59 +0000] [1515317] [WARNING] Invalid request from ip=167.94.138.162: Invalid HTTP Version: (2, 0)
+[2025-10-15 15:02:14 +0000] [1432907] [WARNING] Invalid request from ip=167.94.138.162: Invalid HTTP Version: (2, 0)
+[2025-10-16 16:05:31 +0000] [1515316] [WARNING] Invalid request from ip=162.142.125.198: Invalid HTTP Version: (2, 0)
+[2025-10-16 16:05:38 +0000] [1515316] [WARNING] Invalid request from ip=162.142.125.198: Invalid HTTP Version: (2, 0)
+[2025-10-17 22:08:58 +0000] [1432907] [WARNING] Invalid request from ip=66.132.153.112: Invalid HTTP Version: (2, 0)
+[2025-10-17 22:09:03 +0000] [1515317] [WARNING] Invalid request from ip=66.132.153.112: Invalid HTTP Version: (2, 0)
+[2025-10-18 08:42:50 +0000] [1515316] [WARNING] Invalid request from ip=167.94.138.196: Invalid HTTP Version: (2, 0)
+[2025-10-18 08:42:58 +0000] [1515317] [WARNING] Invalid request from ip=167.94.138.196: Invalid HTTP Version: (2, 0)
+[2025-10-19 08:45:30 +0000] [1515316] [WARNING] Invalid request from ip=91.134.73.222: Invalid HTTP request line: 'SSH-2.0-Go'
+[2025-10-19 09:04:45 +0000] [1432907] [WARNING] Invalid request from ip=162.142.125.113: Invalid HTTP Version: (2, 0)
+[2025-10-19 09:04:49 +0000] [1515317] [WARNING] Invalid request from ip=162.142.125.113: Invalid HTTP Version: (2, 0)
+[2025-10-20 10:38:05 +0000] [1515316] [WARNING] Invalid request from ip=66.132.153.118: Invalid HTTP Version: (2, 0)
+[2025-10-20 10:38:35 +0000] [1515316] [WARNING] Invalid request from ip=66.132.153.118: Invalid HTTP Version: (2, 0)
+[2025-10-21 11:04:49 +0000] [1515317] [WARNING] Invalid request from ip=167.94.138.59: Invalid HTTP Version: (2, 0)
+[2025-10-21 11:04:55 +0000] [1515317] [WARNING] Invalid request from ip=167.94.138.59: Invalid HTTP Version: (2, 0)
+[2025-10-22 12:11:41 +0000] [1515316] [WARNING] Invalid request from ip=66.132.153.123: Invalid HTTP Version: (2, 0)
+[2025-10-22 12:11:45 +0000] [1515316] [WARNING] Invalid request from ip=66.132.153.123: Invalid HTTP Version: (2, 0)
+[2025-10-23 21:09:46 +0000] [1515316] [WARNING] Invalid request from ip=167.94.138.177: Invalid HTTP Version: (2, 0)
+[2025-10-25 14:41:43 +0000] [1515317] [WARNING] Invalid request from ip=66.132.153.123: Invalid HTTP Version: (2, 0)
+[2025-10-26 14:57:39 +0000] [1515316] [WARNING] Invalid request from ip=167.94.138.197: Invalid HTTP Version: (2, 0)
+[2025-10-26 14:58:07 +0000] [1432907] [WARNING] Invalid request from ip=167.94.138.197: Invalid HTTP Version: (2, 0)
+[2025-10-26 15:14:58 +0000] [1515317] [WARNING] Invalid request from ip=199.45.155.91: Invalid HTTP Version: (2, 0)
+[2025-10-26 15:15:20 +0000] [1515317] [WARNING] Invalid request from ip=199.45.155.91: Invalid HTTP Version: (2, 0)
+[2025-10-27 16:15:52 +0000] [1515316] [WARNING] Invalid request from ip=167.94.138.63: Invalid HTTP Version: (2, 0)
+[2025-10-29 09:25:19 +0000] [1432907] [WARNING] Invalid request from ip=167.94.138.49: Invalid HTTP Version: (2, 0)
+[2025-10-29 09:25:26 +0000] [1515316] [WARNING] Invalid request from ip=167.94.138.49: Invalid HTTP Version: (2, 0)
+[2025-10-29 11:01:19 +0000] [1432907] [WARNING] Invalid request from ip=199.45.155.72: Invalid HTTP Version: (2, 0)
+[2025-10-29 11:01:28 +0000] [1515317] [WARNING] Invalid request from ip=199.45.155.72: Invalid HTTP Version: (2, 0)
+[2025-10-30 07:35:43 +0000] [1515316] [WARNING] Invalid request from ip=167.94.138.120: Invalid HTTP Version: (2, 0)
+[2025-10-30 07:35:48 +0000] [1515316] [WARNING] Invalid request from ip=167.94.138.120: Invalid HTTP Version: (2, 0)
+[2025-10-31 23:06:18 +0000] [1515316] [WARNING] Invalid request from ip=162.142.125.214: Invalid HTTP Version: (2, 0)
+[2025-11-03 02:34:05 +0000] [1432907] [WARNING] Invalid request from ip=167.94.138.42: Invalid HTTP Version: (2, 0)
+[2025-11-03 05:44:13 +0000] [1432907] [WARNING] Invalid request from ip=66.132.153.122: Invalid HTTP Version: (2, 0)
+[2025-11-03 19:21:34 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1515317)
+[2025-11-03 19:21:34 +0000] [1515317] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-11-03 19:21:34 +0000] [1515317] [INFO] Worker exiting (pid: 1515317)
+[2025-11-03 19:21:35 +0000] [1432871] [ERROR] Worker (pid:1515317) was sent SIGKILL! Perhaps out of memory?
+[2025-11-03 19:21:35 +0000] [1908178] [INFO] Booting worker with pid: 1908178
+[2025-11-03 19:21:42 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1432907)
+[2025-11-03 19:21:42 +0000] [1432907] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-11-03 19:21:42 +0000] [1432907] [INFO] Worker exiting (pid: 1432907)
+[2025-11-03 19:21:43 +0000] [1432871] [ERROR] Worker (pid:1432907) was sent SIGKILL! Perhaps out of memory?
+[2025-11-03 19:21:43 +0000] [1908180] [INFO] Booting worker with pid: 1908180
+[2025-11-04 05:58:15 +0000] [1908180] [WARNING] Invalid request from ip=206.168.34.202: Invalid HTTP Version: (2, 0)
+[2025-11-04 11:37:00 +0000] [1908180] [WARNING] Invalid request from ip=185.156.73.123: Invalid HTTP request line: '\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr'
+[2025-11-04 22:40:34 +0000] [1908178] [WARNING] Invalid request from ip=185.156.73.123: Invalid HTTP request line: '\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr'
+[2025-11-05 09:20:35 +0000] [1515316] [WARNING] Invalid request from ip=167.94.138.182: Invalid HTTP Version: (2, 0)
+[2025-11-06 15:02:57 +0000] [1908178] [WARNING] Invalid request from ip=167.94.138.123: Invalid HTTP Version: (2, 0)
+[2025-11-06 15:05:32 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1908178)
+[2025-11-06 15:05:32 +0000] [1908178] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-11-06 15:05:32 +0000] [1908178] [INFO] Worker exiting (pid: 1908178)
+[2025-11-06 15:05:33 +0000] [1432871] [ERROR] Worker (pid:1908178) was sent SIGKILL! Perhaps out of memory?
+[2025-11-06 15:05:33 +0000] [1952093] [INFO] Booting worker with pid: 1952093
+[2025-11-07 02:16:28 +0000] [1952093] [WARNING] Invalid request from ip=143.42.63.237: Invalid HTTP request line: ''
+[2025-11-07 02:16:28 +0000] [1952093] [WARNING] Invalid request from ip=143.42.63.237: Invalid HTTP Version: 'RTSP/1.0'
+[2025-11-07 02:16:38 +0000] [1952093] [WARNING] Invalid request from ip=143.42.63.237: Invalid HTTP request line: 'HELP'
+[2025-11-07 02:17:03 +0000] [1952093] [WARNING] Invalid request from ip=143.42.63.237: Invalid HTTP Version: 'SIP/2.0'
+[2025-11-07 15:56:10 +0000] [1908180] [WARNING] Invalid request from ip=162.142.125.37: Invalid HTTP Version: (2, 0)
+[2025-11-08 14:43:05 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1908180)
+[2025-11-08 14:43:05 +0000] [1908180] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-11-08 14:43:05 +0000] [1908180] [INFO] Worker exiting (pid: 1908180)
+[2025-11-08 14:43:06 +0000] [1432871] [ERROR] Worker (pid:1908180) was sent SIGKILL! Perhaps out of memory?
+[2025-11-08 14:43:06 +0000] [1980929] [INFO] Booting worker with pid: 1980929
+[2025-11-08 14:43:13 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1952093)
+[2025-11-08 14:43:13 +0000] [1952093] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-11-08 14:43:13 +0000] [1952093] [INFO] Worker exiting (pid: 1952093)
+[2025-11-08 14:43:14 +0000] [1432871] [ERROR] Worker (pid:1952093) was sent SIGKILL! Perhaps out of memory?
+[2025-11-08 14:43:14 +0000] [1980931] [INFO] Booting worker with pid: 1980931
+[2025-11-08 17:02:59 +0000] [1980929] [WARNING] Invalid request from ip=167.94.138.127: Invalid HTTP Version: (2, 0)
+[2025-11-09 18:53:24 +0000] [1515316] [WARNING] Invalid request from ip=206.168.34.117: Invalid HTTP Version: (2, 0)
+[2025-11-11 00:24:31 +0000] [1980929] [WARNING] Invalid request from ip=206.168.34.204: Invalid HTTP Version: (2, 0)
+[2025-11-11 15:12:50 +0000] [1980931] [WARNING] Invalid request from ip=209.38.204.177: Invalid HTTP request line: '*2'
+[2025-11-12 00:02:04 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1515316)
+[2025-11-12 00:02:04 +0000] [1515316] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-11-12 00:02:04 +0000] [1515316] [INFO] Worker exiting (pid: 1515316)
+[2025-11-12 00:02:05 +0000] [1432871] [ERROR] Worker (pid:1515316) was sent SIGKILL! Perhaps out of memory?
+[2025-11-12 00:02:05 +0000] [2028430] [INFO] Booting worker with pid: 2028430
+[2025-11-12 00:02:12 +0000] [1432871] [CRITICAL] WORKER TIMEOUT (pid:1980929)
+[2025-11-12 00:02:12 +0000] [1980929] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-11-12 00:02:12 +0000] [1980929] [INFO] Worker exiting (pid: 1980929)
+[2025-11-12 00:02:13 +0000] [1432871] [ERROR] Worker (pid:1980929) was sent SIGKILL! Perhaps out of memory?
+[2025-11-12 00:02:13 +0000] [2028432] [INFO] Booting worker with pid: 2028432
+[2025-11-12 01:03:53 +0000] [1980931] [WARNING] Invalid request from ip=66.132.153.116: Invalid HTTP Version: (2, 0)
+[2025-11-13 02:02:45 +0000] [2028432] [WARNING] Invalid request from ip=66.132.153.126: Invalid HTTP Version: (2, 0)
+[2025-11-14 00:25:56 +0000] [1980931] [WARNING] Invalid request from ip=206.168.34.43: Invalid HTTP Version: (2, 0)
+[2025-11-15 06:33:56 +0000] [2028432] [WARNING] Invalid request from ip=167.94.138.60: Invalid HTTP Version: (2, 0)
+[2025-11-15 16:44:56 +0000] [2028430] [WARNING] Invalid request from ip=135.125.218.163: Invalid HTTP request line: '*2'
+[2025-11-16 07:25:59 +0000] [2028430] [WARNING] Invalid request from ip=66.132.153.121: Invalid HTTP Version: (2, 0)
+[2025-11-17 19:13:26 +0000] [1980931] [WARNING] Invalid request from ip=167.94.138.182: Invalid HTTP Version: (2, 0)
+[2025-11-18 09:46:19 +0000] [2028432] [WARNING] Invalid request from ip=162.142.125.40: Invalid HTTP Version: (2, 0)
+[2025-11-19 11:13:59 +0000] [1980931] [WARNING] Invalid request from ip=167.94.138.117: Invalid HTTP Version: (2, 0)
+[2025-11-20 16:23:43 +0000] [1980931] [WARNING] Invalid request from ip=162.142.125.207: Invalid HTTP Version: (2, 0)
+[2025-11-21 17:04:29 +0000] [1980931] [WARNING] Invalid request from ip=167.94.138.52: Invalid HTTP Version: (2, 0)
+[2025-11-22 18:08:29 +0000] [1980931] [WARNING] Invalid request from ip=167.94.138.169: Invalid HTTP Version: (2, 0)
+[2025-11-23 19:10:14 +0000] [2028430] [WARNING] Invalid request from ip=167.94.138.48: Invalid HTTP Version: (2, 0)
+[2025-11-24 20:07:14 +0000] [2028430] [WARNING] Invalid request from ip=167.94.138.117: Invalid HTTP Version: (2, 0)
+[2025-11-25 21:06:18 +0000] [2028432] [WARNING] Invalid request from ip=167.94.138.183: Invalid HTTP Version: (2, 0)
+[2025-11-26 06:12:44 +0000] [1432871] [INFO] Handling signal: term
+[2025-11-26 06:12:44 +0000] [2028432] [INFO] Worker exiting (pid: 2028432)
+[2025-11-26 06:12:44 +0000] [2028430] [INFO] Worker exiting (pid: 2028430)
+[2025-11-26 06:12:44 +0000] [1980931] [INFO] Worker exiting (pid: 1980931)
+[2025-11-26 06:12:46 +0000] [1432871] [INFO] Shutting down: Master
+[2025-11-26 06:12:46 +0000] [2258340] [INFO] Starting gunicorn 23.0.0
+[2025-11-26 06:12:46 +0000] [2258340] [INFO] Listening at: http://0.0.0.0:8001 (2258340)
+[2025-11-26 06:12:46 +0000] [2258340] [INFO] Using worker: sync
+[2025-11-26 06:12:46 +0000] [2258341] [INFO] Booting worker with pid: 2258341
+[2025-11-26 06:12:46 +0000] [2258342] [INFO] Booting worker with pid: 2258342
+[2025-11-26 06:12:46 +0000] [2258343] [INFO] Booting worker with pid: 2258343
+[2025-11-26 22:07:38 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.125: Invalid HTTP Version: (2, 0)
+[2025-11-27 14:31:55 +0000] [2258342] [WARNING] Invalid request from ip=172.105.246.139: Invalid HTTP request line: ''
+[2025-11-27 14:31:55 +0000] [2258342] [WARNING] Invalid request from ip=172.105.246.139: Invalid HTTP Version: 'RTSP/1.0'
+[2025-11-27 14:32:05 +0000] [2258342] [WARNING] Invalid request from ip=172.105.246.139: Invalid HTTP request line: 'HELP'
+[2025-11-27 14:32:30 +0000] [2258342] [WARNING] Invalid request from ip=172.105.246.139: Invalid HTTP Version: 'SIP/2.0'
+[2025-11-27 23:09:38 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.49: Invalid HTTP Version: (2, 0)
+[2025-11-29 00:06:50 +0000] [2258342] [WARNING] Invalid request from ip=167.94.138.53: Invalid HTTP Version: (2, 0)
+[2025-11-30 01:06:23 +0000] [2258341] [WARNING] Invalid request from ip=167.94.138.169: Invalid HTTP Version: (2, 0)
+[2025-12-01 02:05:46 +0000] [2258341] [WARNING] Invalid request from ip=167.94.138.62: Invalid HTTP Version: (2, 0)
+[2025-12-02 03:05:12 +0000] [2258342] [WARNING] Invalid request from ip=167.94.138.39: Invalid HTTP Version: (2, 0)
+[2025-12-03 04:07:27 +0000] [2258341] [WARNING] Invalid request from ip=66.132.153.120: Invalid HTTP Version: (2, 0)
+[2025-12-04 04:56:22 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.187: Invalid HTTP Version: (2, 0)
+[2025-12-05 06:02:43 +0000] [2258342] [WARNING] Invalid request from ip=167.94.138.35: Invalid HTTP Version: (2, 0)
+[2025-12-06 07:02:29 +0000] [2258342] [WARNING] Invalid request from ip=167.94.138.190: Invalid HTTP Version: (2, 0)
+[2025-12-07 08:03:27 +0000] [2258341] [WARNING] Invalid request from ip=66.132.153.119: Invalid HTTP Version: (2, 0)
+[2025-12-08 09:04:15 +0000] [2258343] [WARNING] Invalid request from ip=162.142.125.211: Invalid HTTP Version: (2, 0)
+[2025-12-09 08:09:41 +0000] [2258342] [WARNING] Invalid request from ip=167.94.138.200: Invalid HTTP Version: (2, 0)
+[2025-12-10 09:04:47 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.167: Invalid HTTP Version: (2, 0)
+[2025-12-11 10:02:58 +0000] [2258341] [WARNING] Invalid request from ip=162.142.125.47: Invalid HTTP Version: (2, 0)
+[2025-12-12 11:00:47 +0000] [2258342] [WARNING] Invalid request from ip=167.94.138.53: Invalid HTTP Version: (2, 0)
+[2025-12-13 12:03:41 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.60: Invalid HTTP Version: (2, 0)
+[2025-12-14 13:02:01 +0000] [2258343] [WARNING] Invalid request from ip=206.168.34.63: Invalid HTTP Version: (2, 0)
+[2025-12-15 14:11:15 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.35: Invalid HTTP Version: (2, 0)
+[2025-12-16 14:55:56 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.199: Invalid HTTP Version: (2, 0)
+[2025-12-17 15:56:02 +0000] [2258341] [WARNING] Invalid request from ip=167.94.138.194: Invalid HTTP Version: (2, 0)
+[2025-12-18 16:56:38 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.124: Invalid HTTP Version: (2, 0)
+[2025-12-19 18:05:30 +0000] [2258341] [WARNING] Invalid request from ip=167.94.138.54: Invalid HTTP Version: (2, 0)
+[2025-12-20 19:04:34 +0000] [2258343] [WARNING] Invalid request from ip=162.142.125.201: Invalid HTTP Version: (2, 0)
+[2025-12-21 20:01:37 +0000] [2258343] [WARNING] Invalid request from ip=162.142.125.193: Invalid HTTP Version: (2, 0)
+[2025-12-22 21:08:18 +0000] [2258341] [WARNING] Invalid request from ip=167.94.138.182: Invalid HTTP Version: (2, 0)
+[2025-12-23 22:10:02 +0000] [2258341] [WARNING] Invalid request from ip=66.132.153.119: Invalid HTTP Version: (2, 0)
+[2025-12-24 23:01:19 +0000] [2258343] [WARNING] Invalid request from ip=66.132.153.119: Invalid HTTP Version: (2, 0)
+[2025-12-24 23:04:04 +0000] [2258340] [CRITICAL] WORKER TIMEOUT (pid:2258342)
+[2025-12-24 23:04:04 +0000] [2258342] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 274, in parse
+    line, rbuf = self.read_line(unreader, buf, self.limit_request_line)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 326, in read_line
+    self.get_data(unreader, buf)
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/projects/tours/backend/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-12-24 23:04:04 +0000] [2258342] [INFO] Worker exiting (pid: 2258342)
+[2025-12-24 23:04:05 +0000] [2258340] [ERROR] Worker (pid:2258342) was sent SIGKILL! Perhaps out of memory?
+[2025-12-24 23:04:05 +0000] [2788369] [INFO] Booting worker with pid: 2788369
+[2025-12-26 00:00:33 +0000] [2258343] [WARNING] Invalid request from ip=167.94.138.35: Invalid HTTP Version: (2, 0)
+[2025-12-27 00:59:11 +0000] [2258343] [WARNING] Invalid request from ip=162.142.125.114: Invalid HTTP Version: (2, 0)
+[2025-12-28 02:01:23 +0000] [2258343] [WARNING] Invalid request from ip=66.132.153.112: Invalid HTTP Version: (2, 0)
+[2025-12-29 03:01:49 +0000] [2258341] [WARNING] Invalid request from ip=162.142.125.201: Invalid HTTP Version: (2, 0)
+[2025-12-29 04:42:00 +0000] [796] [INFO] Starting gunicorn 23.0.0
+[2025-12-29 04:42:00 +0000] [796] [INFO] Listening at: http://0.0.0.0:8001 (796)
+[2025-12-29 04:42:00 +0000] [796] [INFO] Using worker: sync
+[2025-12-29 04:42:00 +0000] [853] [INFO] Booting worker with pid: 853
+[2025-12-29 04:42:01 +0000] [860] [INFO] Booting worker with pid: 860
+[2025-12-29 04:42:01 +0000] [863] [INFO] Booting worker with pid: 863
+[2025-12-30 04:02:23 +0000] [853] [WARNING] Invalid request from ip=167.94.138.52: Invalid HTTP Version: (2, 0)
+[2025-12-31 08:44:13 +0000] [863] [WARNING] Invalid request from ip=167.94.138.55: Invalid HTTP Version: (2, 0)
+[2025-12-31 08:55:49 +0000] [860] [WARNING] Invalid request from ip=172.104.241.98: Invalid HTTP request line: ''
+[2025-12-31 08:55:49 +0000] [853] [WARNING] Invalid request from ip=172.104.241.98: Invalid HTTP Version: 'RTSP/1.0'
+[2025-12-31 08:56:04 +0000] [853] [WARNING] Invalid request from ip=172.104.241.98: Invalid HTTP request line: 'HELP'
+[2025-12-31 08:56:09 +0000] [853] [WARNING] Invalid request from ip=172.104.241.98: Invalid HTTP request line: '\x03\x00\x00*%à\x00\x00\x00\x00\x00Cookie: mstshash=nmap'
+[2025-12-31 08:56:44 +0000] [853] [WARNING] Invalid request from ip=172.104.241.98: Invalid HTTP Version: 'SIP/2.0'
+[2026-01-01 13:15:39 +0000] [860] [WARNING] Invalid request from ip=167.94.138.35: Invalid HTTP Version: (2, 0)
+[2026-01-02 13:12:34 +0000] [853] [WARNING] Invalid request from ip=172.235.181.226: Invalid HTTP request line: ''
+[2026-01-02 13:12:34 +0000] [860] [WARNING] Invalid request from ip=172.235.181.226: Invalid HTTP Version: 'RTSP/1.0'
+[2026-01-02 13:12:49 +0000] [853] [WARNING] Invalid request from ip=172.235.181.226: Invalid HTTP request line: 'HELP'
+[2026-01-02 13:12:54 +0000] [860] [WARNING] Invalid request from ip=172.235.181.226: Invalid HTTP request line: '\x03\x00\x00*%à\x00\x00\x00\x00\x00Cookie: mstshash=nmap'
+[2026-01-02 13:13:29 +0000] [860] [WARNING] Invalid request from ip=172.235.181.226: Invalid HTTP Version: 'SIP/2.0'
+[2026-01-02 14:02:46 +0000] [860] [WARNING] Invalid request from ip=66.132.153.112: Invalid HTTP Version: (2, 0)
+[2026-01-03 08:55:06 +0000] [860] [WARNING] Invalid request from ip=66.132.153.141: Invalid HTTP Version: (2, 0)
+[2026-01-04 10:11:15 +0000] [860] [WARNING] Invalid request from ip=66.132.153.118: Invalid HTTP Version: (2, 0)
+[2026-01-05 11:03:58 +0000] [860] [WARNING] Invalid request from ip=167.94.138.123: Invalid HTTP Version: (2, 0)
+[2026-01-06 07:04:32 +0000] [863] [WARNING] Invalid request from ip=3.130.96.91: Invalid HTTP request line: 'SSH-2.0-Go'
+[2026-01-06 12:01:38 +0000] [853] [WARNING] Invalid request from ip=162.142.125.122: Invalid HTTP Version: (2, 0)
+[2026-01-07 17:27:51 +0000] [863] [WARNING] Invalid request from ip=162.142.125.34: Invalid HTTP Version: (2, 0)
+[2026-01-09 06:04:33 +0000] [863] [WARNING] Invalid request from ip=167.94.138.119: Invalid HTTP Version: (2, 0)
+[2026-01-10 07:03:26 +0000] [863] [WARNING] Invalid request from ip=167.94.138.53: Invalid HTTP Version: (2, 0)
+[2026-01-11 08:01:59 +0000] [860] [WARNING] Invalid request from ip=167.94.138.57: Invalid HTTP Version: (2, 0)
+[2026-01-12 15:10:15 +0000] [860] [WARNING] Invalid request from ip=167.94.138.33: Invalid HTTP Version: (2, 0)

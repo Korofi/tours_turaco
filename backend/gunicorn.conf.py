@@ -1,0 +1,12 @@
+bind = "0.0.0.0:8001"
+workers = 3
+worker_class = "sync"
+timeout = 120
+keepalive = 2
+max_requests = 1000
+max_requests_jitter = 100
+daemon = False
+pidfile = "/tmp/gunicorn_tours.pid"
+accesslog = "/opt/projects/tours/backend/gunicorn_access.log"
+errorlog = "/opt/projects/tours/backend/gunicorn_error.log"
+loglevel = "info"

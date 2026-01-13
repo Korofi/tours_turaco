@@ -1,0 +1,189 @@
+/* Enhanced Category Details Styles */
+.category-hero-enhanced .main-category-image img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.category-hero-enhanced .main-category-image:hover img {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+
+.category-hero-enhanced .side-image-container {
+    transition: all 0.3s ease;
+}
+
+.category-hero-enhanced .side-image-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.category-stats .stat-item {
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.category-stats .stat-item:hover {
+    background-color: #fff !important;
+    border-color: #dee2e6;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+.what-to-expect-section .expectation-item {
+    transition: all 0.3s ease;
+}
+
+.what-to-expect-section .expectation-item:hover {
+    transform: translateY(-5px);
+}
+
+.what-to-expect-section .icon-circle {
+    transition: all 0.3s ease;
+}
+
+.what-to-expect-section .expectation-item:hover .icon-circle {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Enhanced Sidebar Styles */
+.sidebar-area .widget {
+    transition: all 0.3s ease;
+}
+
+.sidebar-area .widget:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.sidebar-area .widget-content {
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.sidebar-area .widget:hover .widget-content {
+    border-left-color: #0d6efd;
+}
+
+.help-widget-content {
+    background-image: 
+        linear-gradient(135deg, #667eea 0%, #764ba2 100%),
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" patternUnits="userSpaceOnUse" width="100" height="100"><circle cx="20" cy="20" r="1" fill="white" fill-opacity="0.1"/><circle cx="80" cy="80" r="1" fill="white" fill-opacity="0.1"/><circle cx="40" cy="60" r="1" fill="white" fill-opacity="0.05"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+}
+
+/* Compact sections to reduce scrolling */
+.space {
+    padding: 60px 0 40px;
+}
+
+.category-hero-enhanced {
+    margin-bottom: 2rem !important;
+}
+
+.category-info-section {
+    margin-bottom: 2rem !important;
+}
+
+.what-to-expect-section {
+    margin-bottom: 2rem !important;
+    padding: 2rem !important;
+}
+
+/* Smooth animations */
+.transition-all {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Professional hover effects */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Image gallery enhancements */
+.view-more-overlay {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.side-image-container:hover .view-more-overlay {
+    opacity: 1;
+}
+
+/* Professional loading states */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Enhanced category links */
+.widget_categories a {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.widget_categories a:hover {
+    background-color: #f8f9fa !important;
+    border-color: #dee2e6 !important;
+    transform: translateX(8px) !important;
+}
+
+/* Professional responsive adjustments */
+@media (max-width: 768px) {
+    .space {
+        padding: 40px 0 30px;
+    }
+    
+    .category-hero-enhanced .main-category-image {
+        margin-bottom: 1rem;
+    }
+    
+    .category-hero-enhanced .main-category-image img {
+        height: 250px !important;
+    }
+    
+    .category-hero-enhanced .side-image-container img {
+        height: 120px !important;
+    }
+    
+    .what-to-expect-section .row > div {
+        margin-bottom: 1rem;
+    }
+    
+    .sidebar-area {
+        margin-top: 2rem;
+    }
+}
+
+/* Professional shadow effects */
+.shadow-professional {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important;
+}
+
+.shadow-professional:hover {
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12) !important;
+}
+
+/* Enhanced form controls */
+.form-control {
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+/* Professional countdown styling */
+.countdown {
+    font-family: 'Courier New', monospace;
+    background: rgba(255, 193, 7, 0.1);
+    border-radius: 8px;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+}

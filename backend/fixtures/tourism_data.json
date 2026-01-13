@@ -1,0 +1,4549 @@
+[
+{
+    "model": "tourism.category",
+    "pk": 1,
+    "fields": {
+        "name": "Spice Tour",
+        "slug": "spice-tour",
+        "description": "Your opportunity to experience tropical spices and fruits that made Zanzibar nicknamed as “Spice \"",
+        "image": "categories/spice-tour_J57pEdx.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.345Z",
+        "updated_at": "2025-09-05T09:19:26.642Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 2,
+    "fields": {
+        "name": "Uzi Kayaking",
+        "slug": "uzi-kayaking",
+        "description": "Escape the crowds and paddle into a world of natural beauty and cultural charm with our Uzi Island Kayaking Tour. Located off the southern coast of Zanzibar, Uzi Island offers a rare opportunity to explore pristine mangroves, traditional Swahili villages, and untouched marine life — all from the seat of your kayak.",
+        "image": "categories/uzi-kayak.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.351Z",
+        "updated_at": "2025-09-05T10:14:05.690Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 3,
+    "fields": {
+        "name": "Jozani Tours",
+        "slug": "jozani-tours",
+        "description": "Nature and biodiversity at its best! Never miss a visit to the largest natural forest in Zanzibar, Jozani, the only National Park in Zanzibar and UNESCO recognized natural World Heritage Site. This 3hrs guided tour takes you to Jozani natural forest, Southeast of the Island.",
+        "image": "categories/jozani-tour.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.354Z",
+        "updated_at": "2025-09-05T09:56:38.725Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 4,
+    "fields": {
+        "name": "Parasailing",
+        "slug": "parasailing-tour",
+        "description": "Experience the thrill of parasailing and enjoy stunning views of Zanzibar! Whether you’re a fan of water sports or just looking to soak in the beauty of the island, parasailing is the perfect adventure when visiting Zanzibar. Fly solo or with your partner or friends. The entire excursion lasts between 30 to 60 minutes including boat ride, but will also depend on the number of people, the flight time is normally from 10 to 12 minutes per person.",
+        "image": "categories/parasailing-tour.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.356Z",
+        "updated_at": "2025-09-05T10:47:25.036Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 5,
+    "fields": {
+        "name": "Quad Bike Adventure",
+        "slug": "quad-bike-adventure",
+        "description": "A different adventure yet same memories, awesome!  Join this half-day off-road adventure with either the morning tour (starting at 9 AM) or in the afternoon (at 2 PM). You will self-drive a quad bike, roam through some agricultural farms, admire the giant baobab trees and emerge through remote African villages and see a typical fishermen’s village.",
+        "image": "categories/bike-rider.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.358Z",
+        "updated_at": "2025-09-05T10:09:15.396Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 6,
+    "fields": {
+        "name": "Horse Riding",
+        "slug": "horse-riding",
+        "description": "you can book a variety of unique ride types to suit your interests; Morning beach rides, evening beach rides which include the sunset, swimming with horses in the ocean and Riding in the local villages.",
+        "image": "categories/horse-riding.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.360Z",
+        "updated_at": "2025-09-05T10:42:28.102Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 7,
+    "fields": {
+        "name": "Sunset Cruise",
+        "slug": "sunset-cruise",
+        "description": "Discover a full-day excursion to the scenic northern region of Zanzibar at Nungwi Beach. Our tour promises an unforgettable experience that seamlessly blends two remarkable activities. Begin your tour with an exhilarating visit to a turtles aquarium, where you’ll have the unique opportunity to feed and swim alongside these magnificent sea turtles. Immerse yourself in their world and forge a connection with these ancient and awe-inspiring creatures.",
+        "image": "categories/sunset-cruise.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.362Z",
+        "updated_at": "2025-09-05T10:30:31.146Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 8,
+    "fields": {
+        "name": "Prison Island",
+        "slug": "prison-island",
+        "description": "The tour is partly heritage discovery yet partly adventure! Take a boat ride to the Prison island, about 5.6km off the Stone Town. Attractions include a building that was meant to be a prison but never saw an inmate, giant Aldabra’s tortoises and the warm Indian Ocean waters which is ideal for swimming and snorkelling.",
+        "image": "categories/prison-island.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.364Z",
+        "updated_at": "2025-09-05T10:01:19.438Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 9,
+    "fields": {
+        "name": "Snorkeling",
+        "slug": "snorkeling",
+        "description": "The journey will lead you to the captivating Bawe Island reef, where you’ll have the chance to swim alongside a multitude of vibrant fish species and discover the enchanting world of colorful starfish and graceful sea lions.",
+        "image": "categories/snorkeling-zbar.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.367Z",
+        "updated_at": "2025-09-05T10:26:25.988Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 10,
+    "fields": {
+        "name": "Dolphin Tours",
+        "slug": "dolphin-tour",
+        "description": "Zanzibar. Discover the home to a quaint fishing village, and witness schools of dolphins hopping in the clear blue ocean while on a boat tour. You can also jump and swim with these beautiful creatures.",
+        "image": "categories/dolphin-tours.png",
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.369Z",
+        "updated_at": "2025-09-05T10:36:47.276Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 11,
+    "fields": {
+        "name": "Town Tour",
+        "slug": "town-tours",
+        "description": "The old town which met three criteria for entry into a World Heritage Site… and remained so since its inscription in mid-1990s. Never miss this tour while in Zanzibar. The mysterious Sultan (Seyyid) Said’s dynasty, site for the shortest war in world’s history, the architecture, narrow streets …. the list is endless but awaits you to be discovered!",
+        "image": "categories/stone-town_8jmgUTb.png",
+        "is_active": true,
+        "created_at": "2025-09-02T18:44:23.426Z",
+        "updated_at": "2025-09-05T09:51:24.474Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 12,
+    "fields": {
+        "name": "Sand Bank",
+        "slug": "sand-banks",
+        "description": "Helpful tips for travelers",
+        "image": "categories/sand-bank.png",
+        "is_active": true,
+        "created_at": "2025-09-04T07:35:26.846Z",
+        "updated_at": "2025-09-05T10:57:23.088Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 13,
+    "fields": {
+        "name": "Manyara Tour",
+        "slug": "manyara-tour",
+        "description": "Wildlife",
+        "image": "categories/manyara-tour.png",
+        "is_active": true,
+        "created_at": "2025-09-05T11:49:15.238Z",
+        "updated_at": "2025-09-05T11:49:15.238Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 14,
+    "fields": {
+        "name": "Mikumi Tour",
+        "slug": "mikumi-tour",
+        "description": "wildlife",
+        "image": "categories/mikumi-tour.png",
+        "is_active": true,
+        "created_at": "2025-09-05T11:50:11.856Z",
+        "updated_at": "2025-09-05T11:50:11.856Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 15,
+    "fields": {
+        "name": "Ngorongoro Tour",
+        "slug": "ngorongoro-tour",
+        "description": "Wildlife",
+        "image": "categories/ngorongoro.png",
+        "is_active": true,
+        "created_at": "2025-09-05T11:50:42.165Z",
+        "updated_at": "2025-09-05T11:50:42.165Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 16,
+    "fields": {
+        "name": "Selous Game Park",
+        "slug": "selous-game-park",
+        "description": "Wildlife",
+        "image": "categories/selous-game.png",
+        "is_active": true,
+        "created_at": "2025-09-05T12:12:24.222Z",
+        "updated_at": "2025-09-05T12:12:24.222Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 17,
+    "fields": {
+        "name": "Tarangire Park",
+        "slug": "tarangire-park",
+        "description": "Wildlife",
+        "image": "categories/tarangire-park.png",
+        "is_active": true,
+        "created_at": "2025-09-05T12:12:57.095Z",
+        "updated_at": "2025-09-05T12:12:57.095Z"
+    }
+},
+{
+    "model": "tourism.category",
+    "pk": 18,
+    "fields": {
+        "name": "Serengeti Park",
+        "slug": "serengeti-park",
+        "description": "Wildlife",
+        "image": "categories/serengeti-tour.png",
+        "is_active": true,
+        "created_at": "2025-09-05T12:13:19.998Z",
+        "updated_at": "2025-09-05T12:13:19.998Z"
+    }
+},
+{
+    "model": "tourism.destination",
+    "pk": 1,
+    "fields": {
+        "name": "Serengeti National Park",
+        "slug": "serengeti-national-park",
+        "category": 6,
+        "description": "World-famous national park known for the Great Migration and abundant wildlife.",
+        "short_description": "Iconic African safari destination with incredible wildlife.",
+        "country": "Tanzania",
+        "city": "Serengeti",
+        "address": "",
+        "latitude": null,
+        "longitude": null,
+        "main_image": "destinations/ngorongoro-sasfari_aQVVtSO.png",
+        "hero_image": "destinations/hero/ngorongoro-sasfari_W6QAQr7.png",
+        "price": "1200.00",
+        "difficulty": "moderate",
+        "duration_days": 4,
+        "max_group_size": 10,
+        "min_age": 0,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "important_notes": "",
+        "best_time_to_visit": "",
+        "local_cuisine": "",
+        "local_culture": "",
+        "transportation": "",
+        "accommodation_info": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.372Z",
+        "updated_at": "2025-09-04T01:18:56.784Z"
+    }
+},
+{
+    "model": "tourism.destination",
+    "pk": 2,
+    "fields": {
+        "name": "Mount Kilimanjaro",
+        "slug": "mount-kilimanjaro",
+        "category": 4,
+        "description": "Africa's highest peak offering challenging climbs and stunning views.",
+        "short_description": "Challenge yourself with Africa's highest mountain.",
+        "country": "Tanzania",
+        "city": "Moshi",
+        "address": "",
+        "latitude": null,
+        "longitude": null,
+        "main_image": "destinations/uganda-safari.png",
+        "hero_image": "destinations/hero/uganda-safari.png",
+        "price": "2500.00",
+        "difficulty": "hard",
+        "duration_days": 7,
+        "max_group_size": 10,
+        "min_age": 0,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "important_notes": "",
+        "best_time_to_visit": "",
+        "local_cuisine": "",
+        "local_culture": "",
+        "transportation": "",
+        "accommodation_info": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.377Z",
+        "updated_at": "2025-09-04T01:18:31.335Z"
+    }
+},
+{
+    "model": "tourism.destination",
+    "pk": 3,
+    "fields": {
+        "name": "Zanzibar Beach",
+        "slug": "zanzibar-beach",
+        "category": 3,
+        "description": "Paradise island with white sandy beaches and crystal clear waters.",
+        "short_description": "Tropical paradise with pristine beaches.",
+        "country": "Tanzania",
+        "city": "Zanzibar",
+        "address": "",
+        "latitude": null,
+        "longitude": null,
+        "main_image": "destinations/ngorongoro-sasfari.png",
+        "hero_image": "destinations/hero/ngorongoro-sasfari.png",
+        "price": "800.00",
+        "difficulty": "easy",
+        "duration_days": 5,
+        "max_group_size": 10,
+        "min_age": 0,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "important_notes": "",
+        "best_time_to_visit": "",
+        "local_cuisine": "",
+        "local_culture": "",
+        "transportation": "",
+        "accommodation_info": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.379Z",
+        "updated_at": "2025-09-03T16:37:57.510Z"
+    }
+},
+{
+    "model": "tourism.destination",
+    "pk": 4,
+    "fields": {
+        "name": "Ngorongoro Crater",
+        "slug": "ngorongoro-crater",
+        "category": 6,
+        "description": "UNESCO World Heritage site with incredible wildlife diversity.",
+        "short_description": "Natural wonder with diverse wildlife.",
+        "country": "Tanzania",
+        "city": "Ngorongoro",
+        "address": "",
+        "latitude": null,
+        "longitude": null,
+        "main_image": "",
+        "hero_image": "",
+        "price": "950.00",
+        "difficulty": "easy",
+        "duration_days": 2,
+        "max_group_size": 10,
+        "min_age": 0,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "important_notes": "",
+        "best_time_to_visit": "",
+        "local_cuisine": "",
+        "local_culture": "",
+        "transportation": "",
+        "accommodation_info": "",
+        "featured": false,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.382Z",
+        "updated_at": "2025-09-02T10:59:18.382Z"
+    }
+},
+{
+    "model": "tourism.destination",
+    "pk": 5,
+    "fields": {
+        "name": "Stone Town",
+        "slug": "stone-town",
+        "category": 2,
+        "description": "Historic town with rich cultural heritage and architecture.",
+        "short_description": "Historic cultural center of Zanzibar.",
+        "country": "Tanzania",
+        "city": "Zanzibar",
+        "address": "",
+        "latitude": null,
+        "longitude": null,
+        "main_image": "",
+        "hero_image": "",
+        "price": "400.00",
+        "difficulty": "easy",
+        "duration_days": 2,
+        "max_group_size": 10,
+        "min_age": 0,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "important_notes": "",
+        "best_time_to_visit": "",
+        "local_cuisine": "",
+        "local_culture": "",
+        "transportation": "",
+        "accommodation_info": "",
+        "featured": false,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.385Z",
+        "updated_at": "2025-09-02T10:59:18.385Z"
+    }
+},
+{
+    "model": "tourism.destination",
+    "pk": 6,
+    "fields": {
+        "name": "Said Mohamed Ahmed",
+        "slug": "said-mohamed-ahmed",
+        "category": 4,
+        "description": "dfsdfsdf",
+        "short_description": "Tropical paradise with pristine beaches.",
+        "country": "Tanzania",
+        "city": "Zanzibar",
+        "address": "Migombani\r\nP.O.Box 3481",
+        "latitude": null,
+        "longitude": null,
+        "main_image": "destinations/mikumi-safari.png",
+        "hero_image": "destinations/hero/mikumi-safari.png",
+        "price": "1000.00",
+        "difficulty": "easy",
+        "duration_days": 2,
+        "max_group_size": 10,
+        "min_age": 0,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "important_notes": "",
+        "best_time_to_visit": "",
+        "local_cuisine": "",
+        "local_culture": "",
+        "transportation": "",
+        "accommodation_info": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-03T16:57:26.897Z",
+        "updated_at": "2025-09-03T17:31:42.842Z"
+    }
+},
+{
+    "model": "tourism.destination",
+    "pk": 7,
+    "fields": {
+        "name": "Testing",
+        "slug": "testing",
+        "category": 9,
+        "description": "zfsdfsds",
+        "short_description": "Tropical paradise with pristine beaches.",
+        "country": "Tanzania",
+        "city": "Zanzibar",
+        "address": "Migombani\r\nP.O.Box 3481",
+        "latitude": null,
+        "longitude": null,
+        "main_image": "destinations/kenya_safari.png",
+        "hero_image": "destinations/hero/kenya_safari.png",
+        "price": "1000.00",
+        "difficulty": "easy",
+        "duration_days": 1,
+        "max_group_size": 10,
+        "min_age": 0,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "important_notes": "",
+        "best_time_to_visit": "",
+        "local_cuisine": "",
+        "local_culture": "",
+        "transportation": "",
+        "accommodation_info": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-03T17:14:55.778Z",
+        "updated_at": "2025-09-04T01:14:57.432Z"
+    }
+},
+{
+    "model": "tourism.destinationimage",
+    "pk": 1,
+    "fields": {
+        "destination": 3,
+        "image": "destinations/gallery/ngorongoro-sasfari.png",
+        "caption": "",
+        "is_featured": false,
+        "order": 0
+    }
+},
+{
+    "model": "tourism.destinationimage",
+    "pk": 2,
+    "fields": {
+        "destination": 6,
+        "image": "destinations/gallery/mikumi-safari.png",
+        "caption": "",
+        "is_featured": false,
+        "order": 0
+    }
+},
+{
+    "model": "tourism.destinationimage",
+    "pk": 3,
+    "fields": {
+        "destination": 7,
+        "image": "destinations/gallery/kenya_safari.png",
+        "caption": "",
+        "is_featured": false,
+        "order": 0
+    }
+},
+{
+    "model": "tourism.tour",
+    "pk": 1,
+    "fields": {
+        "name": "Selous Day Trip Safari From Zanzibar",
+        "slug": "selous-safari-zanzibar",
+        "tour_type": "adventure",
+        "description": "Experience the best of Tanzania's wildlife in this comprehensive safari tour.",
+        "short_description": "the perfect adventure for travelers who want a true safari experience without spending multiple days in the wild.",
+        "main_image": "tours/selous-reserve.png",
+        "hero_image": "tours/hero/selous-reserve.png",
+        "price": "70.00",
+        "duration_days": 1,
+        "duration_nights": 0,
+        "max_group_size": 15,
+        "min_group_size": 1,
+        "difficulty_level": "easy",
+        "includes": "All meals, accommodation, game drives, park fees",
+        "excludes": "",
+        "itinerary": "Day 1-3: Serengeti, Day 4-6: Ngorongoro, Day 7-10: Tarangire",
+        "departure_location": "Zanzibar Airport",
+        "return_location": "Zanzibar Airport",
+        "departure_time": null,
+        "return_time": null,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "physical_requirements": "",
+        "age_restrictions": "",
+        "safety_information": "",
+        "cancellation_policy": "",
+        "meeting_point": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.388Z",
+        "updated_at": "2025-09-05T12:45:40.169Z",
+        "destinations": [
+            2,
+            1
+        ]
+    }
+},
+{
+    "model": "tourism.tour",
+    "pk": 2,
+    "fields": {
+        "name": "Mikumi day Trip Safari from Zanzibar",
+        "slug": "mikumi-safari-zanzibar",
+        "tour_type": "wildlife",
+        "description": "Conquer Africa's highest peak with experienced guides.",
+        "short_description": "This one-day adventure is designed to give you the ultimate safari experience without taking up too much of your beach time.",
+        "main_image": "tours/mikumi-pak.png",
+        "hero_image": "tours/hero/mikumi-pak.png",
+        "price": "2800.00",
+        "duration_days": 8,
+        "duration_nights": 7,
+        "max_group_size": 15,
+        "min_group_size": 1,
+        "difficulty_level": "easy",
+        "includes": "Guide, porters, camping equipment, meals",
+        "excludes": "",
+        "itinerary": "Day 1: Machame Gate to Machame Camp, Day 2-7: Summit ascent",
+        "departure_location": "Moshi",
+        "return_location": "Moshi",
+        "departure_time": null,
+        "return_time": null,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "physical_requirements": "",
+        "age_restrictions": "",
+        "safety_information": "",
+        "cancellation_policy": "",
+        "meeting_point": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.394Z",
+        "updated_at": "2025-09-05T12:31:21.506Z",
+        "destinations": [
+            2
+        ]
+    }
+},
+{
+    "model": "tourism.tour",
+    "pk": 3,
+    "fields": {
+        "name": "Zanzibar Cultural & Beach Tour",
+        "slug": "zanzibar-cultural-beach-tour",
+        "tour_type": "cultural",
+        "description": "Combine cultural exploration with beach relaxation.",
+        "short_description": "Perfect blend of culture and relaxation.",
+        "main_image": "tours/nungwi-beach.png",
+        "hero_image": "tours/hero/nungwi-beach.png",
+        "price": "40.00",
+        "duration_days": 6,
+        "duration_nights": 5,
+        "max_group_size": 15,
+        "min_group_size": 1,
+        "difficulty_level": "easy",
+        "includes": "Hotel, cultural tours, spice tour, beach activities",
+        "excludes": "",
+        "itinerary": "Day 1-2: Stone Town, Day 3-6: Beach resort",
+        "departure_location": "Zanzibar Town",
+        "return_location": "Nungwi",
+        "departure_time": null,
+        "return_time": null,
+        "overview": "",
+        "highlights": "",
+        "what_to_expect": "",
+        "what_to_bring": "",
+        "physical_requirements": "",
+        "age_restrictions": "",
+        "safety_information": "",
+        "cancellation_policy": "",
+        "meeting_point": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.398Z",
+        "updated_at": "2025-09-05T14:39:35.461Z",
+        "destinations": [
+            3,
+            5
+        ]
+    }
+},
+{
+    "model": "tourism.activity",
+    "pk": 1,
+    "fields": {
+        "name": "Game Drive Safari",
+        "slug": "game-drive-safari",
+        "activity_type": "outdoor",
+        "description": "Professional guided game drive through the national park.",
+        "short_description": "Spot the Big Five on a guided safari.",
+        "main_image": "",
+        "price": "150.00",
+        "duration_hours": "8.00",
+        "min_participants": 1,
+        "max_participants": 6,
+        "min_age": 0,
+        "difficulty_level": "easy",
+        "equipment_provided": "",
+        "requirements": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.403Z",
+        "updated_at": "2025-09-02T10:59:18.403Z",
+        "destinations": [
+            1,
+            4
+        ]
+    }
+},
+{
+    "model": "tourism.activity",
+    "pk": 2,
+    "fields": {
+        "name": "Scuba Diving",
+        "slug": "scuba-diving",
+        "activity_type": "water",
+        "description": "Explore the underwater world with certified instructors.",
+        "short_description": "Discover marine life in crystal clear waters.",
+        "main_image": "",
+        "price": "75.00",
+        "duration_hours": "4.00",
+        "min_participants": 1,
+        "max_participants": 8,
+        "min_age": 0,
+        "difficulty_level": "easy",
+        "equipment_provided": "",
+        "requirements": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.409Z",
+        "updated_at": "2025-09-02T10:59:18.409Z",
+        "destinations": [
+            3
+        ]
+    }
+},
+{
+    "model": "tourism.activity",
+    "pk": 3,
+    "fields": {
+        "name": "Cultural Village Tour",
+        "slug": "cultural-village-tour",
+        "activity_type": "cultural",
+        "description": "Visit local villages and experience traditional life.",
+        "short_description": "Authentic cultural immersion experience.",
+        "main_image": "",
+        "price": "45.00",
+        "duration_hours": "6.00",
+        "min_participants": 1,
+        "max_participants": 15,
+        "min_age": 0,
+        "difficulty_level": "easy",
+        "equipment_provided": "",
+        "requirements": "",
+        "featured": false,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.414Z",
+        "updated_at": "2025-09-02T10:59:18.414Z",
+        "destinations": [
+            5
+        ]
+    }
+},
+{
+    "model": "tourism.resort",
+    "pk": 1,
+    "fields": {
+        "name": "Serengeti Safari Lodge",
+        "slug": "serengeti-safari-lodge",
+        "destination": 1,
+        "description": "Luxury safari lodge overlooking the Serengeti plains.",
+        "short_description": "Luxury accommodation in the heart of Serengeti.",
+        "address": "Central Serengeti, Tanzania",
+        "star_rating": 5,
+        "main_image": "",
+        "price_per_night": "450.00",
+        "total_rooms": 50,
+        "amenities": "Spa, Restaurant, Game viewing deck, Wi-Fi",
+        "policies": "",
+        "check_in_time": "14:00:00",
+        "check_out_time": "11:00:00",
+        "contact_phone": "",
+        "contact_email": "",
+        "website": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.419Z",
+        "updated_at": "2025-09-02T10:59:18.419Z"
+    }
+},
+{
+    "model": "tourism.resort",
+    "pk": 2,
+    "fields": {
+        "name": "Zanzibar Beach Resort",
+        "slug": "zanzibar-beach-resort",
+        "destination": 3,
+        "description": "Beachfront resort with stunning ocean views.",
+        "short_description": "Paradise beachfront resort.",
+        "address": "Nungwi Beach, Zanzibar",
+        "star_rating": 4,
+        "main_image": "",
+        "price_per_night": "280.00",
+        "total_rooms": 100,
+        "amenities": "Pool, Beach access, Restaurant, Spa, Dive center",
+        "policies": "",
+        "check_in_time": "15:00:00",
+        "check_out_time": "12:00:00",
+        "contact_phone": "",
+        "contact_email": "",
+        "website": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.422Z",
+        "updated_at": "2025-09-02T10:59:18.422Z"
+    }
+},
+{
+    "model": "tourism.tourguide",
+    "pk": 1,
+    "fields": {
+        "first_name": "John",
+        "last_name": "Mwangi",
+        "slug": "john-mwangi",
+        "bio": "Experienced safari guide with 15 years of experience in East African wildlife.",
+        "experience_years": 15,
+        "languages": "en,sw",
+        "profile_image": "",
+        "contact_phone": "",
+        "contact_email": "john.mwangi@tourism.com",
+        "hourly_rate": "25.00",
+        "daily_rate": "150.00",
+        "certifications": "Wildlife Guide Certification, First Aid Certified",
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.426Z",
+        "updated_at": "2025-09-02T10:59:18.426Z",
+        "specializations": [
+            6,
+            1
+        ],
+        "destinations": [
+            2,
+            1
+        ]
+    }
+},
+{
+    "model": "tourism.tourguide",
+    "pk": 2,
+    "fields": {
+        "first_name": "Amina",
+        "last_name": "Hassan",
+        "slug": "amina-hassan",
+        "bio": "Cultural heritage specialist and certified mountain guide.",
+        "experience_years": 12,
+        "languages": "en,ar,sw",
+        "profile_image": "",
+        "contact_phone": "",
+        "contact_email": "amina.hassan@tourism.com",
+        "hourly_rate": "30.00",
+        "daily_rate": "180.00",
+        "certifications": "Mountain Guide Certification, Cultural Heritage Specialist",
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.434Z",
+        "updated_at": "2025-09-02T10:59:18.434Z",
+        "specializations": [
+            6,
+            1
+        ],
+        "destinations": [
+            2,
+            1
+        ]
+    }
+},
+{
+    "model": "tourism.service",
+    "pk": 1,
+    "fields": {
+        "name": "Airport Transfer",
+        "slug": "airport-transfer",
+        "service_type": "transport",
+        "description": "Comfortable airport transfer service to your hotel.",
+        "short_description": "Reliable airport transportation.",
+        "main_image": "",
+        "price": "35.00",
+        "duration": "per trip",
+        "features": "Professional driver, Air conditioning, On-time guarantee",
+        "terms_conditions": "",
+        "contact_info": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.441Z",
+        "updated_at": "2025-09-02T10:59:18.441Z",
+        "available_destinations": []
+    }
+},
+{
+    "model": "tourism.service",
+    "pk": 2,
+    "fields": {
+        "name": "Equipment Rental",
+        "slug": "equipment-rental",
+        "service_type": "equipment",
+        "description": "Rent climbing and camping equipment for your adventure.",
+        "short_description": "High-quality equipment rental.",
+        "main_image": "",
+        "price": "25.00",
+        "duration": "per day",
+        "features": "Quality equipment, Delivery service, Insurance included",
+        "terms_conditions": "",
+        "contact_info": "",
+        "featured": false,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.444Z",
+        "updated_at": "2025-09-02T10:59:18.444Z",
+        "available_destinations": []
+    }
+},
+{
+    "model": "tourism.service",
+    "pk": 3,
+    "fields": {
+        "name": "testing",
+        "slug": "testing",
+        "service_type": "transport",
+        "description": "sdfsdfsdf",
+        "short_description": "dsfsdfsd",
+        "main_image": "services/4-days-zanzibar-beach-holidays-1.jpg",
+        "price": "1000.00",
+        "duration": "7 days",
+        "features": "sdfsdfsdfs",
+        "terms_conditions": "",
+        "contact_info": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T14:14:08.946Z",
+        "updated_at": "2025-09-04T14:14:08.947Z",
+        "available_destinations": []
+    }
+},
+{
+    "model": "tourism.shopitem",
+    "pk": 1,
+    "fields": {
+        "name": "Tanzania Safari T-Shirt",
+        "slug": "tanzania-safari-t-shirt",
+        "category": 1,
+        "item_type": "clothing",
+        "description": "High-quality cotton t-shirt with safari design.",
+        "short_description": "Comfortable safari-themed t-shirt.",
+        "main_image": "",
+        "price": "25.00",
+        "discount_price": null,
+        "stock_quantity": 50,
+        "sku": "TSHIRT-SAF-001",
+        "weight": null,
+        "dimensions": "",
+        "material": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.447Z",
+        "updated_at": "2025-09-02T10:59:18.447Z"
+    }
+},
+{
+    "model": "tourism.shopitem",
+    "pk": 2,
+    "fields": {
+        "name": "Handcrafted Maasai Jewelry",
+        "slug": "handcrafted-maasai-jewelry",
+        "category": 2,
+        "item_type": "souvenir",
+        "description": "Authentic handmade jewelry by local Maasai artisans.",
+        "short_description": "Authentic Maasai cultural jewelry.",
+        "main_image": "",
+        "price": "45.00",
+        "discount_price": null,
+        "stock_quantity": 25,
+        "sku": "JEWELRY-MAAS-001",
+        "weight": null,
+        "dimensions": "",
+        "material": "",
+        "featured": true,
+        "rating": "0.00",
+        "review_count": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.450Z",
+        "updated_at": "2025-09-02T10:59:18.450Z"
+    }
+},
+{
+    "model": "tourism.blog",
+    "pk": 1,
+    "fields": {
+        "title": "Top 10 Safari Tips for First-Time Visitors",
+        "slug": "top-10-safari-tips-for-first-time-visitors",
+        "author": 1,
+        "category": 6,
+        "content": "Planning your first safari can be exciting but overwhelming. Here are our top 10 tips to make your safari experience unforgettable:\n\n1. Pack the right clothing - neutral colors work best\n2. Bring quality binoculars for wildlife viewing\n3. Respect wildlife and maintain safe distances\n4. Listen to your guide's instructions\n5. Be patient - wildlife sightings can't be guaranteed\n6. Bring extra batteries for your camera\n7. Stay hydrated and protect yourself from the sun\n8. Learn about local customs and traditions\n9. Consider travel insurance\n10. Most importantly, enjoy every moment!\n\nA safari is a once-in-a-lifetime experience that will create memories to last forever.",
+        "excerpt": "Essential tips for first-time safari visitors to make the most of their African adventure.",
+        "featured_image": "",
+        "tags": "",
+        "featured": true,
+        "views_count": 0,
+        "is_published": true,
+        "published_at": null,
+        "created_at": "2025-09-02T10:59:18.469Z",
+        "updated_at": "2025-09-02T10:59:18.469Z",
+        "related_destinations": [
+            1,
+            4
+        ],
+        "related_tours": []
+    }
+},
+{
+    "model": "tourism.blog",
+    "pk": 2,
+    "fields": {
+        "title": "10 Hidden Gems to Explore This Summer",
+        "slug": "10-hidden-gems-to-explore-this-summer",
+        "author": 1,
+        "category": 12,
+        "content": "Summer is the perfect time to explore new destinations. Here are 10 hidden gems that offer incredible experiences away from the crowds.\n        \n        1. Secret Beach Cove - A pristine beach accessible only by hiking trail\n        2. Mountain Village Resort - Traditional culture meets modern comfort\n        3. Underground Cave System - Natural wonders waiting to be explored\n        4. Historic Lighthouse Trail - Coastal beauty with rich maritime history\n        5. Forest Canopy Walk - Experience nature from a bird's eye view\n        \n        Each destination offers unique experiences that create lasting memories.",
+        "excerpt": "Discover amazing off-the-beaten-path destinations that will make your summer unforgettable.",
+        "featured_image": "",
+        "tags": "travel,tips,adventure",
+        "featured": true,
+        "views_count": 0,
+        "is_published": true,
+        "published_at": null,
+        "created_at": "2025-09-04T07:35:26.850Z",
+        "updated_at": "2025-09-04T07:35:26.850Z",
+        "related_destinations": [],
+        "related_tours": []
+    }
+},
+{
+    "model": "tourism.blog",
+    "pk": 3,
+    "fields": {
+        "title": "Best Travel Photography Tips for Beginners",
+        "slug": "best-travel-photography-tips-for-beginners",
+        "author": 1,
+        "category": 12,
+        "content": "Photography is an essential part of travel. Here are the best tips for beginners:\n        \n        1. Golden Hour Magic - Shoot during sunrise and sunset\n        2. Rule of Thirds - Compose your shots for better balance\n        3. Local Culture - Respect and capture authentic moments\n        4. Equipment Essentials - What to pack for travel photography\n        5. Post-Processing Basics - Simple editing for stunning results\n        \n        With these tips, you'll come home with amazing photos that tell your travel story.",
+        "excerpt": "Learn essential photography techniques to capture stunning travel memories during your adventures.",
+        "featured_image": "",
+        "tags": "travel,tips,adventure",
+        "featured": true,
+        "views_count": 0,
+        "is_published": true,
+        "published_at": null,
+        "created_at": "2025-09-04T07:35:26.853Z",
+        "updated_at": "2025-09-04T07:35:26.853Z",
+        "related_destinations": [],
+        "related_tours": []
+    }
+},
+{
+    "model": "tourism.blog",
+    "pk": 4,
+    "fields": {
+        "title": "Sustainable Tourism: How to Travel Responsibly",
+        "slug": "sustainable-tourism-how-to-travel-responsibly",
+        "author": 1,
+        "category": 12,
+        "content": "Sustainable tourism helps preserve destinations for future generations. Here's how to travel responsibly:\n        \n        1. Choose Eco-Friendly Accommodations\n        2. Support Local Communities and Businesses\n        3. Minimize Your Environmental Impact\n        4. Respect Wildlife and Natural Habitats\n        5. Learn About Local Culture and Customs\n        \n        Every small action contributes to more sustainable tourism practices.",
+        "excerpt": "Make a positive impact on the places you visit with these sustainable travel practices.",
+        "featured_image": "",
+        "tags": "travel,tips,adventure",
+        "featured": false,
+        "views_count": 0,
+        "is_published": true,
+        "published_at": null,
+        "created_at": "2025-09-04T07:35:26.856Z",
+        "updated_at": "2025-09-04T07:35:26.856Z",
+        "related_destinations": [],
+        "related_tours": []
+    }
+},
+{
+    "model": "tourism.gallery",
+    "pk": 1,
+    "fields": {
+        "title": "gsllery",
+        "description": "adasfasfas",
+        "image": "gallery/destinations-kenya.png",
+        "category": 7,
+        "destination": 6,
+        "photographer": "asa",
+        "featured": true,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T00:55:06.093Z"
+    }
+},
+{
+    "model": "tourism.gallery",
+    "pk": 2,
+    "fields": {
+        "title": "Testing 4",
+        "description": "sfsdvdvz",
+        "image": "gallery/destinations-rwanda.png",
+        "category": 2,
+        "destination": 3,
+        "photographer": "asa",
+        "featured": true,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T01:03:49.895Z"
+    }
+},
+{
+    "model": "tourism.pricing",
+    "pk": 1,
+    "fields": {
+        "name": "Basic Safari Package",
+        "plan_type": "basic",
+        "description": "Essential safari experience with basic accommodation.",
+        "features": "Game drives, Basic lodge, Meals included, Transportation",
+        "price": "800.00",
+        "duration": "per person for 3 days",
+        "popular": false,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.453Z",
+        "updated_at": "2025-09-02T10:59:18.453Z"
+    }
+},
+{
+    "model": "tourism.pricing",
+    "pk": 2,
+    "fields": {
+        "name": "Premium Safari Package",
+        "plan_type": "premium",
+        "description": "Luxury safari with premium lodges and exclusive experiences.",
+        "features": "Luxury lodges, Private guide, All meals, Balloon safari, Photography session",
+        "price": "2200.00",
+        "duration": "per person for 5 days",
+        "popular": true,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.455Z",
+        "updated_at": "2025-09-02T10:59:18.455Z"
+    }
+},
+{
+    "model": "tourism.faq",
+    "pk": 1,
+    "fields": {
+        "question": "What is the best time to visit Tanzania for safari?",
+        "answer": "The best time for safari is during the dry season from June to October when wildlife is easier to spot around water sources.",
+        "category": 6,
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.459Z",
+        "updated_at": "2025-09-02T10:59:18.459Z"
+    }
+},
+{
+    "model": "tourism.faq",
+    "pk": 2,
+    "fields": {
+        "question": "Do I need a visa to visit Tanzania?",
+        "answer": "Most visitors need a visa. You can obtain a visa on arrival or apply online before travel. Check with your embassy for specific requirements.",
+        "category": null,
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.461Z",
+        "updated_at": "2025-09-02T10:59:18.461Z"
+    }
+},
+{
+    "model": "tourism.faq",
+    "pk": 3,
+    "fields": {
+        "question": "What should I pack for a safari?",
+        "answer": "Pack neutral-colored clothing, comfortable walking shoes, hat, sunscreen, binoculars, camera, and any personal medications.",
+        "category": 1,
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-02T10:59:18.464Z",
+        "updated_at": "2025-09-02T10:59:18.464Z"
+    }
+},
+{
+    "model": "tourism.heroslide",
+    "pk": 1,
+    "fields": {
+        "title": "Enjoy trip with us",
+        "subtitle": "slider",
+        "description": "slider",
+        "background_image": "hero_slides/slide-tour.png",
+        "primary_button_text": "Explore Tours",
+        "primary_button_link": "/tour",
+        "secondary_button_text": "Our Services",
+        "secondary_button_link": "/service",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-02T18:46:09.837Z",
+        "updated_at": "2025-09-06T09:53:00.138Z"
+    }
+},
+{
+    "model": "tourism.heroslide",
+    "pk": 2,
+    "fields": {
+        "title": "Testing",
+        "subtitle": "testing",
+        "description": "testing",
+        "background_image": "hero_slides/slider2.jpg",
+        "primary_button_text": "Explore Tours",
+        "primary_button_link": "/tour",
+        "secondary_button_text": "Our Services",
+        "secondary_button_link": "/service",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-03T15:27:29.295Z",
+        "updated_at": "2025-09-03T15:27:29.295Z"
+    }
+},
+{
+    "model": "tourism.heroslide",
+    "pk": 3,
+    "fields": {
+        "title": "Testing 2",
+        "subtitle": "Let's Go Together",
+        "description": "dafasfasf",
+        "background_image": "hero_slides/slider4.jpg",
+        "primary_button_text": "Explore Tours",
+        "primary_button_link": "/tour",
+        "secondary_button_text": "Our Services",
+        "secondary_button_link": "/service",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-03T15:43:51.402Z",
+        "updated_at": "2025-09-03T15:43:51.402Z"
+    }
+},
+{
+    "model": "tourism.aboutsection",
+    "pk": 1,
+    "fields": {
+        "subtitle": "Let's Go Together",
+        "title": "Plan Your Trip With us",
+        "description": "There are many variations of passages of available but the majority have suffered alteration in some form, by injected hum randomised words which don't look even slightly.",
+        "image1": "about/trip1-left.png",
+        "image2": "about/trip-up-right.png",
+        "image3": "about/trip-bottom-right.png",
+        "feature1_icon": "map3.svg",
+        "feature1_title": "Exclusive Trip",
+        "feature1_description": "There are many variations of passages of available but the majority.",
+        "feature2_icon": "guide.svg",
+        "feature2_title": "Professional Guide",
+        "feature2_description": "There are many variations of passages of available but the majority.",
+        "button_text": "Learn More",
+        "button_link": "/about",
+        "is_active": true,
+        "updated_at": "2025-09-03T15:31:27.059Z"
+    }
+},
+{
+    "model": "tourism.testimonial",
+    "pk": 1,
+    "fields": {
+        "reviewer_name": "Testing",
+        "reviewer_title": "Traveller",
+        "reviewer_image": "testimonials/uganda_safari.jpg",
+        "testimonial_text": "dsdfsdf",
+        "rating": 5,
+        "related_destination": 7,
+        "related_tour": 2,
+        "featured": false,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T06:34:30.982Z",
+        "updated_at": "2025-09-04T06:34:30.982Z"
+    }
+},
+{
+    "model": "tourism.testimonial",
+    "pk": 2,
+    "fields": {
+        "reviewer_name": "Sarah Johnson",
+        "reviewer_title": "Adventure Traveler",
+        "reviewer_image": "",
+        "testimonial_text": "Amazing experience! The tour was perfectly organized and our guide was knowledgeable. I loved every moment of the safari and would definitely book again.",
+        "rating": 5,
+        "related_destination": null,
+        "related_tour": null,
+        "featured": false,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T07:20:59.333Z",
+        "updated_at": "2025-09-04T07:20:59.333Z"
+    }
+},
+{
+    "model": "tourism.testimonial",
+    "pk": 3,
+    "fields": {
+        "reviewer_name": "Mike Chen",
+        "reviewer_title": "Travel Blogger",
+        "reviewer_image": "",
+        "testimonial_text": "Professional service and incredible destinations. The team made sure every detail was perfect. Highly recommended for anyone looking for quality travel experiences.",
+        "rating": 5,
+        "related_destination": null,
+        "related_tour": null,
+        "featured": false,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T07:20:59.341Z",
+        "updated_at": "2025-09-04T07:20:59.341Z"
+    }
+},
+{
+    "model": "tourism.brandlogo",
+    "pk": 1,
+    "fields": {
+        "name": "Travel Partner 1",
+        "logo_image": "",
+        "website_url": "https://example1.com",
+        "description": "Partner company providing excellent travel services.",
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-04T07:28:39.438Z"
+    }
+},
+{
+    "model": "tourism.brandlogo",
+    "pk": 2,
+    "fields": {
+        "name": "Tourism Board",
+        "logo_image": "",
+        "website_url": "https://example2.com",
+        "description": "Partner company providing excellent travel services.",
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-04T07:28:39.446Z"
+    }
+},
+{
+    "model": "tourism.brandlogo",
+    "pk": 3,
+    "fields": {
+        "name": "Hotel Chain",
+        "logo_image": "",
+        "website_url": "https://example3.com",
+        "description": "Partner company providing excellent travel services.",
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-04T07:28:39.448Z"
+    }
+},
+{
+    "model": "tourism.brandlogo",
+    "pk": 4,
+    "fields": {
+        "name": "Airlines Partner",
+        "logo_image": "",
+        "website_url": "https://example4.com",
+        "description": "Partner company providing excellent travel services.",
+        "order": 4,
+        "is_active": true,
+        "created_at": "2025-09-04T07:28:39.449Z"
+    }
+},
+{
+    "model": "tourism.brandlogo",
+    "pk": 5,
+    "fields": {
+        "name": "Local Guide Service",
+        "logo_image": "",
+        "website_url": "https://example5.com",
+        "description": "Partner company providing excellent travel services.",
+        "order": 5,
+        "is_active": true,
+        "created_at": "2025-09-04T07:28:39.451Z"
+    }
+},
+{
+    "model": "tourism.brandlogo",
+    "pk": 6,
+    "fields": {
+        "name": "Adventure Tours",
+        "logo_image": "",
+        "website_url": "https://example6.com",
+        "description": "Partner company providing excellent travel services.",
+        "order": 6,
+        "is_active": true,
+        "created_at": "2025-09-04T07:28:39.453Z"
+    }
+},
+{
+    "model": "tourism.socialmedialink",
+    "pk": 1,
+    "fields": {
+        "name": "Facebook Page",
+        "platform": "facebook",
+        "url": "https://facebook.com/tourm",
+        "icon_class": "fab fa-facebook-f",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T07:52:28.785Z",
+        "updated_at": "2025-09-04T07:52:28.785Z"
+    }
+},
+{
+    "model": "tourism.socialmedialink",
+    "pk": 2,
+    "fields": {
+        "name": "Instagram Profile",
+        "platform": "instagram",
+        "url": "https://instagram.com/tourm",
+        "icon_class": "fab fa-instagram",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T07:52:28.795Z",
+        "updated_at": "2025-09-04T07:52:28.795Z"
+    }
+},
+{
+    "model": "tourism.socialmedialink",
+    "pk": 3,
+    "fields": {
+        "name": "Twitter Account",
+        "platform": "twitter",
+        "url": "https://twitter.com/tourm",
+        "icon_class": "fab fa-twitter",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T07:52:28.798Z",
+        "updated_at": "2025-09-04T07:52:28.798Z"
+    }
+},
+{
+    "model": "tourism.socialmedialink",
+    "pk": 4,
+    "fields": {
+        "name": "YouTube Channel",
+        "platform": "youtube",
+        "url": "https://youtube.com/@tourm",
+        "icon_class": "fab fa-youtube",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T07:52:28.802Z",
+        "updated_at": "2025-09-04T07:52:28.802Z"
+    }
+},
+{
+    "model": "tourism.socialmedialink",
+    "pk": 5,
+    "fields": {
+        "name": "LinkedIn Company",
+        "platform": "linkedin",
+        "url": "https://linkedin.com/company/tourm",
+        "icon_class": "fab fa-linkedin-in",
+        "is_active": true,
+        "order": 5,
+        "created_at": "2025-09-04T07:52:28.805Z",
+        "updated_at": "2025-09-04T07:52:28.805Z"
+    }
+},
+{
+    "model": "tourism.socialmediapost",
+    "pk": 1,
+    "fields": {
+        "title": "Beautiful sunset at Bali Beach",
+        "image": "",
+        "post_url": "https://instagram.com/p/sample1",
+        "platform": "instagram",
+        "is_featured": true,
+        "is_active": true,
+        "order": 1,
+        "posted_date": "2024-01-15T18:30:00Z",
+        "created_at": "2025-09-04T07:52:28.811Z",
+        "updated_at": "2025-09-04T07:52:28.812Z"
+    }
+},
+{
+    "model": "tourism.socialmediapost",
+    "pk": 2,
+    "fields": {
+        "title": "Mountain hiking adventure",
+        "image": "",
+        "post_url": "https://instagram.com/p/sample2",
+        "platform": "instagram",
+        "is_featured": true,
+        "is_active": true,
+        "order": 2,
+        "posted_date": "2024-01-20T10:15:00Z",
+        "created_at": "2025-09-04T07:52:28.816Z",
+        "updated_at": "2025-09-04T07:52:28.816Z"
+    }
+},
+{
+    "model": "tourism.socialmediapost",
+    "pk": 3,
+    "fields": {
+        "title": "City tour highlights",
+        "image": "",
+        "post_url": "https://instagram.com/p/sample3",
+        "platform": "instagram",
+        "is_featured": false,
+        "is_active": true,
+        "order": 3,
+        "posted_date": "2024-01-25T14:45:00Z",
+        "created_at": "2025-09-04T07:52:28.820Z",
+        "updated_at": "2025-09-04T07:52:28.820Z"
+    }
+},
+{
+    "model": "tourism.socialmediapost",
+    "pk": 4,
+    "fields": {
+        "title": "Cultural experience video",
+        "image": "",
+        "post_url": "https://youtube.com/watch?v=sample1",
+        "platform": "youtube",
+        "is_featured": true,
+        "is_active": true,
+        "order": 4,
+        "posted_date": "2024-01-28T16:20:00Z",
+        "created_at": "2025-09-04T07:52:28.823Z",
+        "updated_at": "2025-09-04T07:52:28.823Z"
+    }
+},
+{
+    "model": "tourism.socialmediapost",
+    "pk": 5,
+    "fields": {
+        "title": "Travel tips and guides",
+        "image": "",
+        "post_url": "https://facebook.com/tourm/posts/sample1",
+        "platform": "facebook",
+        "is_featured": false,
+        "is_active": true,
+        "order": 5,
+        "posted_date": "2024-02-01T09:10:00Z",
+        "created_at": "2025-09-04T07:52:28.827Z",
+        "updated_at": "2025-09-04T07:52:28.827Z"
+    }
+},
+{
+    "model": "tourism.servicetype",
+    "pk": 1,
+    "fields": {
+        "name": "Package",
+        "icon_class": "fa-light fa-box",
+        "description": "",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-03T15:58:09.084Z",
+        "updated_at": "2025-09-03T15:58:09.084Z"
+    }
+},
+{
+    "model": "tourism.servicetype",
+    "pk": 2,
+    "fields": {
+        "name": "Hotel",
+        "icon_class": "fa-light fa-hotel",
+        "description": "",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-03T15:58:09.089Z",
+        "updated_at": "2025-09-03T15:58:09.089Z"
+    }
+},
+{
+    "model": "tourism.servicetype",
+    "pk": 3,
+    "fields": {
+        "name": "Air Ticket",
+        "icon_class": "fa-light fa-plane",
+        "description": "",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-03T15:58:09.091Z",
+        "updated_at": "2025-09-03T15:58:09.091Z"
+    }
+},
+{
+    "model": "tourism.servicetype",
+    "pk": 4,
+    "fields": {
+        "name": "Car",
+        "icon_class": "fa-light fa-car",
+        "description": "",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-03T15:58:09.094Z",
+        "updated_at": "2025-09-03T15:58:09.094Z"
+    }
+},
+{
+    "model": "tourism.servicetype",
+    "pk": 5,
+    "fields": {
+        "name": "AirBnB",
+        "icon_class": "fa-home",
+        "description": "Private accommodations and vacation rentals",
+        "is_active": true,
+        "order": 5,
+        "created_at": "2025-09-04T05:37:24.272Z",
+        "updated_at": "2025-09-04T05:37:24.272Z"
+    }
+},
+{
+    "model": "tourism.accommodationlocation",
+    "pk": 1,
+    "fields": {
+        "name": "Luxury Resort",
+        "location": "Beach Front",
+        "destination": 3,
+        "star_rating": 5,
+        "description": "",
+        "image": "",
+        "price_range": "00-300 per night",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-03T15:58:09.103Z",
+        "updated_at": "2025-09-03T15:58:09.103Z"
+    }
+},
+{
+    "model": "tourism.accommodationlocation",
+    "pk": 2,
+    "fields": {
+        "name": "City Center Hotel",
+        "location": "Downtown",
+        "destination": 2,
+        "star_rating": 4,
+        "description": "",
+        "image": "",
+        "price_range": "00-150 per night",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-03T15:58:09.107Z",
+        "updated_at": "2025-09-03T15:58:09.107Z"
+    }
+},
+{
+    "model": "tourism.accommodationlocation",
+    "pk": 3,
+    "fields": {
+        "name": "Mountain Lodge",
+        "location": "Mountain View",
+        "destination": 1,
+        "star_rating": 3,
+        "description": "",
+        "image": "",
+        "price_range": "0-120 per night",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-03T15:58:09.110Z",
+        "updated_at": "2025-09-03T15:58:09.110Z"
+    }
+},
+{
+    "model": "tourism.cartype",
+    "pk": 1,
+    "fields": {
+        "name": "Economy",
+        "description": "Budget-friendly cars with good fuel economy",
+        "icon_class": "",
+        "features": "",
+        "typical_models": "Toyota Corolla, Nissan Versa",
+        "passenger_capacity": 4,
+        "luggage_capacity": 2,
+        "fuel_type": "Petrol",
+        "transmission": "Manual",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-03T16:36:07.768Z",
+        "updated_at": "2025-09-03T16:36:07.768Z"
+    }
+},
+{
+    "model": "tourism.cartype",
+    "pk": 2,
+    "fields": {
+        "name": "Compact",
+        "description": "Small cars perfect for city driving",
+        "icon_class": "",
+        "features": "",
+        "typical_models": "Honda Civic, Toyota Camry",
+        "passenger_capacity": 5,
+        "luggage_capacity": 3,
+        "fuel_type": "Petrol",
+        "transmission": "Automatic",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-03T16:36:07.773Z",
+        "updated_at": "2025-09-03T16:36:07.773Z"
+    }
+},
+{
+    "model": "tourism.cartype",
+    "pk": 3,
+    "fields": {
+        "name": "SUV",
+        "description": "Spacious vehicles for groups and families",
+        "icon_class": "",
+        "features": "",
+        "typical_models": "Toyota RAV4, Honda CR-V",
+        "passenger_capacity": 7,
+        "luggage_capacity": 5,
+        "fuel_type": "Diesel",
+        "transmission": "Automatic",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-03T16:36:07.776Z",
+        "updated_at": "2025-09-03T16:36:07.776Z"
+    }
+},
+{
+    "model": "tourism.cartype",
+    "pk": 4,
+    "fields": {
+        "name": "Luxury",
+        "description": "Premium vehicles with high-end features",
+        "icon_class": "",
+        "features": "",
+        "typical_models": "BMW 5 Series, Mercedes E-Class",
+        "passenger_capacity": 5,
+        "luggage_capacity": 4,
+        "fuel_type": "Hybrid",
+        "transmission": "Automatic",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-03T16:36:07.779Z",
+        "updated_at": "2025-09-03T16:36:07.779Z"
+    }
+},
+{
+    "model": "tourism.packagetype",
+    "pk": 1,
+    "fields": {
+        "name": "Honeymoon Package",
+        "description": "Romantic getaways for couples",
+        "icon_class": "",
+        "target_audience": "Couples",
+        "typical_duration": "5-7 days",
+        "includes": "Romantic dinners, Spa treatments, Premium accommodation",
+        "highlights": "Private beach access, Couples massage, Sunset cruise",
+        "min_group_size": 2,
+        "max_group_size": 2,
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-03T16:36:07.784Z",
+        "updated_at": "2025-09-03T16:36:07.784Z"
+    }
+},
+{
+    "model": "tourism.packagetype",
+    "pk": 2,
+    "fields": {
+        "name": "Family Package",
+        "description": "Fun-filled vacations for the whole family",
+        "icon_class": "",
+        "target_audience": "Families",
+        "typical_duration": "7-10 days",
+        "includes": "Kid-friendly activities, Family rooms, Meals included",
+        "highlights": "Water parks, Zoo visits, Cultural shows",
+        "min_group_size": 3,
+        "max_group_size": 8,
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-03T16:36:07.789Z",
+        "updated_at": "2025-09-03T16:36:07.789Z"
+    }
+},
+{
+    "model": "tourism.packagetype",
+    "pk": 3,
+    "fields": {
+        "name": "Adventure Package",
+        "description": "Thrilling experiences for adventure seekers",
+        "icon_class": "",
+        "target_audience": "Adventure Enthusiasts",
+        "typical_duration": "3-5 days",
+        "includes": "Guided tours, Equipment rental, Safety gear",
+        "highlights": "Mountain climbing, Water sports, Safari tours",
+        "min_group_size": 1,
+        "max_group_size": 12,
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-03T16:36:07.793Z",
+        "updated_at": "2025-09-03T16:36:07.793Z"
+    }
+},
+{
+    "model": "tourism.packagetype",
+    "pk": 4,
+    "fields": {
+        "name": "Cultural Package",
+        "description": "Immersive cultural experiences",
+        "icon_class": "",
+        "target_audience": "Cultural Travelers",
+        "typical_duration": "4-6 days",
+        "includes": "Museum entries, Cultural shows, Local guide",
+        "highlights": "Historical sites, Traditional crafts, Local cuisine",
+        "min_group_size": 1,
+        "max_group_size": 15,
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-03T16:36:07.797Z",
+        "updated_at": "2025-09-03T16:36:07.797Z"
+    }
+},
+{
+    "model": "tourism.packagetype",
+    "pk": 5,
+    "fields": {
+        "name": "Multi-Day Zanzibar Tour Packages",
+        "description": "Explore our tour packages",
+        "icon_class": "fas fa-suitcase",
+        "target_audience": "All Travelers",
+        "typical_duration": "Varies",
+        "includes": "Professional guides, Transportation, Accommodation",
+        "highlights": "Customized tours, Expert guides, Unforgettable experiences",
+        "min_group_size": 1,
+        "max_group_size": 50,
+        "is_active": true,
+        "order": 0,
+        "created_at": "2025-09-05T04:19:54.836Z",
+        "updated_at": "2025-09-05T10:52:01.548Z"
+    }
+},
+{
+    "model": "tourism.airbnbheroslide",
+    "pk": 1,
+    "fields": {
+        "subtitle": "Welcome to Our",
+        "title": "Elite Airbnb Services",
+        "background_image": "airbnb/hero/airbnb-3.png",
+        "primary_button_text": "Explore Stays",
+        "primary_button_link": "/accommodation",
+        "secondary_button_text": "Our Services",
+        "secondary_button_link": "/service",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T08:34:52.368Z",
+        "updated_at": "2025-09-06T08:25:52.294Z"
+    }
+},
+{
+    "model": "tourism.airbnbheroslide",
+    "pk": 2,
+    "fields": {
+        "subtitle": "Welcome to Our Air BnB",
+        "title": "Elite Airbnb Services Testing",
+        "background_image": "airbnb/hero/airbnb-1.png",
+        "primary_button_text": "Explore Stays",
+        "primary_button_link": "/accommodation",
+        "secondary_button_text": "Our Services",
+        "secondary_button_link": "/service",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T08:57:56.585Z",
+        "updated_at": "2025-09-06T08:26:04.458Z"
+    }
+},
+{
+    "model": "tourism.airbnbheroslide",
+    "pk": 3,
+    "fields": {
+        "subtitle": "Welcome to Our Air BnB",
+        "title": "Elite Airbnb Services",
+        "background_image": "airbnb/hero/airbnb-2.png",
+        "primary_button_text": "Explore Stays",
+        "primary_button_link": "/accommodation",
+        "secondary_button_text": "Our Services",
+        "secondary_button_link": "/service",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-06T08:27:17.199Z",
+        "updated_at": "2025-09-06T08:27:17.199Z"
+    }
+},
+{
+    "model": "tourism.airbnbheroslide",
+    "pk": 4,
+    "fields": {
+        "subtitle": "Welcome to Beast Luxry BnB",
+        "title": "Elite Airbnb Services",
+        "background_image": "airbnb/hero/airbnb-4.png",
+        "primary_button_text": "Explore Stays",
+        "primary_button_link": "/accommodation",
+        "secondary_button_text": "Our Services",
+        "secondary_button_link": "/service",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-06T08:27:37.674Z",
+        "updated_at": "2025-09-06T08:27:37.674Z"
+    }
+},
+{
+    "model": "tourism.airbnbaboutsection",
+    "pk": 1,
+    "fields": {
+        "subtitle": "Welcome to Airbnb",
+        "title": "Our goal amazing accommodation experiences.",
+        "description": "There are many variations of passages of available but the majority have suffered alteration in some form, by injected hum randomised words.",
+        "image1": "airbnb/about/destinations-south.png",
+        "image2": "airbnb/about/destinations-tanzania.png",
+        "video_url": "",
+        "feature1_icon": "about_1_1.svg",
+        "feature1_title": "Exclusive Properties",
+        "feature1_description": "There are many variations of passages of available but the majority.",
+        "feature2_icon": "about_1_2.svg",
+        "feature2_title": "Safety First Always",
+        "feature2_description": "There are many variations of passages of available but the majority.",
+        "feature3_icon": "about_1_3.svg",
+        "feature3_title": "Professional Hosts",
+        "feature3_description": "There are many variations of passages of available but the majority.",
+        "button_text": "Learn More",
+        "button_link": "/about",
+        "is_active": true,
+        "updated_at": "2025-09-04T09:13:19.271Z"
+    }
+},
+{
+    "model": "tourism.airbnbpropertysection",
+    "pk": 1,
+    "fields": {
+        "subtitle": "Updated Rent",
+        "title": "Choose Your Perfect BnB",
+        "description": "This is updated content from the admin panel - Test 123!",
+        "background_image": "",
+        "section_image": "airbnb/property_section/xanadu-villas-zanzibar-sightseeing-nature-sup-in-mangroves-01.jpg",
+        "button_text": "View All Properties",
+        "button_link": "/accommodation",
+        "is_active": true,
+        "updated_at": "2025-09-04T10:01:28.952Z"
+    }
+},
+{
+    "model": "tourism.airbnbexploresection",
+    "pk": 1,
+    "fields": {
+        "subtitle": "Explore Us",
+        "title": "A truly exceptional yacht experience",
+        "description": "Discover luxury yachts and exclusive properties that offer unforgettable experiences on the water. From intimate getaways to grand celebrations, find your perfect floating paradise.",
+        "gallery_image_1": "airbnb/explore/Jozani.png",
+        "gallery_image_2": "airbnb/explore/mountain-climbing.png",
+        "gallery_image_3": "",
+        "gallery_image_4": "",
+        "gallery_image_5": "",
+        "gallery_image_6": "",
+        "gallery_image_7": "",
+        "gallery_image_8": "",
+        "is_active": true,
+        "updated_at": "2025-09-04T11:24:02.437Z"
+    }
+},
+{
+    "model": "tourism.airbnbtestimonialsection",
+    "pk": 1,
+    "fields": {
+        "subtitle": "What Our Guests Say",
+        "title": "Guest Testimonials",
+        "description": "Discover what our amazing guests have to say about their unforgettable experiences with us.",
+        "is_active": true,
+        "updated_at": "2025-09-04T14:05:11.462Z"
+    }
+},
+{
+    "model": "tourism.airbnbaccommodation",
+    "pk": 1,
+    "fields": {
+        "name": "Luxury Yacht Experience",
+        "slug": "luxury-yacht-experience",
+        "description": "Experience the ultimate luxury on our premium yacht with stunning ocean views",
+        "short_description": "Luxury yacht with ocean views",
+        "bedrooms": 3,
+        "bathrooms": "2.0",
+        "max_guests": 6,
+        "property_type": "Yacht",
+        "main_image": "airbnb/accommodations/destinations-rwanda.png",
+        "price_per_night": "500.00",
+        "host_name": "Captain Smith",
+        "rating": "4.80",
+        "review_count": 25,
+        "featured": true,
+        "is_active": true,
+        "created_at": "2025-09-04T10:46:42.952Z",
+        "updated_at": "2025-09-04T10:48:31.793Z"
+    }
+},
+{
+    "model": "tourism.tourheroslide",
+    "pk": 1,
+    "fields": {
+        "title": "Discover Amazing Tours",
+        "subtitle": "Adventure Awaits",
+        "description": "Experience the world's most breathtaking destinations with our expertly guided tours. From mountain adventures to cultural explorations, we have it all.",
+        "slide_type": "image",
+        "background_image": "hero_slides/slider3.jpg",
+        "background_video": "",
+        "primary_button_text": "Explore Tours",
+        "primary_button_link": "/tours",
+        "secondary_button_text": "Learn More",
+        "secondary_button_link": "/about",
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.695Z",
+        "updated_at": "2025-09-05T04:18:40.695Z"
+    }
+},
+{
+    "model": "tourism.tourheroslide",
+    "pk": 2,
+    "fields": {
+        "title": "Unforgettable Experiences",
+        "subtitle": "Journey of a Lifetime",
+        "description": "Join thousands of satisfied travelers who have discovered the world with us. Professional guides, comfortable accommodations, and memories that last forever.",
+        "slide_type": "image",
+        "background_image": "hero_slides/slider2.jpg",
+        "background_video": "",
+        "primary_button_text": "Book Now",
+        "primary_button_link": "/booking",
+        "secondary_button_text": "View Packages",
+        "secondary_button_link": "/packages",
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.701Z",
+        "updated_at": "2025-09-05T04:18:40.701Z"
+    }
+},
+{
+    "model": "tourism.tourheroslide",
+    "pk": 3,
+    "fields": {
+        "title": "Expert-Led Adventures",
+        "subtitle": "Your Gateway to Wonder",
+        "description": "From safari expeditions to mountain climbing, our experienced team ensures every journey is safe, exciting, and unforgettable.",
+        "slide_type": "image",
+        "background_image": "hero_slides/slider4.jpg",
+        "background_video": "",
+        "primary_button_text": "Start Adventure",
+        "primary_button_link": "/tours",
+        "secondary_button_text": "Contact Us",
+        "secondary_button_link": "/contact",
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.704Z",
+        "updated_at": "2025-09-05T04:18:40.704Z"
+    }
+},
+{
+    "model": "tourism.tourdestination",
+    "pk": 2,
+    "fields": {
+        "name": "Mount Kilimanjaro",
+        "slug": "mount-kilimanjaro",
+        "country": "Tanzania",
+        "city": "Moshi",
+        "description": "Climb Africa's highest peak and stand on the roof of Africa. Multiple routes available for all skill levels.",
+        "short_description": "Africa's highest peak",
+        "main_image": "tour/destinations/kilimanjaro-flight.jpeg",
+        "starting_price": "1800.00",
+        "tour_count": 8,
+        "best_time_to_visit": "January to March, June to October",
+        "popular_activities": "['Mountain climbing', 'Trekking', 'Photography', 'Camping']",
+        "featured": true,
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-05T04:18:40.743Z",
+        "updated_at": "2025-09-05T17:01:38.823Z"
+    }
+},
+{
+    "model": "tourism.tourdestination",
+    "pk": 3,
+    "fields": {
+        "name": "Zanzibar Island",
+        "slug": "zanzibar-island",
+        "country": "Tanzania",
+        "city": "Stone Town",
+        "description": "Discover the spice island with its pristine beaches, historic Stone Town, and rich Swahili culture.",
+        "short_description": "The Spice Island paradise",
+        "main_image": "tour/destinations/zanzibar-airport.png",
+        "starting_price": "1200.00",
+        "tour_count": 12,
+        "best_time_to_visit": "June to October, December to February",
+        "popular_activities": "['Beach relaxation', 'Spice tours', 'Snorkeling', 'Cultural tours']",
+        "featured": true,
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-05T04:18:40.748Z",
+        "updated_at": "2025-09-05T17:19:55.456Z"
+    }
+},
+{
+    "model": "tourism.tourdestination",
+    "pk": 4,
+    "fields": {
+        "name": "Ngorongoro Crater",
+        "slug": "ngorongoro-crater",
+        "country": "Tanzania",
+        "city": "Ngorongoro",
+        "description": "Explore the world's largest inactive volcanic caldera, home to over 25,000 large animals.",
+        "short_description": "Africa's Eden",
+        "main_image": "tour/destinations/ngoro-flightt.png",
+        "starting_price": "2200.00",
+        "tour_count": 10,
+        "best_time_to_visit": "Year-round destination",
+        "popular_activities": "['Game drives', 'Crater rim walks', 'Maasai village visits', 'Photography']",
+        "featured": true,
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-05T04:18:40.753Z",
+        "updated_at": "2025-09-05T17:26:14.029Z"
+    }
+},
+{
+    "model": "tourism.tourdestination",
+    "pk": 5,
+    "fields": {
+        "name": "Serengeti National Park",
+        "slug": "serengeti-national-park",
+        "country": "Tanzania",
+        "city": "Serengeti",
+        "description": "Serengeti National Park is one of the most iconic wildlife destinations in the world, located in northern Tanzania. Covering nearly 15,000 square kilometers, it is renowned for its endless savannahs, rich biodiversity, and the spectacular Great Migration — where over a million wildebeest, zebras, and gazelles move across the plains in search of fresh grazing.",
+        "short_description": "The park is home to the Big Five",
+        "main_image": "tour/destinations/coastal.png",
+        "starting_price": "270.00",
+        "tour_count": 0,
+        "best_time_to_visit": "",
+        "popular_activities": "",
+        "featured": true,
+        "is_active": true,
+        "order": 0,
+        "created_at": "2025-09-05T16:55:39.572Z",
+        "updated_at": "2025-09-05T16:55:39.572Z"
+    }
+},
+{
+    "model": "tourism.tourcategory",
+    "pk": 1,
+    "fields": {
+        "name": "Safari Adventures",
+        "slug": "safari-adventures",
+        "description": "Experience wildlife in their natural habitat with our expertly guided safari tours.",
+        "short_description": "Wildlife safari experiences",
+        "icon_class": "fas fa-binoculars",
+        "image": "tour/categories/safari-adventure.png",
+        "features": "['Professional guides', 'Game drives', 'Luxury lodges', 'All meals included']",
+        "price_range": "$1500 - $5000",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-05T04:18:40.715Z",
+        "updated_at": "2025-09-06T02:02:01.806Z"
+    }
+},
+{
+    "model": "tourism.tourcategory",
+    "pk": 2,
+    "fields": {
+        "name": "Mountain Climbing",
+        "slug": "mountain-climbing",
+        "description": "Conquer the world's highest peaks with our experienced climbing guides.",
+        "short_description": "Mountain climbing expeditions",
+        "icon_class": "fas fa-mountain",
+        "image": "",
+        "features": "['Expert guides', 'All equipment', 'Safety gear', 'Base camp accommodation']",
+        "price_range": "$2000 - $8000",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-05T04:18:40.722Z",
+        "updated_at": "2025-09-05T04:18:40.722Z"
+    }
+},
+{
+    "model": "tourism.tourcategory",
+    "pk": 3,
+    "fields": {
+        "name": "Cultural Tours",
+        "slug": "cultural-tours",
+        "description": "Immerse yourself in local cultures and traditions around the world.",
+        "short_description": "Cultural immersion experiences",
+        "icon_class": "fas fa-users",
+        "image": "tour/categories/cultural-.png",
+        "features": "['Local guides', 'Cultural activities', 'Traditional meals', 'Authentic experiences']",
+        "price_range": "$800 - $3000",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-05T04:18:40.726Z",
+        "updated_at": "2025-09-06T02:25:35.804Z"
+    }
+},
+{
+    "model": "tourism.tourcategory",
+    "pk": 4,
+    "fields": {
+        "name": "Beach Holidays",
+        "slug": "beach-holidays",
+        "description": "Relax and unwind on the world's most beautiful beaches.",
+        "short_description": "Tropical beach getaways",
+        "icon_class": "fas fa-umbrella-beach",
+        "image": "tour/categories/beach-holidays_0fZXpEg.png",
+        "features": "['Beach resorts', 'Water activities', 'Spa treatments', 'Fine dining']",
+        "price_range": "$1200 - $4000",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-05T04:18:40.731Z",
+        "updated_at": "2025-09-06T02:19:50.952Z"
+    }
+},
+{
+    "model": "tourism.touraboutsection",
+    "pk": 1,
+    "fields": {
+        "subtitle": "About Our Tours",
+        "title": "Experience the World Like Never Before",
+        "description": "With over 25 years of experience in international travel, we specialize in creating unforgettable journeys that combine adventure, culture, and comfort. Our expert guides and carefully curated itineraries ensure every moment of your trip is extraordinary.",
+        "image1": "",
+        "image2": "",
+        "image3": "",
+        "video_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "feature1_icon": "fas fa-map-marked-alt",
+        "feature1_title": "Expert Guides",
+        "feature1_description": "Professional local guides with years of experience",
+        "feature2_icon": "fas fa-shield-alt",
+        "feature2_title": "Safe Travel",
+        "feature2_description": "Your safety is our top priority on every journey",
+        "feature3_icon": "fas fa-star",
+        "feature3_title": "Best Experience",
+        "feature3_description": "Carefully curated experiences for maximum enjoyment",
+        "button_text": "Learn More",
+        "button_link": "/about",
+        "is_active": true,
+        "updated_at": "2025-09-05T04:18:40.710Z"
+    }
+},
+{
+    "model": "tourism.tourgallery",
+    "pk": 1,
+    "fields": {
+        "title": "Mikumi",
+        "description": "Mikumi park",
+        "image": "tour/gallery/mikumi-pak.png",
+        "destination": null,
+        "tour": 3,
+        "featured": false,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-05T14:39:35.480Z"
+    }
+},
+{
+    "model": "tourism.tourgallery",
+    "pk": 2,
+    "fields": {
+        "title": "Mikumi",
+        "description": "",
+        "image": "tour/gallery/nungwi-beach.png",
+        "destination": null,
+        "tour": 3,
+        "featured": false,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-05T14:39:35.494Z"
+    }
+},
+{
+    "model": "tourism.tourguideprofile",
+    "pk": 1,
+    "fields": {
+        "name": "John Mwalimu",
+        "position": "Senior Safari Guide",
+        "bio": "With 15 years of experience in wildlife guiding, John is passionate about conservation and sharing Tanzania's natural wonders with visitors.",
+        "image": "",
+        "email": "john@tourmcompany.com",
+        "phone": "+255 123 456 789",
+        "linkedin_url": "https://linkedin.com/in/johnmwalimu",
+        "twitter_url": "",
+        "facebook_url": "",
+        "instagram_url": "",
+        "experience_years": 15,
+        "specialties": "['Wildlife tracking', 'Bird identification', 'Conservation education']",
+        "languages": "['English', 'Swahili', 'German']",
+        "featured": true,
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.774Z",
+        "updated_at": "2025-09-05T04:18:40.774Z",
+        "tour_categories": []
+    }
+},
+{
+    "model": "tourism.tourguideprofile",
+    "pk": 2,
+    "fields": {
+        "name": "Maria Kilimani",
+        "position": "Mountain Climbing Specialist",
+        "bio": "Maria has successfully guided over 200 climbers to the summit of Kilimanjaro. Her expertise in high-altitude guiding is unmatched.",
+        "image": "",
+        "email": "maria@tourmcompany.com",
+        "phone": "+255 123 456 790",
+        "linkedin_url": "",
+        "twitter_url": "",
+        "facebook_url": "https://facebook.com/mariakilimani",
+        "instagram_url": "",
+        "experience_years": 12,
+        "specialties": "['High-altitude guiding', 'Safety protocols', 'Mountain rescue']",
+        "languages": "['English', 'Swahili', 'French']",
+        "featured": true,
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.777Z",
+        "updated_at": "2025-09-05T04:18:40.778Z",
+        "tour_categories": []
+    }
+},
+{
+    "model": "tourism.tourguideprofile",
+    "pk": 3,
+    "fields": {
+        "name": "Ahmed Hassan",
+        "position": "Cultural Heritage Guide",
+        "bio": "Ahmed specializes in Zanzibar's rich cultural heritage and history. He brings stories to life with his engaging storytelling.",
+        "image": "",
+        "email": "ahmed@tourmcompany.com",
+        "phone": "+255 123 456 791",
+        "linkedin_url": "",
+        "twitter_url": "",
+        "facebook_url": "",
+        "instagram_url": "https://instagram.com/ahmedhassan",
+        "experience_years": 8,
+        "specialties": "['Cultural history', 'Architecture', 'Local traditions']",
+        "languages": "['English', 'Swahili', 'Arabic']",
+        "featured": true,
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.784Z",
+        "updated_at": "2025-09-05T04:18:40.784Z",
+        "tour_categories": []
+    }
+},
+{
+    "model": "tourism.tourservice",
+    "pk": 1,
+    "fields": {
+        "name": "Accommodation Booking",
+        "description": "We handle all your accommodation needs, from luxury lodges to comfortable hotels.",
+        "short_description": "Hotel and lodge reservations",
+        "icon_class": "fas fa-bed",
+        "image": "",
+        "features": "['Luxury lodges', 'Budget-friendly options', 'Location scouting', '24/7 support']",
+        "price": "150.00",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-05T04:18:40.758Z"
+    }
+},
+{
+    "model": "tourism.tourservice",
+    "pk": 2,
+    "fields": {
+        "name": "Transportation Services",
+        "description": "Comfortable and safe transportation for all your travel needs.",
+        "short_description": "Ground transportation solutions",
+        "icon_class": "fas fa-car",
+        "image": "",
+        "features": "['Modern vehicles', 'Professional drivers', 'Airport transfers', 'Safari vehicles']",
+        "price": "200.00",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-05T04:18:40.762Z"
+    }
+},
+{
+    "model": "tourism.tourservice",
+    "pk": 3,
+    "fields": {
+        "name": "Professional Guide Services",
+        "description": "Expert local guides to enhance your travel experience.",
+        "short_description": "Expert local guides",
+        "icon_class": "fas fa-user-tie",
+        "image": "",
+        "features": "['Local expertise', 'Multiple languages', 'Safety certified', 'Cultural insights']",
+        "price": "100.00",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-05T04:18:40.765Z"
+    }
+},
+{
+    "model": "tourism.tourservice",
+    "pk": 4,
+    "fields": {
+        "name": "Equipment Rental",
+        "description": "High-quality equipment rental for all your adventure needs.",
+        "short_description": "Adventure equipment rental",
+        "icon_class": "fas fa-hiking",
+        "image": "",
+        "features": "['Climbing gear', 'Camping equipment', 'Photography gear', 'Safety equipment']",
+        "price": "75.00",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-05T04:18:40.770Z"
+    }
+},
+{
+    "model": "tourism.tourtestimonial",
+    "pk": 1,
+    "fields": {
+        "customer_name": "Sarah Johnson",
+        "customer_title": "Travel Blogger",
+        "customer_image": "",
+        "testimonial_text": "The Serengeti safari was absolutely incredible! Our guide John was knowledgeable and passionate. We saw the Big Five and witnessed the Great Migration. Truly a once-in-a-lifetime experience!",
+        "rating": 5,
+        "tour_taken": null,
+        "tour_destination": "Serengeti National Park",
+        "tour_date": "2024-08-15",
+        "featured": true,
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.788Z",
+        "updated_at": "2025-09-05T04:18:40.788Z"
+    }
+},
+{
+    "model": "tourism.tourtestimonial",
+    "pk": 2,
+    "fields": {
+        "customer_name": "Michael Chen",
+        "customer_title": "Adventure Enthusiast",
+        "customer_image": "",
+        "testimonial_text": "Climbing Kilimanjaro with Maria as our guide was amazing. Her expertise and encouragement helped me reach the summit safely. The views from Uhuru Peak were breathtaking!",
+        "rating": 5,
+        "tour_taken": null,
+        "tour_destination": "Mount Kilimanjaro",
+        "tour_date": "2024-07-22",
+        "featured": true,
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.793Z",
+        "updated_at": "2025-09-05T04:18:40.793Z"
+    }
+},
+{
+    "model": "tourism.tourtestimonial",
+    "pk": 3,
+    "fields": {
+        "customer_name": "Emma Thompson",
+        "customer_title": "Cultural Explorer",
+        "customer_image": "",
+        "testimonial_text": "Ahmed showed us the hidden gems of Stone Town and shared fascinating stories about Zanzibar's history. The spice tour was educational and delicious. Highly recommended!",
+        "rating": 5,
+        "tour_taken": null,
+        "tour_destination": "Zanzibar Island",
+        "tour_date": "2024-06-10",
+        "featured": true,
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.798Z",
+        "updated_at": "2025-09-05T04:18:40.798Z"
+    }
+},
+{
+    "model": "tourism.tourtestimonial",
+    "pk": 4,
+    "fields": {
+        "customer_name": "Robert Wilson",
+        "customer_title": "Photography Enthusiast",
+        "customer_image": "",
+        "testimonial_text": "The Ngorongoro Crater tour exceeded all expectations. The wildlife density is incredible and our guide helped us get amazing shots. Professional service from start to finish.",
+        "rating": 5,
+        "tour_taken": null,
+        "tour_destination": "Ngorongoro Crater",
+        "tour_date": "2024-05-18",
+        "featured": true,
+        "order": 4,
+        "is_active": true,
+        "created_at": "2025-09-05T04:18:40.804Z",
+        "updated_at": "2025-09-05T04:18:40.804Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 1,
+    "fields": {
+        "title": "Home",
+        "slug": "home",
+        "link_type": "internal",
+        "url": "/",
+        "parent": null,
+        "icon_class": "",
+        "css_class": "",
+        "order": 1,
+        "is_active": true,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:06:44.096Z",
+        "updated_at": "2025-09-04T02:06:44.096Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 2,
+    "fields": {
+        "title": "About Us",
+        "slug": "about-us",
+        "link_type": "internal",
+        "url": "/about",
+        "parent": null,
+        "icon_class": "",
+        "css_class": "",
+        "order": 2,
+        "is_active": true,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:06:44.099Z",
+        "updated_at": "2025-09-04T02:06:44.099Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 3,
+    "fields": {
+        "title": "Destination",
+        "slug": "destination",
+        "link_type": "internal",
+        "url": "/destination",
+        "parent": null,
+        "icon_class": "",
+        "css_class": "",
+        "order": 3,
+        "is_active": false,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:06:44.102Z",
+        "updated_at": "2025-09-04T05:28:25.272Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 4,
+    "fields": {
+        "title": "Service",
+        "slug": "service",
+        "link_type": "internal",
+        "url": "/service",
+        "parent": null,
+        "icon_class": "",
+        "css_class": "",
+        "order": 4,
+        "is_active": false,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:06:44.104Z",
+        "updated_at": "2025-09-04T05:28:25.278Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 5,
+    "fields": {
+        "title": "Activities",
+        "slug": "activities",
+        "link_type": "internal",
+        "url": "/activities",
+        "parent": null,
+        "icon_class": "",
+        "css_class": "",
+        "order": 5,
+        "is_active": false,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:06:44.107Z",
+        "updated_at": "2025-09-04T05:28:25.279Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 6,
+    "fields": {
+        "title": "Pages",
+        "slug": "pages",
+        "link_type": "dropdown",
+        "url": "",
+        "parent": null,
+        "icon_class": "",
+        "css_class": "",
+        "order": 6,
+        "is_active": false,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:06:44.110Z",
+        "updated_at": "2025-09-04T05:28:25.281Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 7,
+    "fields": {
+        "title": "Blog",
+        "slug": "blog",
+        "link_type": "internal",
+        "url": "/blog",
+        "parent": null,
+        "icon_class": "",
+        "css_class": "",
+        "order": 7,
+        "is_active": false,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:06:44.113Z",
+        "updated_at": "2025-09-04T05:28:25.282Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 8,
+    "fields": {
+        "title": "Contact Us",
+        "slug": "contact-us",
+        "link_type": "internal",
+        "url": "/contact",
+        "parent": null,
+        "icon_class": "",
+        "css_class": "",
+        "order": 8,
+        "is_active": true,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:06:44.115Z",
+        "updated_at": "2025-09-04T02:06:44.115Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 10,
+    "fields": {
+        "title": "Tour Guide",
+        "slug": "tour-guide",
+        "link_type": "internal",
+        "url": "/tour-guide",
+        "parent": 6,
+        "icon_class": "",
+        "css_class": "",
+        "order": 2,
+        "is_active": true,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:07:06.920Z",
+        "updated_at": "2025-09-04T02:07:06.920Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 11,
+    "fields": {
+        "title": "Gallery",
+        "slug": "gallery",
+        "link_type": "internal",
+        "url": "/gallery",
+        "parent": 6,
+        "icon_class": "",
+        "css_class": "",
+        "order": 3,
+        "is_active": true,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:07:06.924Z",
+        "updated_at": "2025-09-04T02:07:06.924Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 12,
+    "fields": {
+        "title": "FAQ",
+        "slug": "faq",
+        "link_type": "internal",
+        "url": "/faq",
+        "parent": 6,
+        "icon_class": "",
+        "css_class": "",
+        "order": 4,
+        "is_active": true,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:07:06.927Z",
+        "updated_at": "2025-09-04T02:07:06.927Z"
+    }
+},
+{
+    "model": "tourism.navigation",
+    "pk": 13,
+    "fields": {
+        "title": "Pricing",
+        "slug": "pricing",
+        "link_type": "internal",
+        "url": "/pricing",
+        "parent": 6,
+        "icon_class": "",
+        "css_class": "",
+        "order": 5,
+        "is_active": true,
+        "open_in_new_tab": false,
+        "highlight": false,
+        "show_badge": false,
+        "badge_text": "",
+        "created_at": "2025-09-04T02:07:06.930Z",
+        "updated_at": "2025-09-04T02:07:06.930Z"
+    }
+},
+{
+    "model": "tourism.accommodationtype",
+    "pk": 1,
+    "fields": {
+        "name": "Apartment",
+        "slug": "apartment",
+        "description": "Complete apartment with private entrance",
+        "icon_class": "fa-building",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.276Z",
+        "updated_at": "2025-09-04T05:37:24.276Z"
+    }
+},
+{
+    "model": "tourism.accommodationtype",
+    "pk": 2,
+    "fields": {
+        "name": "House",
+        "slug": "house",
+        "description": "Entire house for your exclusive use",
+        "icon_class": "fa-home",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.280Z",
+        "updated_at": "2025-09-04T05:37:24.280Z"
+    }
+},
+{
+    "model": "tourism.accommodationtype",
+    "pk": 3,
+    "fields": {
+        "name": "Villa",
+        "slug": "villa",
+        "description": "Luxury villa with premium amenities",
+        "icon_class": "fa-house-chimney",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T05:37:24.282Z",
+        "updated_at": "2025-09-04T05:37:24.282Z"
+    }
+},
+{
+    "model": "tourism.accommodationtype",
+    "pk": 4,
+    "fields": {
+        "name": "Studio",
+        "slug": "studio",
+        "description": "Compact studio apartment",
+        "icon_class": "fa-bed",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T05:37:24.284Z",
+        "updated_at": "2025-09-04T05:37:24.284Z"
+    }
+},
+{
+    "model": "tourism.accommodationtype",
+    "pk": 5,
+    "fields": {
+        "name": "Condo",
+        "slug": "condo",
+        "description": "Condominium unit",
+        "icon_class": "fa-building-user",
+        "is_active": true,
+        "order": 5,
+        "created_at": "2025-09-04T05:37:24.286Z",
+        "updated_at": "2025-09-04T05:37:24.286Z"
+    }
+},
+{
+    "model": "tourism.accommodationtype",
+    "pk": 6,
+    "fields": {
+        "name": "Cottage",
+        "slug": "cottage",
+        "description": "Cozy cottage retreat",
+        "icon_class": "fa-house-tree",
+        "is_active": true,
+        "order": 6,
+        "created_at": "2025-09-04T05:37:24.289Z",
+        "updated_at": "2025-09-04T05:37:24.289Z"
+    }
+},
+{
+    "model": "tourism.accommodationtype",
+    "pk": 7,
+    "fields": {
+        "name": "Loft",
+        "slug": "loft",
+        "description": "Stylish loft space",
+        "icon_class": "fa-warehouse",
+        "is_active": true,
+        "order": 7,
+        "created_at": "2025-09-04T05:37:24.293Z",
+        "updated_at": "2025-09-04T05:37:24.293Z"
+    }
+},
+{
+    "model": "tourism.accommodationtype",
+    "pk": 8,
+    "fields": {
+        "name": "Penthouse",
+        "slug": "penthouse",
+        "description": "Luxury penthouse with views",
+        "icon_class": "fa-building-flag",
+        "is_active": true,
+        "order": 8,
+        "created_at": "2025-09-04T05:37:24.296Z",
+        "updated_at": "2025-09-04T05:37:24.296Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 1,
+    "fields": {
+        "name": "WiFi",
+        "icon_class": "fa-wifi",
+        "category": "basic",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.298Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 2,
+    "fields": {
+        "name": "Air Conditioning",
+        "icon_class": "fa-snowflake",
+        "category": "basic",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.301Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 3,
+    "fields": {
+        "name": "Heating",
+        "icon_class": "fa-fire",
+        "category": "basic",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T05:37:24.303Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 4,
+    "fields": {
+        "name": "TV",
+        "icon_class": "fa-tv",
+        "category": "basic",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T05:37:24.305Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 5,
+    "fields": {
+        "name": "Parking",
+        "icon_class": "fa-car",
+        "category": "basic",
+        "is_active": true,
+        "order": 5,
+        "created_at": "2025-09-04T05:37:24.307Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 6,
+    "fields": {
+        "name": "Kitchen",
+        "icon_class": "fa-utensils",
+        "category": "kitchen",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.310Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 7,
+    "fields": {
+        "name": "Refrigerator",
+        "icon_class": "fa-snowflake",
+        "category": "kitchen",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.313Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 8,
+    "fields": {
+        "name": "Microwave",
+        "icon_class": "fa-microwave",
+        "category": "kitchen",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T05:37:24.315Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 9,
+    "fields": {
+        "name": "Dishwasher",
+        "icon_class": "fa-sink",
+        "category": "kitchen",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T05:37:24.317Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 10,
+    "fields": {
+        "name": "Coffee Maker",
+        "icon_class": "fa-mug-hot",
+        "category": "kitchen",
+        "is_active": true,
+        "order": 5,
+        "created_at": "2025-09-04T05:37:24.320Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 11,
+    "fields": {
+        "name": "Hair Dryer",
+        "icon_class": "fa-wind",
+        "category": "bathroom",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.322Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 12,
+    "fields": {
+        "name": "Shampoo",
+        "icon_class": "fa-bottle-droplet",
+        "category": "bathroom",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.325Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 13,
+    "fields": {
+        "name": "Hot Water",
+        "icon_class": "fa-droplet",
+        "category": "bathroom",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T05:37:24.328Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 14,
+    "fields": {
+        "name": "Towels",
+        "icon_class": "fa-bath",
+        "category": "bathroom",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T05:37:24.330Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 15,
+    "fields": {
+        "name": "Netflix",
+        "icon_class": "fa-play",
+        "category": "entertainment",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.332Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 16,
+    "fields": {
+        "name": "Sound System",
+        "icon_class": "fa-speaker",
+        "category": "entertainment",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.335Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 17,
+    "fields": {
+        "name": "Board Games",
+        "icon_class": "fa-chess",
+        "category": "entertainment",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T05:37:24.337Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 18,
+    "fields": {
+        "name": "Books",
+        "icon_class": "fa-book",
+        "category": "entertainment",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T05:37:24.340Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 19,
+    "fields": {
+        "name": "Pool",
+        "icon_class": "fa-swimmer",
+        "category": "outdoor",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.342Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 20,
+    "fields": {
+        "name": "Gym",
+        "icon_class": "fa-dumbbell",
+        "category": "outdoor",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.345Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 21,
+    "fields": {
+        "name": "Garden",
+        "icon_class": "fa-tree",
+        "category": "outdoor",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T05:37:24.347Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 22,
+    "fields": {
+        "name": "Balcony",
+        "icon_class": "fa-building-columns",
+        "category": "outdoor",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T05:37:24.349Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 23,
+    "fields": {
+        "name": "BBQ Grill",
+        "icon_class": "fa-fire-burner",
+        "category": "outdoor",
+        "is_active": true,
+        "order": 5,
+        "created_at": "2025-09-04T05:37:24.351Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 24,
+    "fields": {
+        "name": "Smoke Detector",
+        "icon_class": "fa-smoke",
+        "category": "safety",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.354Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 25,
+    "fields": {
+        "name": "Carbon Monoxide Detector",
+        "icon_class": "fa-shield-exclamation",
+        "category": "safety",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.356Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 26,
+    "fields": {
+        "name": "First Aid Kit",
+        "icon_class": "fa-kit-medical",
+        "category": "safety",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T05:37:24.359Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 27,
+    "fields": {
+        "name": "Fire Extinguisher",
+        "icon_class": "fa-fire-extinguisher",
+        "category": "safety",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T05:37:24.361Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 28,
+    "fields": {
+        "name": "Wheelchair Accessible",
+        "icon_class": "fa-wheelchair",
+        "category": "accessibility",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.364Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 29,
+    "fields": {
+        "name": "Step-free Access",
+        "icon_class": "fa-door-open",
+        "category": "accessibility",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.366Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 30,
+    "fields": {
+        "name": "Washer",
+        "icon_class": "fa-washing-machine",
+        "category": "other",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T05:37:24.368Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 31,
+    "fields": {
+        "name": "Dryer",
+        "icon_class": "fa-dryer",
+        "category": "other",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T05:37:24.371Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 32,
+    "fields": {
+        "name": "Iron",
+        "icon_class": "fa-iron",
+        "category": "other",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T05:37:24.373Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 33,
+    "fields": {
+        "name": "Pets Allowed",
+        "icon_class": "fa-paw",
+        "category": "other",
+        "is_active": true,
+        "order": 4,
+        "created_at": "2025-09-04T05:37:24.375Z"
+    }
+},
+{
+    "model": "tourism.amenity",
+    "pk": 34,
+    "fields": {
+        "name": "Smoking Allowed",
+        "icon_class": "fa-smoking",
+        "category": "other",
+        "is_active": true,
+        "order": 5,
+        "created_at": "2025-09-04T05:37:24.378Z"
+    }
+},
+{
+    "model": "tourism.accommodation",
+    "pk": 1,
+    "fields": {
+        "name": "Luxury Ocean Yacht",
+        "slug": "luxury-ocean-yacht",
+        "accommodation_type": 1,
+        "destination": 7,
+        "description": "A beautiful luxury yacht perfect for romantic getaways or family adventures. Fully equipped with modern amenities.",
+        "short_description": "Experience luxury on the open seas with our premium yacht.",
+        "host_name": "Captain Marina",
+        "host_image": "",
+        "host_bio": "",
+        "host_response_rate": 100,
+        "host_response_time": "Within an hour",
+        "host_verified": false,
+        "address": "Marina Bay Harbor, Yacht Club",
+        "neighborhood": "",
+        "latitude": null,
+        "longitude": null,
+        "bedrooms": 3,
+        "bathrooms": "2.5",
+        "beds": 1,
+        "max_guests": 8,
+        "property_size": null,
+        "main_image": "",
+        "price_per_night": "1200.00",
+        "cleaning_fee": "0.00",
+        "service_fee_percentage": "0.00",
+        "security_deposit": "0.00",
+        "min_nights": 1,
+        "max_nights": 365,
+        "check_in_time_start": "15:00:00",
+        "check_in_time_end": "22:00:00",
+        "check_out_time": "11:00:00",
+        "instant_book": false,
+        "cancellation_policy": "moderate",
+        "house_rules": "",
+        "additional_info": "",
+        "rating": "4.80",
+        "review_count": 24,
+        "booking_count": 0,
+        "featured": true,
+        "is_active": true,
+        "verified": false,
+        "created_at": "2025-09-04T09:38:44.587Z",
+        "updated_at": "2025-09-04T09:38:44.587Z",
+        "amenities": []
+    }
+},
+{
+    "model": "tourism.accommodation",
+    "pk": 2,
+    "fields": {
+        "name": "Aquavita Catamaran",
+        "slug": "aquavita-catamaran",
+        "accommodation_type": 1,
+        "destination": 7,
+        "description": "A stunning catamaran with panoramic views and excellent stability. Perfect for fishing trips and sunset cruises.",
+        "short_description": "Spacious catamaran perfect for group adventures.",
+        "host_name": "Captain Rodriguez",
+        "host_image": "",
+        "host_bio": "",
+        "host_response_rate": 100,
+        "host_response_time": "Within an hour",
+        "host_verified": false,
+        "address": "Ocean Marina, Pier 12",
+        "neighborhood": "",
+        "latitude": null,
+        "longitude": null,
+        "bedrooms": 2,
+        "bathrooms": "2.0",
+        "beds": 1,
+        "max_guests": 6,
+        "property_size": null,
+        "main_image": "",
+        "price_per_night": "980.00",
+        "cleaning_fee": "0.00",
+        "service_fee_percentage": "0.00",
+        "security_deposit": "0.00",
+        "min_nights": 1,
+        "max_nights": 365,
+        "check_in_time_start": "15:00:00",
+        "check_in_time_end": "22:00:00",
+        "check_out_time": "11:00:00",
+        "instant_book": false,
+        "cancellation_policy": "moderate",
+        "house_rules": "",
+        "additional_info": "",
+        "rating": "4.90",
+        "review_count": 18,
+        "booking_count": 0,
+        "featured": true,
+        "is_active": true,
+        "verified": false,
+        "created_at": "2025-09-04T09:38:44.597Z",
+        "updated_at": "2025-09-04T09:38:44.597Z",
+        "amenities": []
+    }
+},
+{
+    "model": "tourism.accommodation",
+    "pk": 3,
+    "fields": {
+        "name": "Golden Odyssey Super Yacht",
+        "slug": "golden-odyssey-super-yacht",
+        "accommodation_type": 1,
+        "destination": 7,
+        "description": "State-of-the-art super yacht with professional crew, gourmet dining, and world-class amenities.",
+        "short_description": "Ultimate luxury super yacht for exclusive experiences.",
+        "host_name": "Captain Thompson",
+        "host_image": "",
+        "host_bio": "",
+        "host_response_rate": 100,
+        "host_response_time": "Within an hour",
+        "host_verified": false,
+        "address": "Premium Marina, VIP Dock",
+        "neighborhood": "",
+        "latitude": null,
+        "longitude": null,
+        "bedrooms": 5,
+        "bathrooms": "4.0",
+        "beds": 1,
+        "max_guests": 12,
+        "property_size": null,
+        "main_image": "accommodations/kilimanjaro-climbing.jpeg",
+        "price_per_night": "2500.00",
+        "cleaning_fee": "0.00",
+        "service_fee_percentage": "0.00",
+        "security_deposit": "0.00",
+        "min_nights": 1,
+        "max_nights": 365,
+        "check_in_time_start": "15:00:00",
+        "check_in_time_end": "22:00:00",
+        "check_out_time": "11:00:00",
+        "instant_book": false,
+        "cancellation_policy": "moderate",
+        "house_rules": "",
+        "additional_info": "",
+        "rating": "5.00",
+        "review_count": 32,
+        "booking_count": 0,
+        "featured": true,
+        "is_active": true,
+        "verified": false,
+        "created_at": "2025-09-04T09:38:44.601Z",
+        "updated_at": "2025-09-04T10:51:26.620Z",
+        "amenities": []
+    }
+},
+{
+    "model": "tourism.accommodation",
+    "pk": 4,
+    "fields": {
+        "name": "Royal Ocean Cruiser",
+        "slug": "royal-ocean-cruiser",
+        "accommodation_type": 1,
+        "destination": 7,
+        "description": "A magnificent yacht featuring state-of-the-art amenities, spacious decks, and world-class service for an unforgettable maritime experience.",
+        "short_description": "Ultra-luxury yacht with panoramic ocean views.",
+        "host_name": "Captain Williams",
+        "host_image": "",
+        "host_bio": "",
+        "host_response_rate": 100,
+        "host_response_time": "Within an hour",
+        "host_verified": false,
+        "address": "Premium Harbor Marina, Dock A-1",
+        "neighborhood": "",
+        "latitude": null,
+        "longitude": null,
+        "bedrooms": 4,
+        "bathrooms": "3.5",
+        "beds": 1,
+        "max_guests": 10,
+        "property_size": null,
+        "main_image": "",
+        "price_per_night": "1800.00",
+        "cleaning_fee": "0.00",
+        "service_fee_percentage": "0.00",
+        "security_deposit": "0.00",
+        "min_nights": 1,
+        "max_nights": 365,
+        "check_in_time_start": "15:00:00",
+        "check_in_time_end": "22:00:00",
+        "check_out_time": "11:00:00",
+        "instant_book": false,
+        "cancellation_policy": "moderate",
+        "house_rules": "",
+        "additional_info": "",
+        "rating": "4.90",
+        "review_count": 28,
+        "booking_count": 0,
+        "featured": true,
+        "is_active": true,
+        "verified": false,
+        "created_at": "2025-09-04T09:55:32.275Z",
+        "updated_at": "2025-09-04T09:55:32.275Z",
+        "amenities": []
+    }
+},
+{
+    "model": "tourism.airticketheroslide",
+    "pk": 1,
+    "fields": {
+        "title": "Fly Anywhere, Anytime",
+        "subtitle": "Best Flight Deals",
+        "description": "Discover amazing destinations with our exclusive flight offers. Book now and save up to 40% on your next adventure.",
+        "slide_type": "image",
+        "background_image": "airticket/hero/flight-2.png",
+        "background_video": "",
+        "primary_button_text": "Book Flight",
+        "primary_button_link": "",
+        "secondary_button_text": "",
+        "secondary_button_link": "",
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.829Z",
+        "updated_at": "2025-09-06T08:15:32.133Z"
+    }
+},
+{
+    "model": "tourism.airticketheroslide",
+    "pk": 2,
+    "fields": {
+        "title": "Premium Travel Experience",
+        "subtitle": "Luxury Flights",
+        "description": "Experience comfort and luxury with our premium airline partners. First-class service at affordable prices.",
+        "slide_type": "image",
+        "background_image": "airticket/hero/flight-3_HgHfBqt.png",
+        "background_video": "",
+        "primary_button_text": "Book Flight",
+        "primary_button_link": "",
+        "secondary_button_text": "",
+        "secondary_button_link": "",
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.835Z",
+        "updated_at": "2025-09-06T08:15:55.007Z"
+    }
+},
+{
+    "model": "tourism.airticketheroslide",
+    "pk": 3,
+    "fields": {
+        "title": "we dealing with Cargo Handling",
+        "subtitle": "Let's Go Together",
+        "description": "we collect cargo from destination to another destinations",
+        "slide_type": "image",
+        "background_image": "airticket/hero/flight-4.png",
+        "background_video": "",
+        "primary_button_text": "Book Flight",
+        "primary_button_link": "",
+        "secondary_button_text": "",
+        "secondary_button_link": "",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T15:23:21.613Z",
+        "updated_at": "2025-09-06T08:15:42.909Z"
+    }
+},
+{
+    "model": "tourism.airticketheroslide",
+    "pk": 4,
+    "fields": {
+        "title": "For All International Flights",
+        "subtitle": "Let's Go Together",
+        "description": "Fly with US",
+        "slide_type": "image",
+        "background_image": "airticket/hero/fligh-takeoff_aGZJvIw.png",
+        "background_video": "",
+        "primary_button_text": "Book Flight",
+        "primary_button_link": "",
+        "secondary_button_text": "",
+        "secondary_button_link": "",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-06T08:16:41.733Z",
+        "updated_at": "2025-09-06T08:16:41.733Z"
+    }
+},
+{
+    "model": "tourism.airticketsubheroslide",
+    "pk": 1,
+    "fields": {
+        "title": "testing",
+        "description": "ZNZ-EU Public Private Dialogue 2025",
+        "image": "airticket/subhero/sand-banks.png",
+        "link_url": "",
+        "link_text": "",
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-05T01:57:28.728Z",
+        "updated_at": "2025-09-05T02:58:02.496Z"
+    }
+},
+{
+    "model": "tourism.airticketdestination",
+    "pk": 1,
+    "fields": {
+        "name": "Paris, France",
+        "slug": "paris-france-paris",
+        "city": "Paris",
+        "country": "France",
+        "airport_code": "CDG",
+        "description": "The City of Light awaits with its iconic landmarks, world-class cuisine, and romantic atmosphere.",
+        "short_description": "",
+        "main_image": "",
+        "destination_type": "international",
+        "average_flight_time": "",
+        "starting_price": "599.99",
+        "best_time_to_visit": "",
+        "popular_airlines": "",
+        "featured": true,
+        "is_active": true,
+        "order": 0,
+        "created_at": "2025-09-04T14:50:20.841Z",
+        "updated_at": "2025-09-04T14:50:20.841Z"
+    }
+},
+{
+    "model": "tourism.airticketdestination",
+    "pk": 2,
+    "fields": {
+        "name": "Tokyo, Japan",
+        "slug": "tokyo-japan-tokyo",
+        "city": "Tokyo",
+        "country": "Japan",
+        "airport_code": "NRT",
+        "description": "Experience the perfect blend of traditional culture and modern innovation in Japan's capital.",
+        "short_description": "",
+        "main_image": "",
+        "destination_type": "international",
+        "average_flight_time": "",
+        "starting_price": "899.99",
+        "best_time_to_visit": "",
+        "popular_airlines": "",
+        "featured": true,
+        "is_active": true,
+        "order": 0,
+        "created_at": "2025-09-04T14:50:20.847Z",
+        "updated_at": "2025-09-04T14:50:20.848Z"
+    }
+},
+{
+    "model": "tourism.airticketdestination",
+    "pk": 3,
+    "fields": {
+        "name": "New York, USA",
+        "slug": "new-york-usa-new-york",
+        "city": "New York",
+        "country": "USA",
+        "airport_code": "JFK",
+        "description": "The city that never sleeps offers endless entertainment, culture, and opportunities.",
+        "short_description": "Tropical paradise with pristine beaches.",
+        "main_image": "airticket/destinations/destinations-zambia_tuT9afW.png",
+        "destination_type": "international",
+        "average_flight_time": "",
+        "starting_price": "499.99",
+        "best_time_to_visit": "",
+        "popular_airlines": "",
+        "featured": true,
+        "is_active": true,
+        "order": 0,
+        "created_at": "2025-09-04T14:50:20.853Z",
+        "updated_at": "2025-09-04T16:26:44.145Z"
+    }
+},
+{
+    "model": "tourism.airticketcategory",
+    "pk": 1,
+    "fields": {
+        "name": "Economy Class",
+        "slug": "economy-class",
+        "description": "cxcxzcz",
+        "short_description": "Challenge yourself with Africa's highest mountain.",
+        "icon_class": "",
+        "image": "airticket/categories/lake_manyara.jpg",
+        "features": "Standard seating\r\nMeal service\r\nEntertainment system\r\nBaggage allowance",
+        "price_range": "$200 - $800",
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T14:50:20.859Z",
+        "updated_at": "2025-09-04T16:52:12.785Z"
+    }
+},
+{
+    "model": "tourism.airticketcategory",
+    "pk": 2,
+    "fields": {
+        "name": "Business Class",
+        "slug": "business-class",
+        "description": "",
+        "short_description": "",
+        "icon_class": "",
+        "image": "",
+        "features": "Premium seating\nGourmet meals\nPriority boarding\nExtra baggage\nLounge access",
+        "price_range": "$800 - $2500",
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T14:50:20.865Z",
+        "updated_at": "2025-09-04T14:50:20.865Z"
+    }
+},
+{
+    "model": "tourism.airticketcategory",
+    "pk": 3,
+    "fields": {
+        "name": "First Class",
+        "slug": "first-class",
+        "description": "",
+        "short_description": "",
+        "icon_class": "",
+        "image": "",
+        "features": "Luxury suites\nPersonal service\nFine dining\nPremium lounges\nChauffeur service",
+        "price_range": "$2500 - $8000",
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T14:50:20.869Z",
+        "updated_at": "2025-09-04T14:50:20.869Z"
+    }
+},
+{
+    "model": "tourism.airticketaboutsection",
+    "pk": 1,
+    "fields": {
+        "subtitle": "About Our Service",
+        "title": "Your Trusted Flight Partner",
+        "description": "We are dedicated to providing you with the best flight booking experience. With over 15 years in the industry, we have established partnerships with leading airlines worldwide to offer you competitive prices and exceptional service.",
+        "image1": "airticket/about/destinations-uganda.png",
+        "image2": "airticket/about/destinations-tanzania.png",
+        "image3": "airticket/about/destinations-rwanda.png",
+        "video_url": "",
+        "feature1_icon": "fas fa-plane",
+        "feature1_title": "500+ Airlines",
+        "feature1_description": "Partnership with major airlines worldwide",
+        "feature2_icon": "fas fa-shield-alt",
+        "feature2_title": "Secure Booking",
+        "feature2_description": "Safe and secure payment processing",
+        "feature3_icon": "fas fa-clock",
+        "feature3_title": "24/7 Support",
+        "feature3_description": "Round-the-clock customer assistance",
+        "button_text": "Learn More",
+        "button_link": "/about",
+        "is_active": true,
+        "updated_at": "2025-09-04T17:43:08.891Z"
+    }
+},
+{
+    "model": "tourism.airtickettoursection",
+    "pk": 3,
+    "fields": {
+        "subtitle": "Best Experience",
+        "title": "Amazing Travel Experience",
+        "description": "Discover breathtaking destinations and create unforgettable memories with our carefully curated travel experiences. From exotic beaches to cultural adventures, we offer the perfect journey for every traveler seeking extraordinary moments.",
+        "background_image": "",
+        "show_tour_packages": true,
+        "show_hotels": true,
+        "show_transport": true,
+        "tour_tab_label": "Tour Packages",
+        "hotel_tab_label": "Hotels",
+        "transport_tab_label": "Transportation",
+        "is_active": true,
+        "updated_at": "2025-09-05T00:24:51.698Z"
+    }
+},
+{
+    "model": "tourism.airtickettoursection",
+    "pk": 4,
+    "fields": {
+        "subtitle": "Premium Service",
+        "title": "Luxury Travel Solutions",
+        "description": "Experience the pinnacle of luxury travel with our premium service offerings designed for discerning travelers.",
+        "background_image": "",
+        "show_tour_packages": true,
+        "show_hotels": true,
+        "show_transport": false,
+        "tour_tab_label": "Luxury Tours",
+        "hotel_tab_label": "5-Star Hotels",
+        "transport_tab_label": "Private Transport",
+        "is_active": false,
+        "updated_at": "2025-09-05T00:24:51.703Z"
+    }
+},
+{
+    "model": "tourism.airtickettoursection",
+    "pk": 5,
+    "fields": {
+        "subtitle": "Adventure Awaits",
+        "title": "Thrilling Adventures",
+        "description": "For adrenaline seekers and adventure enthusiasts looking for their next challenge.",
+        "background_image": "",
+        "show_tour_packages": true,
+        "show_hotels": false,
+        "show_transport": true,
+        "tour_tab_label": "Adventure Tours",
+        "hotel_tab_label": "Adventure Camps",
+        "transport_tab_label": "Off-Road Vehicles",
+        "is_active": true,
+        "updated_at": "2025-09-05T00:24:51.706Z"
+    }
+},
+{
+    "model": "tourism.airtickettour",
+    "pk": 3,
+    "fields": {
+        "name": "Greece Tour Package",
+        "slug": "greece-tour-package",
+        "tour_type": "vacation",
+        "description": "Explore the ancient beauty of Greece with visits to Athens, Santorini, and Mykonos. Experience rich history, stunning islands, and delicious Mediterranean cuisine.",
+        "short_description": "Ancient history meets island paradise in this comprehensive Greece adventure.",
+        "main_image": "",
+        "price": "980.00",
+        "duration_days": 7,
+        "max_passengers": 15,
+        "includes": "Flight tickets\nHotel accommodations\nBreakfast daily\nGuided tours\nTransportation",
+        "excludes": "Lunch and dinner\nPersonal expenses\nOptional activities",
+        "featured": true,
+        "is_active": true,
+        "created_at": "2025-09-05T00:38:21.282Z",
+        "updated_at": "2025-09-05T00:38:21.282Z",
+        "destinations": []
+    }
+},
+{
+    "model": "tourism.airtickettour",
+    "pk": 4,
+    "fields": {
+        "name": "Italy Tour Package",
+        "slug": "italy-tour-package",
+        "tour_type": "vacation",
+        "description": "Discover the romance of Italy from Rome to Venice. Visit iconic landmarks, enjoy world-class cuisine, and immerse yourself in Renaissance art and culture.",
+        "short_description": "From Roman ruins to Venetian canals - the best of Italy awaits.",
+        "main_image": "",
+        "price": "1180.00",
+        "duration_days": 8,
+        "max_passengers": 12,
+        "includes": "Round-trip flights\n4-star hotels\nDaily breakfast\nMuseum tickets\nTrain between cities",
+        "excludes": "Meals (except breakfast)\nPersonal shopping\nTips for guides",
+        "featured": true,
+        "is_active": true,
+        "created_at": "2025-09-05T00:38:21.288Z",
+        "updated_at": "2025-09-05T00:38:21.288Z",
+        "destinations": []
+    }
+},
+{
+    "model": "tourism.airtickettour",
+    "pk": 5,
+    "fields": {
+        "name": "Dubai Tour Package",
+        "slug": "dubai-tour-package",
+        "tour_type": "vacation",
+        "description": "Experience the luxury and wonder of Dubai with visits to Burj Khalifa, Dubai Mall, desert safaris, and pristine beaches.",
+        "short_description": "Modern luxury meets traditional culture in the heart of the UAE.",
+        "main_image": "airticket/tours/destination-agency-dubai.png",
+        "price": "1299.00",
+        "duration_days": 5,
+        "max_passengers": 20,
+        "includes": "Flights\r\nLuxury hotel stay\r\nDesert safari\r\nCity tour\r\nShopping mall visits",
+        "excludes": "Visa fees\r\nOptional activities\r\nPersonal expenses",
+        "featured": true,
+        "is_active": true,
+        "created_at": "2025-09-05T00:38:21.292Z",
+        "updated_at": "2025-09-06T07:48:31.224Z",
+        "destinations": [
+            3
+        ]
+    }
+},
+{
+    "model": "tourism.airtickettour",
+    "pk": 6,
+    "fields": {
+        "name": "Paris Tour Package",
+        "slug": "paris-tour-package",
+        "tour_type": "vacation",
+        "description": "Fall in love with Paris - the City of Light. Visit the Eiffel Tower, Louvre Museum, and stroll along the Seine River.",
+        "short_description": "Romance, art, and cuisine combine in the world's most beautiful city.",
+        "main_image": "airticket/tours/destinations-south.png",
+        "price": "1050.00",
+        "duration_days": 6,
+        "max_passengers": 16,
+        "includes": "Flights\r\nBoutique hotel\r\nEiffel Tower tickets\r\nLouvre admission\r\nSeine cruise",
+        "excludes": "Meals\r\nShopping\r\nOptional tours",
+        "featured": true,
+        "is_active": true,
+        "created_at": "2025-09-05T00:38:21.295Z",
+        "updated_at": "2025-09-05T00:50:24.766Z",
+        "destinations": [
+            3
+        ]
+    }
+},
+{
+    "model": "tourism.airtickettour",
+    "pk": 7,
+    "fields": {
+        "name": "The Plaza, New York",
+        "slug": "the-plaza-new-york",
+        "tour_type": "business",
+        "description": "Stay at the iconic Plaza Hotel in the heart of Manhattan. Luxury accommodations with world-class service and prime location.",
+        "short_description": "Iconic luxury in the heart of Manhattan.",
+        "main_image": "",
+        "price": "450.00",
+        "duration_days": 3,
+        "max_passengers": 2,
+        "includes": "Luxury suite\nDaily breakfast\nConcierge service\nFitness center\nWiFi",
+        "excludes": "Airport transfers\nMeals (except breakfast)\nSpa services",
+        "featured": false,
+        "is_active": true,
+        "created_at": "2025-09-05T00:38:21.298Z",
+        "updated_at": "2025-09-05T00:38:21.299Z",
+        "destinations": []
+    }
+},
+{
+    "model": "tourism.airtickettour",
+    "pk": 8,
+    "fields": {
+        "name": "Grand Hotel Europe, London",
+        "slug": "grand-hotel-europe-london",
+        "tour_type": "business",
+        "description": "Experience British elegance at its finest with premium accommodations in central London.",
+        "short_description": "British elegance in the heart of London.",
+        "main_image": "",
+        "price": "380.00",
+        "duration_days": 4,
+        "max_passengers": 2,
+        "includes": "Premium room\nEnglish breakfast\nButler service\nAfternoon tea\nGym access",
+        "excludes": "Transportation\nDinner\nSightseeing tours",
+        "featured": false,
+        "is_active": true,
+        "created_at": "2025-09-05T00:38:21.302Z",
+        "updated_at": "2025-09-05T00:38:21.302Z",
+        "destinations": []
+    }
+},
+{
+    "model": "tourism.airtickettour",
+    "pk": 9,
+    "fields": {
+        "name": "Caravan Trip Package",
+        "slug": "caravan-trip-package",
+        "tour_type": "group",
+        "description": "Adventure across multiple countries with our comfortable caravan tours. Perfect for those who love road trips and scenic routes.",
+        "short_description": "Multi-country adventure on wheels with scenic routes.",
+        "main_image": "",
+        "price": "680.00",
+        "duration_days": 10,
+        "max_passengers": 8,
+        "includes": "Caravan rental\nFuel\nCamping fees\nRoute planning\nRoadside assistance",
+        "excludes": "Food and drinks\nPersonal items\nOptional activities",
+        "featured": false,
+        "is_active": true,
+        "created_at": "2025-09-05T00:38:21.306Z",
+        "updated_at": "2025-09-05T00:38:21.306Z",
+        "destinations": []
+    }
+},
+{
+    "model": "tourism.airtickettour",
+    "pk": 10,
+    "fields": {
+        "name": "Luxury Coach Tour",
+        "slug": "luxury-coach-tour",
+        "tour_type": "group",
+        "description": "Travel in comfort with our luxury coach tours featuring panoramic windows, reclining seats, and onboard refreshments.",
+        "short_description": "Comfort meets adventure in our premium coach experience.",
+        "main_image": "",
+        "price": "520.00",
+        "duration_days": 7,
+        "max_passengers": 25,
+        "includes": "Luxury coach\nProfessional driver\nOnboard refreshments\nWiFi\nReclining seats",
+        "excludes": "Accommodation\nMeals\nSightseeing fees",
+        "featured": false,
+        "is_active": true,
+        "created_at": "2025-09-05T00:38:21.309Z",
+        "updated_at": "2025-09-05T00:38:21.309Z",
+        "destinations": []
+    }
+},
+{
+    "model": "tourism.airticketgallery",
+    "pk": 1,
+    "fields": {
+        "title": "Beautiful Paris Cityscape",
+        "description": "Stunning view of Paris skyline with the Eiffel Tower",
+        "image": "airticket/gallery/kweli2.png",
+        "destination": 3,
+        "featured": true,
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-05T00:59:59.775Z"
+    }
+},
+{
+    "model": "tourism.airticketgallery",
+    "pk": 2,
+    "fields": {
+        "title": "Dubai Desert Adventure",
+        "description": "Amazing desert safari experience in Dubai",
+        "image": "airticket/gallery/gallery_2.jpg",
+        "destination": 1,
+        "featured": true,
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-05T00:59:59.781Z"
+    }
+},
+{
+    "model": "tourism.airticketgallery",
+    "pk": 3,
+    "fields": {
+        "title": "Greek Island Paradise",
+        "description": "Crystal clear waters of the Greek islands",
+        "image": "airticket/gallery/gallery_3.jpg",
+        "destination": 2,
+        "featured": true,
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-05T00:59:59.785Z"
+    }
+},
+{
+    "model": "tourism.airticketgallery",
+    "pk": 4,
+    "fields": {
+        "title": "Italian Countryside",
+        "description": "Rolling hills and vineyards of Tuscany",
+        "image": "airticket/gallery/gallery_4.jpg",
+        "destination": null,
+        "featured": false,
+        "order": 4,
+        "is_active": true,
+        "created_at": "2025-09-05T00:59:59.788Z"
+    }
+},
+{
+    "model": "tourism.airticketgallery",
+    "pk": 5,
+    "fields": {
+        "title": "London Bridge",
+        "description": "Historic Tower Bridge in London",
+        "image": "airticket/gallery/gallery_5.jpg",
+        "destination": null,
+        "featured": true,
+        "order": 5,
+        "is_active": true,
+        "created_at": "2025-09-05T00:59:59.791Z"
+    }
+},
+{
+    "model": "tourism.airticketgallery",
+    "pk": 6,
+    "fields": {
+        "title": "Swiss Alps Adventure",
+        "description": "Breathtaking mountain views in Switzerland",
+        "image": "airticket/gallery/gallery_6.jpg",
+        "destination": null,
+        "featured": true,
+        "order": 6,
+        "is_active": true,
+        "created_at": "2025-09-05T00:59:59.794Z"
+    }
+},
+{
+    "model": "tourism.airticketagent",
+    "pk": 1,
+    "fields": {
+        "name": "Sarah Johnson",
+        "position": "Senior Travel Consultant",
+        "bio": "Sarah specializes in international travel and has helped thousands of clients plan their perfect trips.",
+        "image": "airticket/agents/agent_1.jpg",
+        "email": "sarah@airticket.com",
+        "phone": "",
+        "linkedin_url": "https://linkedin.com/in/sarah-johnson",
+        "twitter_url": "https://twitter.com/sarah_johnson",
+        "facebook_url": "https://facebook.com/sarah.johnson",
+        "experience_years": 8,
+        "specialties": "Europe, Asia, Luxury Travel",
+        "languages": "English, French, Spanish",
+        "featured": true,
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.894Z",
+        "updated_at": "2025-09-05T01:10:50.473Z"
+    }
+},
+{
+    "model": "tourism.airticketagent",
+    "pk": 2,
+    "fields": {
+        "name": "Michael Chen",
+        "position": "Flight Specialist",
+        "bio": "Michael is an expert in finding the best flight deals and optimizing travel routes.",
+        "image": "airticket/agents/agent_2.jpg",
+        "email": "michael@airticket.com",
+        "phone": "+1-555-0102",
+        "linkedin_url": "https://linkedin.com/in/michael-chen",
+        "twitter_url": "https://twitter.com/michael_chen",
+        "facebook_url": "https://facebook.com/michael.chen",
+        "experience_years": 6,
+        "specialties": "Asia-Pacific, Budget Travel, Business Travel",
+        "languages": "English, Mandarin, Japanese",
+        "featured": true,
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.899Z",
+        "updated_at": "2025-09-05T01:10:50.476Z"
+    }
+},
+{
+    "model": "tourism.airticketagent",
+    "pk": 3,
+    "fields": {
+        "name": "Emma Rodriguez",
+        "position": "Travel Specialist",
+        "bio": "Emma focuses on adventure travel and exotic destinations with over 6 years of experience.",
+        "image": "airticket/agents/agent_1_bg.jpg",
+        "email": "emma@airticket.com",
+        "phone": "+1-555-0103",
+        "linkedin_url": "https://linkedin.com/in/emma-rodriguez",
+        "twitter_url": "https://twitter.com/emma_travel",
+        "facebook_url": "https://facebook.com/emma.rodriguez",
+        "experience_years": 6,
+        "specialties": "Adventure Travel, South America, Africa",
+        "languages": "English, Spanish, Portuguese",
+        "featured": true,
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-05T01:10:50.479Z",
+        "updated_at": "2025-09-05T01:10:50.479Z"
+    }
+},
+{
+    "model": "tourism.airticketagent",
+    "pk": 4,
+    "fields": {
+        "name": "David Kim",
+        "position": "Corporate Travel Manager",
+        "bio": "David specializes in corporate travel solutions and group bookings for business clients.",
+        "image": "airticket/agents/agent_2_bg.jpg",
+        "email": "david@airticket.com",
+        "phone": "+1-555-0104",
+        "linkedin_url": "https://linkedin.com/in/david-kim-travel",
+        "twitter_url": "https://twitter.com/david_travel_pro",
+        "facebook_url": "https://facebook.com/david.kim.travel",
+        "experience_years": 10,
+        "specialties": "Business Travel, Group Tours, Corporate Events",
+        "languages": "English, Korean",
+        "featured": false,
+        "order": 4,
+        "is_active": true,
+        "created_at": "2025-09-05T01:10:50.482Z",
+        "updated_at": "2025-09-05T01:10:50.482Z"
+    }
+},
+{
+    "model": "tourism.airticketservice",
+    "pk": 1,
+    "fields": {
+        "name": "Flight Booking",
+        "description": "Book flights to destinations worldwide with our easy-to-use platform.",
+        "short_description": "Worldwide flight reservations",
+        "icon_class": "fas fa-plane",
+        "image": "",
+        "features": "Real-time availability\nCompetitive prices\nInstant confirmation\nMultiple airlines",
+        "price": null,
+        "is_active": true,
+        "order": 1,
+        "created_at": "2025-09-04T14:50:20.906Z"
+    }
+},
+{
+    "model": "tourism.airticketservice",
+    "pk": 2,
+    "fields": {
+        "name": "Travel Insurance",
+        "description": "Protect your trip with comprehensive travel insurance coverage.",
+        "short_description": "Complete travel protection",
+        "icon_class": "fas fa-shield-alt",
+        "image": "",
+        "features": "Trip cancellation\nMedical coverage\nLuggage protection\n24/7 assistance",
+        "price": null,
+        "is_active": true,
+        "order": 2,
+        "created_at": "2025-09-04T14:50:20.912Z"
+    }
+},
+{
+    "model": "tourism.airticketservice",
+    "pk": 3,
+    "fields": {
+        "name": "Airport Transfers",
+        "description": "Convenient and reliable airport transfer services in major cities.",
+        "short_description": "Door-to-door transfers",
+        "icon_class": "fas fa-car",
+        "image": "",
+        "features": "Professional drivers\nComfortable vehicles\nFixed prices\nFlight monitoring",
+        "price": null,
+        "is_active": true,
+        "order": 3,
+        "created_at": "2025-09-04T14:50:20.916Z"
+    }
+},
+{
+    "model": "tourism.airticketcontact",
+    "pk": 1,
+    "fields": {
+        "title": "Get in Touch",
+        "subtitle": "Contact Us",
+        "description": "Ready to book your next flight? Our friendly team is here to help you find the best deals and plan your perfect trip.",
+        "phone": "+1-800-FLY-NOW",
+        "email": "contact@airticket.com",
+        "address": "123 Travel Street, Aviation City, AC 12345",
+        "office_hours": "Mon-Fri 8AM-8PM, Sat-Sun 9AM-5PM",
+        "contact_image": "",
+        "is_active": true,
+        "updated_at": "2025-09-04T14:50:20.920Z"
+    }
+},
+{
+    "model": "tourism.airtickettestimonial",
+    "pk": 1,
+    "fields": {
+        "customer_name": "Emily Rodriguez",
+        "customer_title": "Business Executive",
+        "customer_image": "airticket/testimonials/customer_2.png",
+        "testimonial_text": "AirTicket made booking my business trips so easy! Great prices and excellent customer service.",
+        "rating": 5,
+        "trip_destination": "London, UK",
+        "trip_date": "2024-07-20",
+        "featured": true,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.926Z",
+        "updated_at": "2025-09-05T01:17:44.508Z"
+    }
+},
+{
+    "model": "tourism.airtickettestimonial",
+    "pk": 2,
+    "fields": {
+        "customer_name": "David Kim",
+        "customer_title": "Travel Blogger",
+        "customer_image": "airticket/testimonials/customer_1.png",
+        "testimonial_text": "I've used AirTicket for multiple international trips. They always find the best deals and the booking process is seamless.",
+        "rating": 5,
+        "trip_destination": "Tokyo, Japan",
+        "trip_date": "2024-08-15",
+        "featured": true,
+        "order": 0,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.931Z",
+        "updated_at": "2025-09-05T01:17:44.498Z"
+    }
+},
+{
+    "model": "tourism.airtickettestimonial",
+    "pk": 3,
+    "fields": {
+        "customer_name": "Sarah Johnson",
+        "customer_title": "Business Traveler",
+        "customer_image": "airticket/testimonials/customer_3.png",
+        "testimonial_text": "Outstanding service! AirTicket helped me plan my European business trip flawlessly. The team was professional and responsive throughout.",
+        "rating": 5,
+        "trip_destination": "Paris, France",
+        "trip_date": "2024-09-01",
+        "featured": true,
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-05T01:17:44.513Z",
+        "updated_at": "2025-09-05T01:17:44.513Z"
+    }
+},
+{
+    "model": "tourism.airtickettestimonial",
+    "pk": 4,
+    "fields": {
+        "customer_name": "Michael Chen",
+        "customer_title": "Vacation Traveler",
+        "customer_image": "airticket/testimonials/customer_4.png",
+        "testimonial_text": "Amazing experience with AirTicket! They found us the perfect honeymoon package to Bali. Everything was organized perfectly.",
+        "rating": 5,
+        "trip_destination": "Bali, Indonesia",
+        "trip_date": "2024-06-10",
+        "featured": true,
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-05T01:17:44.517Z",
+        "updated_at": "2025-09-05T01:17:44.517Z"
+    }
+},
+{
+    "model": "tourism.airtickettestimonial",
+    "pk": 5,
+    "fields": {
+        "customer_name": "Linda Williams",
+        "customer_title": "Adventure Seeker",
+        "customer_image": "airticket/testimonials/customer_5.png",
+        "testimonial_text": "I have used AirTicket for several adventure trips. Their expertise in finding unique destinations and experiences is unmatched!",
+        "rating": 5,
+        "trip_destination": "Iceland",
+        "trip_date": "2024-05-22",
+        "featured": false,
+        "order": 4,
+        "is_active": true,
+        "created_at": "2025-09-05T01:17:44.519Z",
+        "updated_at": "2025-09-05T01:17:44.519Z"
+    }
+},
+{
+    "model": "tourism.airtickettestimonial",
+    "pk": 6,
+    "fields": {
+        "customer_name": "Robert Davis",
+        "customer_title": "Family Traveler",
+        "customer_image": "airticket/testimonials/customer_6.png",
+        "testimonial_text": "Perfect family vacation planning! AirTicket took care of everything for our trip to Disney World. The kids had an amazing time.",
+        "rating": 5,
+        "trip_destination": "Orlando, Florida",
+        "trip_date": "2024-08-05",
+        "featured": true,
+        "order": 5,
+        "is_active": true,
+        "created_at": "2025-09-05T01:17:44.522Z",
+        "updated_at": "2025-09-05T01:17:44.522Z"
+    }
+},
+{
+    "model": "tourism.airticketbrand",
+    "pk": 1,
+    "fields": {
+        "name": "Emirates",
+        "logo_image": "",
+        "website_url": "https://emirates.com",
+        "description": "Premium airline service to the Middle East and beyond",
+        "brand_type": "airline",
+        "order": 1,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.936Z"
+    }
+},
+{
+    "model": "tourism.airticketbrand",
+    "pk": 2,
+    "fields": {
+        "name": "Singapore Airlines",
+        "logo_image": "",
+        "website_url": "https://singaporeair.com",
+        "description": "Award-winning airline known for exceptional service",
+        "brand_type": "airline",
+        "order": 2,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.940Z"
+    }
+},
+{
+    "model": "tourism.airticketbrand",
+    "pk": 3,
+    "fields": {
+        "name": "Lufthansa",
+        "logo_image": "",
+        "website_url": "https://lufthansa.com",
+        "description": "German airline with extensive European network",
+        "brand_type": "airline",
+        "order": 3,
+        "is_active": true,
+        "created_at": "2025-09-04T14:50:20.943Z"
+    }
+},
+{
+    "model": "tourism.airticketblogpost",
+    "pk": 1,
+    "fields": {
+        "title": "10 Tips for Finding Cheap Flights",
+        "slug": "10-tips-for-finding-cheap-flights",
+        "excerpt": "Master the art of finding affordable flights with insider tips.",
+        "content": "Finding cheap flights doesn't have to be a mystery. Here are our top strategies...",
+        "featured_image": "airticket/blog/blog_2.jpg",
+        "author": "Travel Expert",
+        "category": "travel_tips",
+        "tags": "cheap flights, travel tips, booking",
+        "meta_description": "",
+        "featured": false,
+        "is_published": true,
+        "views_count": 0,
+        "published_at": "2025-09-04T14:50:20.949Z",
+        "created_at": "2025-09-04T14:50:20.949Z",
+        "updated_at": "2025-09-05T01:30:11.484Z"
+    }
+},
+{
+    "model": "tourism.airticketblogpost",
+    "pk": 2,
+    "fields": {
+        "title": "Best Time to Visit Europe",
+        "slug": "best-time-to-visit-europe",
+        "excerpt": "Discover the perfect seasons to explore Europe's most beautiful destinations.",
+        "content": "Europe offers incredible experiences year-round, but timing your visit can make all the difference...",
+        "featured_image": "airticket/blog/blog_1.jpg",
+        "author": "Destination Specialist",
+        "category": "destinations",
+        "tags": "Europe, travel guide, seasons",
+        "meta_description": "",
+        "featured": false,
+        "is_published": true,
+        "views_count": 0,
+        "published_at": "2025-09-04T14:50:20.955Z",
+        "created_at": "2025-09-04T14:50:20.955Z",
+        "updated_at": "2025-09-05T01:30:11.479Z"
+    }
+},
+{
+    "model": "tourism.airticketblogpost",
+    "pk": 3,
+    "fields": {
+        "title": "Hidden Gems of Japan: Off the Beaten Path",
+        "slug": "hidden-gems-japan-off-beaten-path",
+        "excerpt": "Explore Japan beyond Tokyo and Kyoto. Discover secret locations that most tourists never see.",
+        "content": "While most travelers flock to Tokyo and Kyoto, Japan has countless hidden treasures waiting to be discovered...",
+        "featured_image": "airticket/blog/lake_manyara-1.jpg",
+        "author": "Travel Expert",
+        "category": "destinations",
+        "tags": "",
+        "meta_description": "",
+        "featured": false,
+        "is_published": true,
+        "views_count": 0,
+        "published_at": "2025-09-05T01:29:03.928Z",
+        "created_at": "2025-09-05T01:29:03.928Z",
+        "updated_at": "2025-09-05T01:33:28.327Z"
+    }
+},
+{
+    "model": "tourism.touroffer",
+    "pk": 1,
+    "fields": {
+        "title": "Early Bird Special",
+        "subtitle": "Book Now & Save",
+        "main_title": "Amazing Summer Adventure",
+        "price": "299.0",
+        "original_price": "399.00",
+        "discount_percentage": 25,
+        "image": "tour/offers/offer-1.png",
+        "offer_expires_at": "2025-10-06T03:44:37Z",
+        "description": "Join us for an incredible summer adventure with breathtaking views, exciting activities, and unforgettable memories. This limited-time offer includes accommodation, meals, and guided tours.",
+        "button_text": "Book Now",
+        "button_link": "/booking",
+        "related_tour": 2,
+        "related_destination": 3,
+        "is_active": true,
+        "featured": true,
+        "order": 1,
+        "created_at": "2025-09-06T03:44:37.002Z",
+        "updated_at": "2025-09-06T07:35:57.174Z"
+    }
+},
+{
+    "model": "tourism.touroffer",
+    "pk": 2,
+    "fields": {
+        "title": "Weekend Getaway",
+        "subtitle": "Perfect for Couples",
+        "main_title": "Romantic Mountain Retreat",
+        "price": "199.0",
+        "original_price": "249.00",
+        "discount_percentage": 20,
+        "image": "tour/offers/offer-2.png",
+        "offer_expires_at": "2025-09-21T03:44:37Z",
+        "description": "Escape to the mountains for a romantic weekend getaway. Enjoy cozy accommodations, candlelight dinners, and scenic hiking trails. Perfect for couples looking to reconnect.",
+        "button_text": "Reserve Now",
+        "button_link": "/booking",
+        "related_tour": null,
+        "related_destination": null,
+        "is_active": true,
+        "featured": true,
+        "order": 2,
+        "created_at": "2025-09-06T03:44:37.010Z",
+        "updated_at": "2025-09-06T07:35:17.179Z"
+    }
+},
+{
+    "model": "tourism.touroffer",
+    "pk": 3,
+    "fields": {
+        "title": "Family Fun Package",
+        "subtitle": "Kids Under 12 Free",
+        "main_title": "Beach Resort Adventure",
+        "price": "449.0",
+        "original_price": "599.00",
+        "discount_percentage": 25,
+        "image": "tour/offers/offer-3.png",
+        "offer_expires_at": "2025-10-21T03:44:37Z",
+        "description": "Bring the whole family for an amazing beach vacation! Kids under 12 stay and eat free. Includes water sports, kids club activities, and evening entertainment.",
+        "button_text": "Book Family Trip",
+        "button_link": "/booking",
+        "related_tour": 2,
+        "related_destination": null,
+        "is_active": true,
+        "featured": true,
+        "order": 3,
+        "created_at": "2025-09-06T03:44:37.012Z",
+        "updated_at": "2025-09-06T07:39:52.222Z"
+    }
+},
+{
+    "model": "tourism.touroffer",
+    "pk": 4,
+    "fields": {
+        "title": "Last Minute Deal",
+        "subtitle": "Save 40%",
+        "main_title": "City Explorer Package",
+        "price": "179.0",
+        "original_price": "299.00",
+        "discount_percentage": 40,
+        "image": "",
+        "offer_expires_at": "2025-09-13T03:44:37.002Z",
+        "description": "Discover the city like never before with our comprehensive explorer package. Includes guided tours, museum passes, local transportation, and insider dining recommendations.",
+        "button_text": "Grab Deal",
+        "button_link": "/booking",
+        "related_tour": null,
+        "related_destination": 3,
+        "is_active": true,
+        "featured": false,
+        "order": 4,
+        "created_at": "2025-09-06T03:44:37.013Z",
+        "updated_at": "2025-09-06T03:44:37.013Z"
+    }
+},
+{
+    "model": "tourism.touroffer",
+    "pk": 5,
+    "fields": {
+        "title": "Adventure Seeker",
+        "subtitle": "Thrill & Excitement",
+        "main_title": "Extreme Sports Package",
+        "price": "349.0",
+        "original_price": "449.00",
+        "discount_percentage": 22,
+        "image": "",
+        "offer_expires_at": "2025-11-05T03:44:37.002Z",
+        "description": "For the adrenaline junkies! Experience bungee jumping, rock climbing, white water rafting, and zip-lining. All safety equipment and professional instruction included.",
+        "button_text": "Join Adventure",
+        "button_link": "/booking",
+        "related_tour": null,
+        "related_destination": null,
+        "is_active": true,
+        "featured": false,
+        "order": 5,
+        "created_at": "2025-09-06T03:44:37.015Z",
+        "updated_at": "2025-09-06T03:44:37.015Z"
+    }
+},
+{
+    "model": "tourism.touroffer",
+    "pk": 6,
+    "fields": {
+        "title": "Cultural Journey",
+        "subtitle": "Immersive Experience",
+        "main_title": "Historic Heritage Tour",
+        "price": "259.0",
+        "original_price": "329.00",
+        "discount_percentage": 21,
+        "image": "",
+        "offer_expires_at": "2025-10-01T03:44:37.002Z",
+        "description": "Immerse yourself in local culture and history. Visit ancient sites, traditional markets, local artisans, and enjoy authentic regional cuisine with expert local guides.",
+        "button_text": "Explore Culture",
+        "button_link": "/booking",
+        "related_tour": 2,
+        "related_destination": 2,
+        "is_active": true,
+        "featured": false,
+        "order": 6,
+        "created_at": "2025-09-06T03:44:37.016Z",
+        "updated_at": "2025-09-06T03:44:37.016Z"
+    }
+}
+]

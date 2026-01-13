@@ -1,0 +1,202 @@
+import React, { useState, useEffect } from 'react';
+import Modal from './Modal';
+import { Link } from 'react-router-dom';
+import apiService, { getImageUrl } from '../../services/api';
+
+// Updated at 01:00 - Gallery is now dynamic!
+
+// Fallback gallery images if API fails
+const fallbackGallery = [
+    {
+        id: 1,
+        title: "Gallery Image 1",
+        image: "/assets/img/gallery/gallery_1_1.jpg",
+        description: "Beautiful destination"
+    },
+    {
+        id: 2,
+        title: "Gallery Image 2",
+        image: "/assets/img/gallery/gallery_1_2.jpg",
+        description: "Scenic view"
+    },
+    {
+        id: 3,
+        title: "Gallery Image 3",
+        image: "/assets/img/gallery/gallery_1_3.jpg",
+        description: "Adventure moment"
+    },
+    {
+        id: 4,
+        title: "Gallery Image 4",
+        image: "/assets/img/gallery/gallery_1_4.jpg",
+        description: "Cultural experience"
+    },
+    {
+        id: 5,
+        title: "Gallery Image 5",
+        image: "/assets/img/gallery/gallery_1_5.jpg",
+        description: "Nature's beauty"
+    },
+    {
+        id: 6,
+        title: "Gallery Image 6",
+        image: "/assets/img/gallery/gallery_1_6.jpg",
+        description: "Perfect moment"
+    },
+    {
+        id: 7,
+        title: "Gallery Image 7",
+        image: "/assets/img/gallery/gallery_1_7.jpg",
+        description: "Amazing journey"
+    }
+];
+
+function GalleryOne() {
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [modalImage, setModalImage] = useState('');
+    const [modalTitle, setModalTitle] = useState('');
+    const [galleryImages, setGalleryImages] = useState([]);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState(null);
+
+    // Fetch gallery images from API
+    useEffect(() => {
+        const fetchGalleryImages = async () => {
+            try {
+                setLoading(true);
+                console.log('GalleryOne: Fetching gallery images...');
+                
+                // Try to fetch featured gallery images first
+                let response;
+                try {
+                    response = await apiService.getFeaturedGalleryImages();
+                } catch (featuredError) {
+                    // Fallback to all gallery images if featured endpoint doesn't exist
+                    console.log('Featured gallery endpoint not available, trying all images');
+                    response = await apiService.getGalleryImages();
+                }
+                
+                console.log('GalleryOne: API response:', response);
+                
+                // Map API data to component format
+                const mappedGallery = response.results?.map(item => ({
+                    id: item.id,
+                    title: item.title || 'Gallery Image',
+                    image: getImageUrl(item.image) || '/assets/img/gallery/gallery_1_1.jpg',
+                    description: item.description || 'Beautiful destination',
+                    photographer: item.photographer,
+                    destination: item.destination,
+                    category: item.category,
+                    featured: item.featured
+                })) || [];
+                
+                // Filter for featured images if we have them, otherwise use all
+                const featuredGallery = mappedGallery.filter(item => item.featured);
+                const displayGallery = featuredGallery.length > 0 ? featuredGallery : mappedGallery;
+                
+                console.log('GalleryOne: Mapped gallery images:', displayGallery);
+                
+                // Use API data if available, otherwise fallback
+                setGalleryImages(displayGallery.length > 0 ? displayGallery : fallbackGallery);
+                setError(null);
+                
+            } catch (error) {
+                console.error('GalleryOne: Error fetching gallery images:', error);
+                setError(error.message);
+                
+                // Use fallback data if API fails
+                setGalleryImages(fallbackGallery);
+            } finally {
+                setLoading(false);
+            }
+        };
+
+        fetchGalleryImages();
+    }, []);
+
+    // Function to open the modal with the selected image
+    const openModal = (imageSrc, title, event) => {
+        event.preventDefault(); // Prevent default link behavior
+        setModalImage(imageSrc);
+        setModalTitle(title || 'Gallery Image');
+        setIsModalOpen(true);
+    };
+
+    // Function to close the modal
+    const closeModal = () => {
+        setIsModalOpen(false);
+    };
+
+    return (
+        <div className="gallery-area">
+            <div className="container th-container shape-mockup-wrap">
+                <div className="title-area text-center">
+                    <span className="sub-title">Make Your Tour More Pleasure</span>
+                    <h2 className="sec-title">Recent Gallery</h2>
+                </div>
+                {loading ? (
+                    <div className="row gy-10 gx-10 justify-content-center align-items-center">
+                        <div className="col-12 text-center">
+                            <h3>Loading Gallery...</h3>
+                        </div>
+                    </div>
+                ) : (
+                    <div className="row gy-10 gx-10 justify-content-center align-items-center">
+                        {galleryImages.slice(0, 6).map((item, index) => (
+                            <div key={item.id} className="col-md-6 col-lg-2">
+                                <div className="gallery-card">
+                                    <div className="box-img global-img">
+                                        <Link
+                                            to={item.image}
+                                            className="popup-image"
+                                            onClick={(e) => openModal(item.image, item.title, e)}
+                                        >
+                                            <div className="icon-btn">
+                                                <i className="fal fa-magnifying-glass-plus" />
+                                            </div>
+                                        </Link>
+                                        <img
+                                            src={item.image}
+                                            alt={item.title}
+                                            onClick={(e) => openModal(item.image, item.title, e)}
+                                            onError={(e) => {
+                                                e.target.src = '/assets/img/gallery/gallery_1_1.jpg'; // fallback
+                                            }}
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        ))}
+                        
+                        {/* Show message if no gallery images */}
+                        {galleryImages.length === 0 && (
+                            <div className="col-12 text-center">
+                                <h4>No gallery images available</h4>
+                                <p>Please add some gallery images in the admin panel and mark them as featured.</p>
+                            </div>
+                        )}
+                    </div>
+                )}
+                <div className="shape-mockup d-none d-xl-block"
+                    style={{
+                        top: "-25%",
+                        left: "0%",
+                    }}
+                >
+                    <img src="/assets/img/shape/line.png" alt="shape" />
+                </div>
+                <div className="shape-mockup movingX d-none d-xl-block"
+                    style={{
+                        top: "30%",
+                        left: "-3%",
+                    }}
+                >
+                    <img className="gmovingX" src="/assets/img/shape/shape_4.png" alt="shape" />
+                </div>
+            </div>
+            <Modal isOpen={isModalOpen} closeModal={closeModal} imageSrc={modalImage} />
+        </div>
+    );
+}
+
+export default GalleryOne;

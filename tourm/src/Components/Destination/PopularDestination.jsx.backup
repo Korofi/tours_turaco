@@ -1,0 +1,245 @@
+import React, { useState, useEffect } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation, Pagination } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+import { Link } from "react-router-dom";
+import apiService, { getImageUrl, formatPrice } from "../../services/api";
+import "./PopularDestination.css"; // Import our custom CSS
+
+// Fallback destinations if API fails
+const fallbackDestinations = [
+    {
+        id: 1,
+        title: "Greece Tour Package",
+        image: "/assets/img/tour/tour_2_1.jpg",
+        rating: 4.8,
+        price: 980,
+        duration: "7 Days",
+        link: "/tour-details",
+    },
+    {
+        id: 2,
+        title: "Italy Tour Package",
+        image: "/assets/img/tour/tour_2_2.jpg",
+        rating: 4.8,
+        price: 980,
+        duration: "7 Days",
+        link: "/tour-details",
+    },
+    {
+        id: 3,
+        title: "Dubai Tour Package",
+        image: "/assets/img/tour/tour_2_3.jpg",
+        rating: 4.8,
+        price: 980,
+        duration: "7 Days",
+        link: "/tour-details",
+    },
+];
+
+const sectionStyle = {
+    position: "relative",
+    overflow: "hidden",
+    backgroundImage: "url('/assets/img/bg/tour_bg_2.jpg')",
+    backgroundPosition: "top center",
+    zIndex: 3,
+    backgroundRepeat: "no-repeat",
+    marginBottom: -348,
+};
+
+function PopularDestination() {
+    const [destinations, setDestinations] = useState([]);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState(null);
+
+    // Fetch featured destinations from API
+    useEffect(() => {
+        const fetchFeaturedDestinations = async () => {
+            try {
+                setLoading(true);
+                console.log('Fetching featured destinations...');
+                
+                // Fetch featured destinations using dedicated endpoint
+                const response = await apiService.getFeaturedDestinations();
+                console.log('API response:', response);
+                
+                // Map API data to component format
+                const mappedDestinations = response.results?.map(dest => {
+                    const mappedDest = {
+                        id: dest.id,
+                        title: dest.name,
+                        image: getImageUrl(dest.main_image) || '/assets/img/tour/tour_2_1.jpg', // fallback image
+                        rating: parseFloat(dest.rating) || 0,
+                        price: parseFloat(dest.price) || 0,
+                        duration: `${dest.duration_days} Days`,
+                        link: `/destination/${dest.slug}`,
+                        description: dest.short_description,
+                        location: `${dest.city}, ${dest.country}`,
+                        difficulty: dest.difficulty,
+                        category: dest.category?.name
+                    };
+                    console.log('Mapped destination:', mappedDest);
+                    return mappedDest;
+                }) || [];
+                
+                console.log('All featured destinations loaded:', mappedDestinations);
+                setDestinations(mappedDestinations);
+                setError(null);
+                
+            } catch (error) {
+                console.error('Error fetching featured destinations:', error);
+                setError(error.message);
+                
+                // Use fallback data if API fails
+                setDestinations(fallbackDestinations);
+            } finally {
+                setLoading(false);
+            }
+        };
+
+        fetchFeaturedDestinations();
+    }, []);
+
+    if (loading) {
+        return (
+            <section className="tour-sec2 position-relative overflow-hidden bg-top-center z-index-3 space-top" style={sectionStyle}>
+                <div className="container">
+                    <div className="title-area mb-15 text-center">
+                        <span className="sub-title">Best Recommended Places</span>
+                        <h2 className="sec-title">Loading Popular Destinations...</h2>
+                    </div>
+                </div>
+            </section>
+        );
+    }
+
+    return (
+        <section
+            className="tour-sec2 position-relative overflow-hidden bg-top-center z-index-3 space-top"
+            id="tour-sec"
+            style={sectionStyle}
+        >            
+            <div className="container">
+                <div className="title-area mb-15 text-center">
+                    <span className="sub-title">Top Destination</span>
+                    <h2 className="sec-title">Popular Destination</h2>
+                    <p className="tour-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                        tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </div>
+
+                <div className="row justify-content-center">
+                    <div className="col-12">
+                        <div className="slider-area tour-slider">
+                            <Swiper
+                                slidesPerView={3}
+                                centeredSlides={true}
+                                spaceBetween={30}
+                                modules={[Navigation, Pagination]}
+                                grabCursor={true}
+                                speed={1000}
+                                loop={destinations.length > 2}
+                                pagination={{ 
+                                    clickable: true,
+                                    dynamicBullets: true 
+                                }}
+                                navigation={true}
+                                breakpoints={{
+                                    320: { 
+                                        slidesPerView: 1,
+                                        spaceBetween: 20,
+                                        centeredSlides: true
+                                    },
+                                    768: { 
+                                        slidesPerView: 2,
+                                        spaceBetween: 24,
+                                        centeredSlides: true
+                                    },
+                                    1200: { 
+                                        slidesPerView: 3,
+                                        spaceBetween: 30,
+                                        centeredSlides: true
+                                    }
+                                }}
+                                className="centered-destination-slider th-slider tourSlider2 has-shadow"
+                                style={{
+                                    paddingBottom: '50px',
+                                    overflow: 'visible'
+                                }}
+                            >
+                                {destinations.length > 0 ? destinations.map((destination) => (
+                                    <SwiperSlide key={destination.id}>
+                                        <div className="tour-card th-ani gsap-cursor">
+                                            <div className="tour-card_img global-img">
+                                                <img 
+                                                    src={destination.image} 
+                                                    alt={destination.title}
+                                                    onError={(e) => {
+                                                        e.target.src = '/assets/img/tour/tour_2_1.jpg'; // fallback image
+                                                    }}
+                                                />
+                                            </div>
+                                            <div className="tour-content">
+                                                <h3 className="box-title">
+                                                    <Link to={destination.link}>{destination.title}</Link>
+                                                </h3>
+                                                <div className="tour-rating">
+                                                    <div className="star-rating" role="img" aria-label={`Rated ${destination.rating} out of 5`}>
+                                                        <span style={{ width: `${(destination.rating / 5) * 100}%` }}>
+                                                            Rated <strong className="rating">{destination.rating.toFixed(1)}</strong> out of 5
+                                                        </span>
+                                                    </div>
+                                                    <Link to={destination.link} className="woocommerce-review-link">
+                                                        (<span className="count">{destination.rating.toFixed(1)}</span> Rating)
+                                                    </Link>
+                                                </div>
+                                                <h4 className="tour-card_price">
+                                                    <span className="currency">${destination.price.toFixed(0)}</span>/Person
+                                                </h4>
+                                                <div className="tour-action">
+                                                    <span>
+                                                        <i className="fa-light fa-clock" /> {destination.duration}
+                                                    </span>
+                                                    <span title={destination.difficulty} style={{ marginLeft: '8px' }}>
+                                                        <i className="fa-light fa-signal" /> {destination.difficulty}
+                                                    </span>
+                                                </div>
+                                                <div className="tour-meta" style={{ marginTop: '10px' }}>
+                                                    <small className="text-muted">
+                                                        <i className="fa-light fa-map-marker-alt" /> {destination.location}
+                                                    </small>
+                                                    {destination.category && (
+                                                        <small className="text-muted d-block">
+                                                            <i className="fa-light fa-tag" /> {destination.category}
+                                                        </small>
+                                                    )}
+                                                </div>
+                                                <Link to={destination.link} className="th-btn style4 mt-2">
+                                                    View All
+                                                </Link>
+                                            </div>
+                                        </div>
+                                    </SwiperSlide>
+                                )) : (
+                                    <SwiperSlide>
+                                        <div className="tour-card th-ani">
+                                            <div className="tour-content text-center p-4">
+                                                <h3>No featured destinations available</h3>
+                                                <p>Please mark some destinations as featured in the admin panel.</p>
+                                            </div>
+                                        </div>
+                                    </SwiperSlide>
+                                )}
+                            </Swiper>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+
+export default PopularDestination;

@@ -1,0 +1,158 @@
+/* Car Details Page Styles */
+.car-details {
+    padding: 80px 0;
+}
+
+.car-details-header {
+    margin-bottom: 30px;
+}
+
+.car-details-header h2 {
+    color: #2c3e50;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.car-rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rating .fas.fa-star.text-warning {
+    color: #ffc107 !important;
+}
+
+.rating .fas.fa-star.text-muted {
+    color: #6c757d !important;
+}
+
+.car-image {
+    margin-bottom: 30px;
+}
+
+.car-features-list {
+    list-style: none;
+    padding: 0;
+}
+
+.car-features-list li {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.car-features-list i {
+    color: #3498db;
+    width: 20px;
+}
+
+.car-booking-sidebar {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.price-box {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+.price .amount {
+    font-size: 32px;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+.price .period {
+    font-size: 16px;
+    color: #6c757d;
+}
+
+.total-price {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.booking-features .feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.booking-features i.text-success {
+    color: #28a745 !important;
+}
+
+.booking-actions {
+    margin-top: 30px;
+}
+
+.btn-one, .btn-two {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-one {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-one:hover {
+    background-color: #2980b9;
+}
+
+.btn-two {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-two:hover {
+    background-color: #5a6268;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.mb-3 {
+    margin-bottom: 1rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+@media (max-width: 768px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .car-booking-sidebar {
+        margin-top: 30px;
+    }
+}

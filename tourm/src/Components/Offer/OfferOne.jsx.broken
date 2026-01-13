@@ -1,0 +1,240 @@
+import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
+import apiService from "../../services/api";
+
+// Fallback data in case API is unavailable
+const fallbackOffers = [
+  {
+    id: 1,
+    image: "/assets/img/offer/offer_1_1.jpg",
+    discount: 20,
+    title: "Summer Adventure Package",
+    originalPrice: 299,
+    discountedPrice: 239,
+    duration: "5 Days",
+    location: "Bali, Indonesia",
+  },
+  {
+    id: 2,
+    image: "/assets/img/offer/offer_1_2.jpg",
+    discount: 15,
+    title: "Mountain Hiking Tour",
+    originalPrice: 199,
+    discountedPrice: 169,
+    duration: "3 Days",
+    location: "Nepal Himalayas",
+  },
+  {
+    id: 3,
+    image: "/assets/img/offer/offer_1_3.jpg",
+    discount: 25,
+    title: "Beach Holiday Special",
+    originalPrice: 399,
+    discountedPrice: 299,
+    duration: "7 Days",
+    location: "Maldives",
+  },
+];
+
+function OfferOne() {
+  const [offers, setOffers] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+  const [timeLeft, setTimeLeft] = useState({
+    days: 0,
+    hours: 0,
+    minutes: 0,
+    seconds: 0,
+  });
+
+  useEffect(() => {
+    fetchOffers();
+  }, []);
+
+  const fetchOffers = async () => {
+    try {
+      setLoading(true);
+      
+      // Try to fetch featured tours or offers
+      let response = null;
+      
+      try {
+        // Try to fetch from tour offers first
+        response = await apiService.getTours({ featured: true });
+      } catch (tourError) {
+        // If tour offers fail, try featured tours
+        try {
+          response = await apiService.getFeaturedTours();
+        } catch (featuredError) {
+          // If that fails too, try regular tours
+          response = await apiService.getTours({ limit: 3 });
+        }
+      }
+
+      if (response && response.results && response.results.length > 0) {
+        // Transform tour data to offer format
+        const offerData = response.results.slice(0, 3).map((tour, index) => ({
+          id: tour.id,
+          image: tour.featured_image || tour.images?.[0]?.image || `/assets/img/offer/offer_1_${index + 1}.jpg`,
+          discount: Math.floor(Math.random() * 25) + 10, // Random discount 10-35%
+          title: tour.title,
+          originalPrice: Math.round(parseFloat(tour.price || 199) * 1.2),
+          discountedPrice: parseFloat(tour.price || 199),
+          duration: tour.duration || "3 Days",
+          location: tour.destination?.name || "Amazing Destination",
+        }));
+        setOffers(offerData);
+      } else {
+        // Use fallback data
+        setOffers(fallbackOffers);
+      }
+      setError(null);
+    } catch (err) {
+      console.error("Error fetching offers:", err);
+      setError("Failed to load offers");
+      setOffers(fallbackOffers);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  // Countdown timer effect
+  useEffect(() => {
+    const updateCountdown = () => {
+      const targetDate = new Date();
+      targetDate.setDate(targetDate.getDate() + 7); // 7 days from now
+      
+      const now = new Date().getTime();
+      const distance = targetDate.getTime() - now;
+
+      if (distance > 0) {
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        setTimeLeft({ days, hours, minutes, seconds });
+      }
+    };
+
+    updateCountdown(); // Initial call
+    const interval = setInterval(updateCountdown, 1000);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  if (loading) {
+    return (
+      <section className="space overflow-hidden">
+        <div className="container">
+          <div className="text-center py-5">
+            <div className="spinner-border text-primary" role="status">
+              <span className="visually-hidden">Loading offers...</span>
+            </div>
+            <p className="mt-3 text-muted">Loading amazing offers...</p>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <section className="space overflow-hidden">
+      <div className="container shape-mockup-wrap">
+        {error && (
+          <div className="alert alert-warning text-center mb-4">
+            <i className="fas fa-exclamation-triangle me-2"></i>
+            {error} - Showing demo offers
+          </div>
+        )}
+        
+        <div className="title-area text-center">
+          <span className="sub-title">Limited Time Offers</span>
+          <h2 className="sec-title">Special Deals & Discounts</h2>
+        </div>
+
+        {/* Countdown Timer */}
+        <div className="row justify-content-center mb-5">
+          <div className="col-lg-6">
+            <div className="counter-card">
+              <div className="row text-center">
+                <div className="col-3">
+                  <div className="counter-item">
+                    <span className="counter-number">{timeLeft.days}</span>
+                    <span className="counter-label">Days</span>
+                  </div>
+                </div>
+                <div className="col-3">
+                  <div className="counter-item">
+                    <span className="counter-number">{timeLeft.hours}</span>
+                    <span className="counter-label">Hours</span>
+                  </div>
+                </div>
+                <div className="col-3">
+                  <div className="counter-item">
+                    <span className="counter-number">{timeLeft.minutes}</span>
+                    <span className="counter-label">Minutes</span>
+                  </div>
+                </div>
+                <div className="col-3">
+                  <div className="counter-item">
+                    <span className="counter-number">{timeLeft.seconds}</span>
+                    <span className="counter-label">Seconds</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="row gy-4 gx-4">
+          {offers.length > 0 ? (
+            offers.map((offer) => (
+              <div key={offer.id} className="col-xl-4 col-md-6">
+                <div className="package-card">
+                  <div className="package-img">
+                    <img src={offer.image} alt={offer.title} />
+                    <div className="package-badge">
+                      <span>{offer.discount}% OFF</span>
+                    </div>
+                  </div>
+                  <div className="package-content">
+                    <div className="package-price">
+                      <span className="price-old">${offer.originalPrice}</span>
+                      <span className="price-current">${offer.discountedPrice}</span>
+                    </div>
+                    <h3 className="package-title">
+                      <Link to={`/tour-details/${offer.id}`}>{offer.title}</Link>
+                    </h3>
+                    <div className="package-meta">
+                      <span><i className="far fa-clock"></i> {offer.duration}</span>
+                      <span><i className="fas fa-map-marker-alt"></i> {offer.location}</span>
+                    </div>
+                    <Link to={`/booking?type=tour                    <Link to={`/booking?type=tourto={`/tour-details/${offer.id}`}id=${offer.id}to={`/tour-details/${offer.id}`}title=${encodeURIComponent(offer.title)}`} className="th-btn style4">id=${offer.id}                    <Link to={`/booking?type=tourto={`/tour-details/${offer.id}`}id=${offer.id}to={`/tour-details/${offer.id}`}title=${encodeURIComponent(offer.title)}`} className="th-btn style4">title=${encodeURIComponent(offer.title)}`} className="th-btn style4">
+                      Book Now <i className="fas fa-arrow-right ms-2"></i>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            ))
+          ) : (
+            <div className="col-12 text-center py-5">
+              <div className="alert alert-info">
+                <h4>No Special Offers Available</h4>
+                <p className="mb-0">Check back soon for amazing deals!</p>
+              </div>
+            </div>
+          )}
+        </div>
+
+        <div className="text-center mt-4">
+          <Link to="/tours" className="th-btn style3">
+            View All Tours
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default OfferOne;

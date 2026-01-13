@@ -1,0 +1,169 @@
+
+> tourm@0.1.0 build
+> react-scripts build
+
+Creating an optimized production build...
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Compiled with warnings.
+
+[eslint] 
+src/Components/About/AboutOne.jsx
+  Line 6:27:  'loading' is assigned a value but never used  no-unused-vars
+
+src/Components/About/AboutThree.jsx
+  Line 11:12:  'loading' is assigned a value but never used  no-unused-vars
+
+src/Components/Activities/ActivitiesCard.jsx
+  Line 5:13:  'activitiesID' is assigned a value but never used  no-unused-vars
+
+src/Components/Activities/ActivitiesDetailsMain.jsx
+  Line 235:37:  <iframe> elements must have a unique title property  jsx-a11y/iframe-has-title
+
+src/Components/Banner/BannerThree.jsx
+  Line 16:12:  'mainSwiper' is assigned a value but never used  no-unused-vars
+
+src/Components/Banner/BannerTwo.jsx
+  Line 60:9:  'destinationRef' is assigned a value but never used  no-unused-vars
+
+src/Components/Blog/BlogDetailsMain.jsx
+  Line 19:33:   Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+  Line 93:45:   Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+  Line 368:49:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+  Line 391:49:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+  Line 414:49:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+
+src/Components/Blog/BlogInner.jsx
+  Line 120:49:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+  Line 143:49:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+  Line 166:49:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+
+src/Components/Blog/BlogOne.jsx
+  Line 10:7:  'fallbackBlogPosts' is assigned a value but never used  no-unused-vars
+
+src/Components/Blog/BlogPost.jsx
+  Line 1:17:  'useEffect' is defined but never used  no-unused-vars
+
+src/Components/Blog/BlogThree.jsx
+  Line 7:12:  'error' is assigned a value but never used  no-unused-vars
+
+src/Components/Booking/Booking.jsx
+  Line 4:22:   'handleApiError' is defined but never used    no-unused-vars
+  Line 42:12:  'loading' is assigned a value but never used  no-unused-vars
+
+src/Components/Category/CategoryDetailsMain.jsx
+  Line 16:9:  'errors' is assigned a value but never used  no-unused-vars
+
+src/Components/Category/CategoryTwo.jsx
+  Line 59:8:  React Hook useEffect has a missing dependency: 'fallbackCategories'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+src/Components/Contact/BookATour.jsx
+  Line 2:10:  'Link' is defined but never used  no-unused-vars
+
+src/Components/Contact/ContactMap.jsx
+  Line 8:21:  <iframe> elements must have a unique title property  jsx-a11y/iframe-has-title
+
+src/Components/Destination/DestinationOne.jsx
+  Line 74:7:   'navButtonResponsiveStyle' is assigned a value but never used  no-unused-vars
+  Line 88:10:  'loading' is assigned a value but never used                   no-unused-vars
+  Line 89:10:  'error' is assigned a value but never used                     no-unused-vars
+
+src/Components/Destination/PopularDestination.jsx
+  Line 8:35:   'formatPrice' is defined but never used     no-unused-vars
+  Line 55:12:  'error' is assigned a value but never used  no-unused-vars
+
+src/Components/Gallery/GalleryFour.jsx
+  Line 96:37:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+
+src/Components/Gallery/GalleryOne.jsx
+  Line 133:21:  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  jsx-a11y/anchor-is-valid
+  Line 155:21:  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  jsx-a11y/anchor-is-valid
+  Line 173:21:  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  jsx-a11y/anchor-is-valid
+  Line 195:21:  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  jsx-a11y/anchor-is-valid
+  Line 217:21:  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  jsx-a11y/anchor-is-valid
+  Line 235:21:  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  jsx-a11y/anchor-is-valid
+  Line 257:21:  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  jsx-a11y/anchor-is-valid
+
+src/Components/Gallery/GalleryThree.jsx
+  Line 10:12:  'error' is assigned a value but never used  no-unused-vars
+
+src/Components/Guide/TourGuide.jsx
+  Line 24:10:  'error' is assigned a value but never used  no-unused-vars
+
+src/Components/Guide/TourGuideInner.jsx
+  Line 6:25:  'setCurrentPage' is assigned a value but never used  no-unused-vars
+
+src/Components/Guide/TourGuideTwo.jsx
+  Line 12:10:  'error' is assigned a value but never used  no-unused-vars
+
+src/Components/Header/DynamicNavigation.jsx
+  Line 14:8:  React Hook useEffect has a missing dependency: 'fetchNavigationItems'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+src/Components/Header/LoginForm.jsx
+  Line 65:41:  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  jsx-a11y/anchor-is-valid
+
+src/Components/Header/MobileMenu.jsx
+  Line 18:11:  'toggleShopMenu' is assigned a value but never used  no-unused-vars
+  Line 28:51:  Expected '===' and instead saw '=='                  eqeqeq
+
+src/Components/Header/NiceSelect.jsx
+  Line 24:6:  React Hook useEffect has a missing dependency: 'selected'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+src/Components/Header/SideMenu.jsx
+  Line 8:15:   'toggleMenu' is assigned a value but never used                                                                                                                                                  no-unused-vars
+  Line 51:41:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+  Line 71:41:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+
+src/Components/Offer/OfferOne.jsx
+  Line 146:6:  React Hook useEffect has a missing dependency: 'updateCountdown'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+src/Components/Shop/CheckoutInner.jsx
+  Line 281:41:  Redundant alt attribute. Screen-readers already announce `img` tags as an image. You don’t need to use the words `image`, `photo,` or `picture` (or any specified custom words) in the alt prop  jsx-a11y/img-redundant-alt
+
+src/Components/Testimonials/TestimonialOne.jsx
+  Line 9:7:  'fallbackTestimonials' is assigned a value but never used  no-unused-vars
+
+src/Components/Testimonials/TestimonialThree.jsx
+  Line 12:12:  'error' is assigned a value but never used         no-unused-vars
+  Line 192:7:  'testimonials' is assigned a value but never used  no-unused-vars
+
+src/Components/Tour/TourDetailsMain.jsx
+  Line 5:10:    'useTourismData' is defined but never used           no-unused-vars
+  Line 536:25:  <iframe> elements must have a unique title property  jsx-a11y/iframe-has-title
+
+src/Components/Tour/TourInner.jsx
+  Line 17:9:  'categories' is assigned a value but never used  no-unused-vars
+
+src/Components/Tour/TourOne.jsx
+  Line 7:35:   'formatPrice' is defined but never used     no-unused-vars
+  Line 52:10:  'error' is assigned a value but never used  no-unused-vars
+
+src/Components/Tour/TourTwo.jsx
+  Line 55:12:  'loading' is assigned a value but never used  no-unused-vars
+  Line 56:12:  'error' is assigned a value but never used    no-unused-vars
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+File sizes after gzip:
+
+  234.43 kB (-6 B)  build/static/js/main.3ecf38fb.js
+  5.79 kB           build/static/css/main.29e5acac.css
+  1.77 kB           build/static/js/453.14f7ea81.chunk.js
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+

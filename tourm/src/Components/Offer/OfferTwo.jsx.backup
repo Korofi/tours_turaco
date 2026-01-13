@@ -1,0 +1,300 @@
+import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import { useTourismData } from '../../context/TourismContext';
+
+function OfferTwo() {
+    const [services, setServices] = useState([]);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState(null);
+
+    const { fetchServices, fetchFeaturedServices } = useTourismData();
+
+    useEffect(() => {
+        fetchFeaturedServicesData();
+    }, []);
+
+    const fetchFeaturedServicesData = async () => {
+        try {
+            setLoading(true);
+            
+            // Try to fetch featured services first
+            let servicesData = [];
+            try {
+                const featuredData = await fetchFeaturedServices();
+                if (featuredData && featuredData.results && featuredData.results.length > 0) {
+                    servicesData = featuredData.results;
+                } else if (featuredData && Array.isArray(featuredData) && featuredData.length > 0) {
+                    servicesData = featuredData;
+                }
+            } catch (featuredError) {
+                console.log('No featured services, trying all services');
+            }
+            
+            // If no featured services, get regular services
+            if (servicesData.length === 0) {
+                const allServicesData = await fetchServices();
+                if (allServicesData && allServicesData.results) {
+                    servicesData = allServicesData.results;
+                } else if (allServicesData && Array.isArray(allServicesData)) {
+                    servicesData = allServicesData;
+                }
+            }
+
+            // Limit to 8 services for homepage display
+            const limitedServices = servicesData.slice(0, 8);
+
+            if (limitedServices.length > 0) {
+                setServices(limitedServices);
+            } else {
+                // Fallback to demo data if API fails
+                setServices([
+                    {
+                        id: 1,
+                        name: "Photo Shoot",
+                        main_image: "/assets/img/destination/destination_4_1.jpg",
+                        service_type: "guide",
+                        short_description: "Professional photography services",
+                        total_bookings: 20
+                    },
+                    {
+                        id: 2,
+                        name: "Tour Guide",
+                        main_image: "/assets/img/destination/destination_4_2.jpg",
+                        service_type: "guide",
+                        short_description: "Expert local guides",
+                        total_bookings: 22
+                    },
+                    {
+                        id: 3,
+                        name: "Equipment Rental",
+                        main_image: "/assets/img/destination/destination_4_3.jpg",
+                        service_type: "equipment",
+                        short_description: "High-quality equipment",
+                        total_bookings: 23
+                    },
+                    {
+                        id: 4,
+                        name: "Kayaking",
+                        main_image: "/assets/img/destination/destination_4_4.jpg",
+                        service_type: "equipment",
+                        short_description: "Water adventure activities",
+                        total_bookings: 25
+                    },
+                    {
+                        id: 5,
+                        name: "Safe Flight",
+                        main_image: "/assets/img/destination/destination_4_5.jpg",
+                        service_type: "transport",
+                        short_description: "Flight booking services",
+                        total_bookings: 26
+                    },
+                    {
+                        id: 6,
+                        name: "Entertainment",
+                        main_image: "/assets/img/destination/destination_4_6.jpg",
+                        service_type: "other",
+                        short_description: "Cultural entertainment",
+                        total_bookings: 27
+                    },
+                    {
+                        id: 7,
+                        name: "Delicious Food",
+                        main_image: "/assets/img/destination/destination_4_7.jpg",
+                        service_type: "other",
+                        short_description: "Authentic local cuisine",
+                        total_bookings: 28
+                    },
+                    {
+                        id: 8,
+                        name: "Travel Insurance",
+                        main_image: "/assets/img/destination/destination_4_8.jpg",
+                        service_type: "insurance",
+                        short_description: "Comprehensive coverage",
+                        total_bookings: 15
+                    }
+                ]);
+            }
+            setError(null);
+        } catch (err) {
+            console.error('Error fetching featured services:', err);
+            setError('Failed to load services');
+            // Show demo data on error
+            setServices([
+                {
+                    id: 1,
+                    name: "Photo Shoot",
+                    main_image: "/assets/img/destination/destination_4_1.jpg",
+                    service_type: "guide",
+                    short_description: "Professional photography services",
+                    total_bookings: 20
+                },
+                {
+                    id: 2,
+                    name: "Tour Guide",
+                    main_image: "/assets/img/destination/destination_4_2.jpg",
+                    service_type: "guide",
+                    short_description: "Expert local guides",
+                    total_bookings: 22
+                },
+                {
+                    id: 3,
+                    name: "Equipment Rental",
+                    main_image: "/assets/img/destination/destination_4_3.jpg",
+                    service_type: "equipment",
+                    short_description: "High-quality equipment",
+                    total_bookings: 23
+                },
+                {
+                    id: 4,
+                    name: "Kayaking",
+                    main_image: "/assets/img/destination/destination_4_4.jpg",
+                    service_type: "equipment",
+                    short_description: "Water adventure activities",
+                    total_bookings: 25
+                },
+                {
+                    id: 5,
+                    name: "Safe Flight",
+                    main_image: "/assets/img/destination/destination_4_5.jpg",
+                    service_type: "transport",
+                    short_description: "Flight booking services",
+                    total_bookings: 26
+                },
+                {
+                    id: 6,
+                    name: "Entertainment",
+                    main_image: "/assets/img/destination/destination_4_6.jpg",
+                    service_type: "other",
+                    short_description: "Cultural entertainment",
+                    total_bookings: 27
+                },
+                {
+                    id: 7,
+                    name: "Delicious Food",
+                    main_image: "/assets/img/destination/destination_4_7.jpg",
+                    service_type: "other",
+                    short_description: "Authentic local cuisine",
+                    total_bookings: 28
+                },
+                {
+                    id: 8,
+                    name: "Travel Insurance",
+                    main_image: "/assets/img/destination/destination_4_8.jpg",
+                    service_type: "insurance",
+                    short_description: "Comprehensive coverage",
+                    total_bookings: 15
+                }
+            ]);
+        } finally {
+            setLoading(false);
+        }
+    };
+
+    // Function to get proper image URL
+    const getImageUrl = (imageUrl) => {
+        if (!imageUrl) return '/assets/img/destination/destination_4_1.jpg';
+        
+        // If it's already a complete path starting with /assets/, use it directly
+        if (imageUrl.startsWith('/assets/')) {
+            return imageUrl;
+        }
+        
+        // If it's a full URL (starts with http/https), use it directly
+        if (imageUrl.startsWith('http://') || imageUrl.startsWith('https://')) {
+            return imageUrl;
+        }
+        
+        // If it starts with /media/, use it directly (Django media URL)
+        if (imageUrl.startsWith('/media/')) {
+            return imageUrl;
+        }
+        
+        // Otherwise, assume it's a filename and prepend assets path
+        return `/assets/img/destination/${imageUrl}`;
+    };
+
+    if (loading) {
+        return (
+            <section className="position-relative overflow-hidden space-bottom" id="destination-sec">
+                <div className="container">
+                    <div className="title-area text-center">
+                        <span className="sub-title">Services We Offer</span>
+                        <h2 className="sec-title">Our Amazing Services</h2>
+                    </div>
+                    <div className="text-center py-4">
+                        <div className="spinner-border text-primary" role="status">
+                            <span className="visually-hidden">Loading services...</span>
+                        </div>
+                        <p className="mt-3 text-muted">Loading our amazing services...</p>
+                    </div>
+                </div>
+            </section>
+        );
+    }
+
+    return (
+        <section className="position-relative overflow-hidden space-bottom" id="destination-sec">
+            <div className="container">
+                {error && (
+                    <div className="alert alert-warning text-center mb-4">
+                        <i className="fas fa-exclamation-triangle me-2"></i>
+                        {error} - Showing demo content
+                    </div>
+                )}
+                
+                <div className="title-area text-center">
+                    <span className="sub-title">Services We Offer</span>
+                    <h2 className="sec-title">Our Amazing Services</h2>
+                </div>
+                
+                <div className="row gy-4 gx-4">
+                    {services.length > 0 ? (
+                        services.map((service, index) => (
+                            <div key={service.id} className="col-xl-3 col-lg-4 col-md-6">
+                                <div className="destination-item th-ani">
+                                    <div className="destination-item_img global-img">
+                                        <img 
+                                            src={getImageUrl(service.main_image)} 
+                                            alt={service.name}
+                                            onError={(e) => {
+                                                e.target.src = `/assets/img/destination/destination_4_${(index % 8) + 1}.jpg`;
+                                            }}
+                                        />
+                                    </div>
+                                    <div className="destination-content">
+                                        <h3 className="box-title">
+                                            <Link to={`/service/${service.id}`}>{service.name}</Link>
+                                        </h3>
+                                        <p className="destination-text">
+                                            {service.total_bookings || (Math.floor(Math.random() * 20) + 15)} Bookings
+                                        </p>
+                                        <Link to="/contact" className="th-btn style4 th-icon">
+                                            Book Now
+                                        </Link>
+                                    </div>
+                                </div>
+                            </div>
+                        ))
+                    ) : (
+                        <div className="col-12 text-center py-5">
+                            <div className="alert alert-info">
+                                <h4>No Services Available</h4>
+                                <p className="mb-0">Please check back later or contact us for more information.</p>
+                            </div>
+                        </div>
+                    )}
+                </div>
+                
+                {services.length > 0 && (
+                    <div className="text-center mt-4">
+                        <Link to="/service" className="th-btn style3">
+                            View All Services
+                        </Link>
+                    </div>
+                )}
+            </div>
+        </section>
+    );
+}
+
+export default OfferTwo;
